@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -106,21 +102,5 @@ zurückgesetzt.**
 Techniker unter uns: Alles, was an Rudi-Shell dynamisch ist, passiert in
 einem unsichtbaren IFrame bzw. auf der Hauptseite durch
 javascript-basierte Änderungen am DOM der Seite.*
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](functions%3Faction=diff&version=3.html "Version 3 von Izzy")
-<a href="/timeline?from=2008-09-21T13%3A32%3A24Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.09.2008 13:32:24">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 21.09.2008 13:32:24]
-
-</div>
-
-</div>
-
--   Tags
--   [rudi-shell](/tags/rudi-shell)
 
 </div>

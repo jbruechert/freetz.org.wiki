@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Introduction
@@ -132,23 +128,5 @@ Useful links
 -   <a href="http://www.lwithers.me.uk/articles/cacert.html" class="ext-link"><span class="icon">​</span>HOWTO: Creating SSL certificates with CAcert.org and OpenSSL</a>
 -   <a href="http://www.php-faq.de/q-scripte-webmailer.html" class="ext-link"><span class="icon">​</span>Welche Webmail-Oberflächen in PHP gibt es?</a>
 -   <a href="http://www.afterlogic.com/products/webmail-pro" class="ext-link"><span class="icon">​</span>AfterLogic WebMail Pro</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](phpxmail.en%3Faction=diff&version=28.html "Version 28 von markuschen")
-<a href="/timeline?from=2011-05-14T14%3A34%3A44Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.05.2011 14:34:44">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 14.05.2011 14:34:44]
-
-</div>
-
-</div>
-
--   Tags
--   [mail](/tags/mail)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

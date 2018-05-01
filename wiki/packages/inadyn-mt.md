@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Inadyn-MT
@@ -44,23 +40,5 @@ Folgende DynDNS-Anbieter stehen in der Auswahlliste zur Verfügung:
 -   <a href="http://no-ip.com" class="ext-link"><span class="icon">​</span>http://no-ip.com</a>
 
 Weitere Provider können über *Benutzerdefiniert* eingerichtet werden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](inadyn-mt%3Faction=diff&version=7.html "Version 7 von cuma: add MT")
-<a href="/timeline?from=2012-05-18T16%3A42%3A36Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.05.2012 16:42:36">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 18.05.2012 16:42:36]
-
-</div>
-
-</div>
-
--   Tags
--   [dyndns](/tags/dyndns)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

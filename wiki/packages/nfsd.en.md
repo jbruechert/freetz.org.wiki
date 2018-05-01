@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 NFSD\_CGI
@@ -229,46 +225,5 @@ and the
 <a href="http://www.coker.com.au/bonnie++/experimental/" class="ext-link"><span class="icon">​</span>experimental</a>
 page\
 <a href="http://www.googlux.com/bonnie.html" class="ext-link"><span class="icon">​</span>bonnie++ examples</a>\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nfsd.en%3Faction=diff&version=5.html "Version 5 von RomMon")
-<a href="/timeline?from=2014-01-11T13%3A04%3A16Z&amp;precision=second" class="timeline" title="Siehe Journal am 11.01.2014 13:04:16">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 11.01.2014 13:04:16]
-
-</div>
-
-</div>
-
-<div id="attachments">
-
-### Anhänge [(3)]
-
-<div>
-
--   [ndas\_nfs\_client\_32k\_1024k.html](/attachment/wiki/packages/nfsd.en/ndas_nfs_client_32k_1024k.html "Anhang ansehen")<a href="/raw-attachment/wiki/packages/nfsd.en/ndas_nfs_client_32k_1024k.html" class="trac-rawlink" title="Download">​</a>
-    ([33.3 KB]) - hinzugefügt von *RomMon*
-    <a href="/timeline?from=2014-01-04T16%3A27%3A55Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.01.2014 16:27:55">vor 4 Jahren</a>.
-    “Bonnie++ test results 7390 rsize from 32kbytes to 1024kbytes with
-    32kbytes steps”
--   [ndas\_nfs\_client\_288k\_test.html](/attachment/wiki/packages/nfsd.en/ndas_nfs_client_288k_test.html "Anhang ansehen")<a href="/raw-attachment/wiki/packages/nfsd.en/ndas_nfs_client_288k_test.html" class="trac-rawlink" title="Download">​</a>
-    ([33.3 KB]) - hinzugefügt von *RomMon*
-    <a href="/timeline?from=2014-01-04T16%3A30%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.01.2014 16:30:22">vor 4 Jahren</a>.
-    “„Bonnie++ test results 7390 rsize 288k plus/minus 16k in steps of
-    1k”
--   [ndas\_nfs\_client\_287k\_test.html](/attachment/wiki/packages/nfsd.en/ndas_nfs_client_287k_test.html "Anhang ansehen")<a href="/raw-attachment/wiki/packages/nfsd.en/ndas_nfs_client_287k_test.html" class="trac-rawlink" title="Download">​</a>
-    ([10.3 KB]) - hinzugefügt von *RomMon*
-    <a href="/timeline?from=2014-01-04T16%3A31%3A17Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.01.2014 16:31:17">vor 4 Jahren</a>.
-    “Bonnie++ test results 7390 rsize is 287k 8 repeates”
-
-Alle Anhänge herunterladen als:
-[.zip](/zip-attachment/wiki/packages/nfsd.en/)
-
-</div>
-
-</div>
 
 </div>

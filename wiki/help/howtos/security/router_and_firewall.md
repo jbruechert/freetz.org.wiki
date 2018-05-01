@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -239,22 +235,5 @@ FIXME kopierter Post
     es auf einem Linux Rechner (forward ist an)! Vieleicht weiß jemand
     anderes weiter.[color](/color)* Ich hatte einfach die Rückroute auf
     der 2. Fritzbox fürs Internet vergessen(siehe 4a)!
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](router_and_firewall%3Faction=diff&version=3.html "Version 3 von joha")
-<a href="/timeline?from=2008-10-02T13%3A07%3A23Z&amp;precision=second" class="timeline" title="Siehe Journal am 02.10.2008 13:07:23">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 02.10.2008 13:07:23]
-
-</div>
-
-</div>
-
--   Tags
--   [firewall](/tags/firewall)
--   [howtos](/tags/howtos)
 
 </div>

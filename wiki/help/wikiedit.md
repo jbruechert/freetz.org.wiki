@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -117,22 +113,5 @@ die
 <a href="wikiedit/formatting_guide.html" class="wiki">Formatierungs Guidelines</a>
 sind ein guter nächster Schritt. Alle anderen Punkte ergeben sich dann
 je nach Bedarf.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](wikiedit%3Faction=diff&version=14.html "Version 14 von Izzy: restricted TOC to 2 levels")
-<a href="/timeline?from=2008-10-02T18%3A20%3A10Z&amp;precision=second" class="timeline" title="Siehe Journal am 02.10.2008 18:20:10">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 02.10.2008 18:20:10]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../help.html)
--   [wikiedit](/tags/wikiedit)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 fhzctrl
@@ -25,24 +21,5 @@ weit resourcenschonender; es wird z.B. kein Apache benötigt.
 
 Weiteres bitte den gesetzten Links entnehmen, bis jemand diesen Artikel
 ggf. entsprechend erweitert.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](fhzctrl%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2010-01-08T16%3A57%3A17Z&amp;precision=second" class="timeline" title="Siehe Journal am 08.01.2010 16:57:17">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 08.01.2010 16:57:17]
-
-</div>
-
-</div>
-
--   Tags
--   [addons](/tags/addons)
--   [homeautomation](/tags/homeautomation)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

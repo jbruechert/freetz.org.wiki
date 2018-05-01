@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Aiccu
@@ -230,22 +226,5 @@ ip6tables -A FORWARD -s 2a01:aaa:bbb::/48 -j ACCEPT
 ```
 
 [AddComment?]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](aiccu%3Faction=diff&version=18.html "Version 18 von Spalanzani")
-<a href="/timeline?from=2011-09-09T18%3A20%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.09.2011 18:20:19">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 09.09.2011 18:20:19]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

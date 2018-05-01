@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Wiki Processors
@@ -354,18 +350,5 @@ See also: <a href="WikiMacros.html" class="wiki">WikiMacros</a>,
 <a href="/wiki/TracSyntaxColoring" class="wiki">TracSyntaxColoring</a>,
 <a href="WikiFormatting.html" class="wiki">WikiFormatting</a>,
 <a href="TracGuide.html" class="wiki">TracGuide</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](/wiki/WikiProcessors?action=diff&version=6 "Version 6 von trac")
-<a href="/timeline?from=2012-11-03T15%3A44%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.11.2012 15:44:22">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 03.11.2012 15:44:22]
-
-</div>
-
-</div>
 
 </div>

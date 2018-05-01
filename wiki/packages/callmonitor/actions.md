@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -209,21 +205,5 @@ Third-Party Software
 CallMon2: auf Windows und Linux laufendes Perl-Skript,
 <a href="http://zephyrsoftware.sourceforge.net/?q=fritzbox/callmon2" class="ext-link"><span class="icon">​</span>http://zephyrsoftware.sf.net/</a>
 (dort genaue Informationen zum Einrichten des ganzen!)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](actions%3Faction=diff&version=14.html "Version 14 von humfri")
-<a href="/timeline?from=2010-06-09T09%3A54%3A00Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.06.2010 09:54:00">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 09.06.2010 09:54:00]
-
-</div>
-
-</div>
-
--   Tags
--   [callmonitor](/tags/callmonitor)
 
 </div>

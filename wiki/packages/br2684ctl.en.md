@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 br2684ctl
@@ -219,18 +215,5 @@ udhcpc -i nas0 -s /etc/dhcp/default.script -vvv
 ```
 
 > the number of v's determines the detail of debug packages.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](br2684ctl.en%3Faction=diff&version=4.html "Version 4 von RomMon")
-<a href="/timeline?from=2013-06-12T21%3A03%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 12.06.2013 21:03:58">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 12.06.2013 21:03:58]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 strace
@@ -89,24 +85,5 @@ Weiterführende Links
 -   <a href="http://linux.die.net/man/1/strace" class="ext-link"><span class="icon">​</span>strace Man page</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](strace%3Faction=diff&version=2.html "Version 2 von kriegaex: How to avoid "unfinished" and "resumed" in multi-process or multi-thread logs")
-<a href="/timeline?from=2012-03-08T14%3A07%3A32Z&amp;precision=second" class="timeline" title="Siehe Journal am 08.03.2012 14:07:32">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 08.03.2012 14:07:32]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [programming](/tags/programming)
--   [tools](/tags/tools)
 
 </div>

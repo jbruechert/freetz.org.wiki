@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ltrace
@@ -21,24 +17,5 @@ Weiterführende Links
 -   <a href="http://ols.108.redhat.com/2007/Reprints/branco-Reprint.pdf" class="ext-link"><span class="icon">​</span>PDF paper about ''ltrace'' internals</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ltrace%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-24T08%3A53%3A17Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 08:53:17">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 08:53:17]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [programming](/tags/programming)
--   [tools](/tags/tools)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 HTTP-Requests (getmsg)
@@ -54,18 +50,5 @@ Beispiel:
 Das obere Beispiel bewirkt einen GET-Aufruf an
 <a href="http://192.168.0.111:222/home/phone" class="ext-link"><span class="icon">​</span>http://192.168.0.111:222/home/phone</a>
 mit allen relevanten Daten im Query-String.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](getmsg%3Faction=diff&version=2.html "Version 2 von leinad")
-<a href="/timeline?from=2010-11-20T20%3A01%3A34Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.11.2010 20:01:34">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 20.11.2010 20:01:34]
-
-</div>
-
-</div>
 
 </div>

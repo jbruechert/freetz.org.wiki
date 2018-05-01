@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Kernel Layout
@@ -823,18 +819,5 @@ Legend:
         └── 3490.06.20-identical
             └── 7490.06.20-minor-NAND-code-differences (no toshiba chips)
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](kernel%3Faction=diff&version=80.html "Version 80 von er13")
-<a href="/timeline?from=2017-03-23T23%3A30%3A41Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.03.2017 23:30:41">vor 11 Monaten</a>]{}
-[Zuletzt geändert am 23.03.2017 23:30:41]
-
-</div>
-
-</div>
 
 </div>

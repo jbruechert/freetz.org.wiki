@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ftdi
@@ -132,18 +128,5 @@ Weiterführende Links
     (Schaltbilder mit RS232-Schnittstelle auf Seiten 17+18)
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=143186" class="ext-link"><span class="icon">​</span>Seriellen / V24 Port der FB als virtuellen Port auf Windows PC nutzen</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?p=1137643#post1137643" class="ext-link"><span class="icon">​</span>Mikrocontroller an AVM. Frage zu: Mögliche fritzboxinterne Kommunikation</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ftdi%3Faction=diff&version=5.html "Version 5 von Izzy: Name changed from packages/ftdi to libs/ftdi")
-<a href="/timeline?from=2008-11-10T17%3A09%3A46Z&amp;precision=second" class="timeline" title="Siehe Journal am 10.11.2008 17:09:46">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 10.11.2008 17:09:46]
-
-</div>
-
-</div>
 
 </div>

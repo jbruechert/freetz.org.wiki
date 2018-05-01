@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -413,21 +409,5 @@ Using the dev-tools package to install compiler and tools
 -   before building you have to set the environment by sourcing the
     compiler settings /usr/local/bin/CFLAGS.sh\
     `. /usr/local/bin/CFLAGS.sh`
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](create_cross-compiler_toolchain%3Faction=diff&version=10.html "Version 10 von dirkh")
-<a href="/timeline?from=2015-04-12T00%3A16%3A32Z&amp;precision=second" class="timeline" title="Siehe Journal am 12.04.2015 00:16:32">vor 3 Jahren</a>]{}
-[Zuletzt geändert am 12.04.2015 00:16:32]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
 
 </div>

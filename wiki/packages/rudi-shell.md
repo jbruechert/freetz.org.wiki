@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -148,23 +144,5 @@ ausreichen (*ohne* DS-Mod/Freetz):
     von der Eingabe über die Verarbeitung bis zur Ausgabe. Lediglich,
     wenn der Benutzer selbst Dateien durch Ausgabeumleitung oder
     Datei-Uploads erstellt, wird Platz im Dateisystem benötigt.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](rudi-shell%3Faction=diff&version=2.html "Version 2 von oliver: revised site, ds-mod -> freetz")
-<a href="/timeline?from=2008-09-20T19%3A54%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 19:54:04">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 19:54:04]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

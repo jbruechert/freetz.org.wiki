@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -293,21 +289,5 @@ nicht nötig sein.
     Module kompiliert:
     -   `./kernel/kernel-<kernel-ref>.bin`
     -   `./kernel/modules-<kernel-ref>/`
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](make_kernel%3Faction=diff&version=2.html "Version 2 von Izzy")
-<a href="/timeline?from=2008-09-22T08%3A41%3A00Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 08:41:00">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 08:41:00]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
 
 </div>

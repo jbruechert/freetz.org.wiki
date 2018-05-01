@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -61,23 +57,5 @@ Weiterführende Links
 -   <a href="http://dtach.sourceforge.net" class="ext-link"><span class="icon">​</span>Sourceforge-Projektseite (Englisch)</a>
 -   <a href="http://en.wikipedia.org/wiki/Dtach" class="ext-link"><span class="icon">​</span>Wikipedia (Englisch)</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=176923" class="ext-link"><span class="icon">​</span>Thread for discussion in IP-Phone-Forum.de</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](dtach%3Faction=diff&version=5.html "Version 5 von oliver: Add dtach example by Whoopie")
-<a href="/timeline?from=2009-11-20T08%3A43%3A18Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.11.2009 08:43:18">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 20.11.2009 08:43:18]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

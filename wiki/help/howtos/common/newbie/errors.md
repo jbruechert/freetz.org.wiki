@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Was mache ich, wenn sich meine Box nicht Freetzen lässt
@@ -78,18 +74,5 @@ Hinweis: Wenn möglich bitte keine Screenshots posten.\
 **Wichtig:** Auf jeden Fall musst du die
 <a href="../../../../FAQ#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">.config</a>
 an den neuen Thread anhängen.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](errors%3Faction=diff&version=7.html "Version 7 von oliver: Anleitung überarbeitet")
-<a href="/timeline?from=2013-04-27T11%3A22%3A24Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.04.2013 11:22:24">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 27.04.2013 11:22:24]
-
-</div>
-
-</div>
 
 </div>

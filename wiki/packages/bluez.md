@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 BlueZ 4.x
@@ -158,18 +154,5 @@ Links
 
 -   <a href="http://www.bluez.org/" class="ext-link"><span class="icon">​</span>BlueZ</a>
 -   [Bluez 4.98 patch](/attachment/ticket/602/)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](bluez%3Faction=diff&version=23.html "Version 23 von M66B: Added libexpat size")
-<a href="/timeline?from=2012-08-25T11%3A13%3A05Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.08.2012 11:13:05">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 25.08.2012 11:13:05]
-
-</div>
-
-</div>
 
 </div>

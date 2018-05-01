@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ncftp
@@ -118,24 +114,5 @@ Beispiel:
 ``` {.wiki}
 nohup ncftpput -u freetz -p mypass -P 1234 -m mustermann.no-ip.org /Uploads/ /var/media/ftp/uStor01/User/Mustermann/Downloads/*
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ncftp%3Faction=diff&version=6.html "Version 6 von oliver")
-<a href="/timeline?from=2011-04-30T13%3A04%3A15Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.04.2011 13:04:15">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 30.04.2011 13:04:15]
-
-</div>
-
-</div>
-
--   Tags
--   [filetransfer](/tags/filetransfer)
--   [ftp](/tags/ftp)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

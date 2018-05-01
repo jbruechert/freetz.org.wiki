@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Wählhilfe
@@ -25,18 +21,5 @@ Auflegen ist auch möglich (seit Callmonitor 1.5):
 ``` {.wiki}
 hangup [PORT]
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](dial%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-20T16%3A43%3A03Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 16:43:03">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 16:43:03]
-
-</div>
-
-</div>
 
 </div>

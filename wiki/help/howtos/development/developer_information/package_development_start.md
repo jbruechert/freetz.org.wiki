@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 First steps - How to start your first freetz package
@@ -310,24 +306,5 @@ Trouble shooting
 
 -   [/wiki/help/howtos/development/create\_gui](../create_gui.html)
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=90425" class="ext-link"><span class="icon">​</span>http://www.ip-phone-forum.de/showthread.php?t=90425</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](package_development_start%3Faction=diff&version=64.html "Version 64 von RomMon")
-<a href="/timeline?from=2014-11-22T17%3A38%3A03Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.11.2014 17:38:03">vor 3 Jahren</a>]{}
-[Zuletzt geändert am 22.11.2014 17:38:03]
-
-</div>
-
-</div>
-
--   Tags
--   [development](/tags/development)
--   [howto](/tags/howto)
--   [howtos](/tags/howtos)
--   [packages](../../../../packages.html)
 
 </div>

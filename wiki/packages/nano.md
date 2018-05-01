@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 nano
@@ -23,21 +19,5 @@ export TERM=xterm
 ```
 
 in der rc.custom tut den Trick.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nano%3Faction=diff&version=3.html "Version 3 von christian_schwarz")
-<a href="/timeline?from=2010-02-17T04%3A27%3A49Z&amp;precision=second" class="timeline" title="Siehe Journal am 17.02.2010 04:27:49">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 17.02.2010 04:27:49]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Swap-File anlegen
@@ -47,22 +43,5 @@ eintragen, wo das System es finden kann (also
 geht man im gleichen WebIF noch ins *Dienste* Menü, und startet den
 Swap-Dienst manuell - er findet sich gleich im ersten Block bei den
 *Basis-Paketen*.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](create_swap%3Faction=diff&version=2.html "Version 2 von Izzy: trunk hat es bereits im WebIF")
-<a href="/timeline?from=2008-10-02T07%3A59%3A38Z&amp;precision=second" class="timeline" title="Siehe Journal am 02.10.2008 07:59:38">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 02.10.2008 07:59:38]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../../../help.html)
--   [howtos](/tags/howtos)
 
 </div>

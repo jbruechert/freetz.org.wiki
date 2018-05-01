@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Was sollte ich bei der Erstellung eines neuen Tickets beachten?
@@ -116,18 +112,5 @@ oder <a href="help/irc.html" class="wiki">IRC</a>.
     <a href="WikiFormatting.html" class="wiki">WikiFormatting</a>
 
 [Neues Ticket erstellen](/newticket)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ticket%3Faction=diff&version=71.html "Version 71 von er13: mark some bullet points as being mandatory for defects")
-<a href="/timeline?from=2013-04-01T14%3A28%3A30Z&amp;precision=second" class="timeline" title="Siehe Journal am 01.04.2013 14:28:30">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 01.04.2013 14:28:30]
-
-</div>
-
-</div>
 
 </div>

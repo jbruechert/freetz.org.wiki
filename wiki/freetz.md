@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Freetz gets more from the Box!
@@ -137,18 +133,5 @@ Further Links
 -   <a href="FAQ.html" class="wiki">FAQ - Frequently Asked Questions</a>
 -   <a href="help/howtos.html" class="wiki">How To ... - Documentation of freetz Modifications</a>
 -   <a href="help/howtos/development/developer_information.html" class="wiki">Developer Information</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](freetz.en%3Faction=diff&version=8.html "Version 8 von M66B: Fix typo")
-<a href="/timeline?from=2013-12-13T11%3A05%3A31Z&amp;precision=second" class="timeline" title="Siehe Journal am 13.12.2013 11:05:31">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 13.12.2013 11:05:31]
-
-</div>
-
-</div>
 
 </div>

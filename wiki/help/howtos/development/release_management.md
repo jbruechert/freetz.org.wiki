@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Release Management
@@ -101,22 +97,5 @@ References
 <a href="http://svn.apache.org/repos/asf/subversion/trunk/doc/user/svn-best-practices.html" class="ext-link"><span class="icon">​</span>Subversion Best Practices</a>\
 <a href="/changeset/2" class="changeset" title="nomsg">[2]</a>
 <a href="https://github.com/Freetz/freetz" class="ext-link"><span class="icon">​</span>Freetz Github Mirror</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](release_management%3Faction=diff&version=5.html "Version 5 von er13: update git-repository URL")
-<a href="/timeline?from=2016-04-09T09%3A37%3A27Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.04.2016 09:37:27">vor 23 Monaten</a>]{}
-[Zuletzt geändert am 09.04.2016 09:37:27]
-
-</div>
-
-</div>
-
--   Tags
--   [development](/tags/development)
--   [howtos](/tags/howtos)
 
 </div>

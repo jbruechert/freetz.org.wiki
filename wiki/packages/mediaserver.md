@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -110,23 +106,5 @@ den stabilen Firmwares 29.04.37 und 40.04.37.
 
 Der Mediaserver aus 29.04.95-8221 geht mit den beiden obigen Firmwares
 nicht, dafür aber mit der 29.04.39.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](mediaserver%3Faction=diff&version=3.html "Version 3 von Izzy")
-<a href="/timeline?from=2011-04-11T20%3A02%3A05Z&amp;precision=second" class="timeline" title="Siehe Journal am 11.04.2011 20:02:05">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 11.04.2011 20:02:05]
-
-</div>
-
-</div>
-
--   Tags
--   [audio](/tags/audio)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

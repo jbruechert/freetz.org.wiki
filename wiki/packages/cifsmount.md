@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 cifsmount
@@ -69,23 +65,5 @@ Weiterführende Links
 -   <a href="http://de.wikipedia.org/wiki/Server_Message_Block" class="ext-link"><span class="icon">​</span>Wikipedia Artikel</a>
     zum SMB Protokoll und CIFS
 -   <a href="http://www.obdev.at/resources/sharity/manual/manCifsmount.html" class="ext-link"><span class="icon">​</span>cifsmount Man page</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](cifsmount%3Faction=diff&version=5.html "Version 5 von cuma: refs #1886")
-<a href="/timeline?from=2012-07-18T15%3A01%3A36Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.07.2012 15:01:36">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 18.07.2012 15:01:36]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
--   [samba](/tags/samba)
 
 </div>

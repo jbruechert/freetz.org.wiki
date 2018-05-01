@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 vpnc
@@ -20,25 +16,5 @@ Netzwerk zugänglich sind, abgerufen werden, als ob man direkt mit
 selbigem verbunden wäre.
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](vpnc%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-25T20%3A17%3A45Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.09.2008 20:17:45">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 25.09.2008 20:17:45]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
--   [security](/tags/security)
--   [vpn](/tags/vpn)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -187,18 +183,5 @@ Mod
         Auswahl ist optional.
     -   **Compiler options**: Wer hier etwas ändert muss wissen was er
         tut.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](menuconfig%3Faction=diff&version=8.html "Version 8 von oliver: s/Maßnahmen/Restriktionen/")
-<a href="/timeline?from=2014-05-23T15%3A33%3A37Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.05.2014 15:33:37">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 23.05.2014 15:33:37]
-
-</div>
-
-</div>
 
 </div>

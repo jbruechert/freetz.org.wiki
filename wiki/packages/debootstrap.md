@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Debootstrap
@@ -220,22 +216,5 @@ contrib non-free
 aba das kann sich je nach dist und aktuellem zeitraum ändern
 
 [AddComment?]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](debootstrap%3Faction=diff&version=32.html "Version 32 von Padman: +Erweitert")
-<a href="/timeline?from=2014-06-04T19%3A04%3A50Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.06.2014 19:04:50">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 04.06.2014 19:04:50]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

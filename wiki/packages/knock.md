@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 knockd
@@ -24,25 +20,5 @@ Weiterführende Links:
 -   <a href="http://wiki.hetzner.de/index.php/Knockd" class="ext-link"><span class="icon">​</span>Ein kurzer Workshop zu knockd</a>
 -   <a href="http://blog.roothell.org/archives/146-Portknocking-Tools-Teil-1-knockd.html" class="ext-link"><span class="icon">​</span>Artikel zu &quot;Portknocking&quot;</a>
 -   <a href="http://www.youtube.com/watch?v=EbzrLPf6D7Y" class="ext-link"><span class="icon">​</span>Knockd Demo auf Youtube</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](knock%3Faction=diff&version=3.html "Version 3 von oliver: Name changed from packages/knockd to packages/knock")
-<a href="/timeline?from=2010-11-04T19%3A53%3A31Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.11.2010 19:53:31">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 04.11.2010 19:53:31]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [security](/tags/security)
--   [server](/tags/server)
 
 </div>

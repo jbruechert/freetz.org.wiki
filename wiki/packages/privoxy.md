@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -160,28 +156,5 @@ Diskussion
 Fragen und Anmerkungen zu diesem Paket werden in
 <a href="http://www.ip-phone-forum.de/showthread.php?t=115778" class="ext-link"><span class="icon">​</span>diesem Thread</a>
 diskutiert.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](privoxy%3Faction=diff&version=6.html "Version 6 von M66B: Updated URL")
-<a href="/timeline?from=2011-04-16T17%3A32%3A29Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.04.2011 17:32:29">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 16.04.2011 17:32:29]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [privacy](/tags/privacy)
--   [proxy](/tags/proxy)
--   [server](/tags/server)
--   [transparent](/tags/transparent)
--   [werbung](/tags/werbung)
 
 </div>

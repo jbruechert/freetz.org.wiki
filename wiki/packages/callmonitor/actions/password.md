@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Benutzernamen und Passwörter
@@ -52,18 +48,5 @@ Oder falls die D-Box auf einem anderen als dem Standardport lauscht:
   dboxmessage john:secret@mydbox:3818
   dboxmessage --user=john --password=secret --port=3818 mydbox
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](password%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-20T17%3A03%3A56Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 17:03:56">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 17:03:56]
-
-</div>
-
-</div>
 
 </div>

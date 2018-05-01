@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Onlinechanged-CGI
@@ -37,18 +33,5 @@ auch Onlinechanged ausgeführt werden soll, geht das über den
 der auch zur Anwendung kommt in Problemfällen bei Geräten, wo AVM
 Onlinechanged nicht zuverlässig funktioniert (siehe entsprechendes
 <a href="http://www.ip-phone-forum.de/showthread.php?t=231873" class="ext-link"><span class="icon">​</span>IPPF-Thema</a>).
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](onlinechanged_cgi%3Faction=diff&version=1.html "Version 1 von kriegaex: Initial version")
-<a href="/timeline?from=2012-01-01T16%3A25%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 01.01.2012 16:25:58">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 01.01.2012 16:25:58]
-
-</div>
-
-</div>
 
 </div>

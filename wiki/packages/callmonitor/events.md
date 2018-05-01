@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -66,21 +62,5 @@ Ausgangsereignisse; das Ereignis `in:accept` wird nur intern benutzt):
 [[[![CallMonitor:
 Ereignisse](/screenshots/36?width=490&format=raw&height=465)](/screenshots/36?format=raw "CallMonitor: Ereignisse")[CallMonitor:
 Ereignisse]]]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](events%3Faction=diff&version=2.html "Version 2 von buehmann")
-<a href="/timeline?from=2010-05-27T15%3A00%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.05.2010 15:00:13">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 27.05.2010 15:00:13]
-
-</div>
-
-</div>
-
--   Tags
--   [callmonitor](/tags/callmonitor)
 
 </div>

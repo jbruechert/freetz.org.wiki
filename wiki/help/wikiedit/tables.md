@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -231,22 +227,5 @@ Verbundene Zellen zentriert
 Inhalt Zelle 3-1
 Verbundene Zelle
 Inhalt Zelle 4-1
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](tables%3Faction=diff&version=2.html "Version 2 von Izzy")
-<a href="/timeline?from=2008-09-20T21%3A48%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 21:48:22">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 21:48:22]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../../help.html)
--   [wikiedit](/tags/wikiedit)
 
 </div>

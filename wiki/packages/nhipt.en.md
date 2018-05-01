@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -261,18 +257,5 @@ DOWNLOAD
 > The latest version can be downloaded here:
 > <a href="http://www.ip-phone-forum.de/showpost.php?p=1420252&amp;postcount=1" class="ext-link"><span class="icon">​</span>IPPF Forum</a>,
 > there are also tons of information to read in the forum.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nhipt.en%3Faction=diff&version=9.html "Version 9 von oliver: Fix link")
-<a href="/timeline?from=2010-05-27T13%3A11%3A02Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.05.2010 13:11:02">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 27.05.2010 13:11:02]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 RRDTool
@@ -40,22 +36,5 @@ Weiterführende Links
 -   <a href="http://www.msexchangefaq.de/tools/rrdtool.htm" class="ext-link"><span class="icon">​</span>RRDTool - Warum und Wie?</a>
     (und viele weiterführende Informationen zum Thema)
 -   <a href="http://www.linux-magazin.de/heft_abo/ausgaben/2004/06/daten_ausgesiebt" class="ext-link"><span class="icon">​</span>Linux Magazin: Messdaten mit RRDtool und Perl verwalten</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](rrdtool%3Faction=diff&version=4.html "Version 4 von cuma: typo")
-<a href="/timeline?from=2010-03-01T02%3A20%3A38Z&amp;precision=second" class="timeline" title="Siehe Journal am 01.03.2010 02:20:38">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 01.03.2010 02:20:38]
-
-</div>
-
-</div>
-
--   Tags
--   [monitoring](/tags/monitoring)
--   [packages](../packages.html)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Sundtek DVB Treiber
@@ -58,18 +54,5 @@ Nutzbar z.B. zur Aufzeichnung der Auslastung des Segmentes von
 Kabelinternet mit <a href="rrdstats#segment" class="wiki">RRDstats</a>.
 Es soll damit auch Streaming zu einem Windows PC mit einer aktuellen
 Betaversion des DVB-Viewer via SAT&gt;IP möglich sein.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](sundtek%3Faction=diff&version=4.html "Version 4 von cuma: refs #1945")
-<a href="/timeline?from=2012-11-28T13%3A21%3A11Z&amp;precision=second" class="timeline" title="Siehe Journal am 28.11.2012 13:21:11">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 28.11.2012 13:21:11]
-
-</div>
-
-</div>
 
 </div>

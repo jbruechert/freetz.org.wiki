@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ### rc.&lt;package&gt;
@@ -179,18 +175,5 @@ the FritzBox with the following command:
 This will execute each step, and show the intermediate results. This is
 very helpful to locate an issue.\
 Perform this for 'start', 'stop', and 'status'
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](rc.%3Cpackage%3E%3Faction=diff&version=3.html "Version 3 von RomMon")
-<a href="/timeline?from=2014-04-04T22%3A37%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.04.2014 22:37:58">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 04.04.2014 22:37:58]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 MRTG
@@ -1624,18 +1620,5 @@ parameters](/screenshots/280?width=727&format=raw&height=210)](/screenshots/280?
 as a Service Registry entry parameters]]]
 
 ### Web page examples
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](mrtg.en%3Faction=diff&version=1.html "Version 1 von RomMon")
-<a href="/timeline?from=2014-01-22T21%3A21%3A55Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.01.2014 21:21:55">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 22.01.2014 21:21:55]
-
-</div>
-
-</div>
 
 </div>

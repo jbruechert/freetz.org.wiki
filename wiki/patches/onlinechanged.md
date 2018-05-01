@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Onlinechanged
@@ -56,18 +52,5 @@ modsave
 /etc/init.d/rc.dnsd restart
 logger -t dnsd "IP set to $EXTIP"
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](onlinechanged%3Faction=diff&version=2.html "Version 2 von M66B: Added application example")
-<a href="/timeline?from=2011-04-27T10%3A47%3A43Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.04.2011 10:47:43">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 27.04.2011 10:47:43]
-
-</div>
-
-</div>
 
 </div>

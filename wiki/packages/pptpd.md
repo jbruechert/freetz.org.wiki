@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -73,18 +69,5 @@ clients and Linux PPTP clients.
 
 Quelle und weitere Infos:
 <a href="http://www.poptop.org/" class="ext-link"><span class="icon">​</span>http://www.poptop.org/</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](pptpd%3Faction=diff&version=3.html "Version 3 von oliver: Fix toc")
-<a href="/timeline?from=2009-03-30T17%3A25%3A24Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.03.2009 17:25:24">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 30.03.2009 17:25:24]
-
-</div>
-
-</div>
 
 </div>

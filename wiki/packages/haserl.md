@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Haserl
@@ -80,22 +76,5 @@ Links
 
 -   <a href="http://haserl.sourceforge.net/" class="ext-link"><span class="icon">​</span>Homepage</a>
 -   [Patch for LUA support](/ticket/1326)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](haserl%3Faction=diff&version=2.html "Version 2 von M66B: Added chmod")
-<a href="/timeline?from=2011-05-03T13%3A22%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.05.2011 13:22:04">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 03.05.2011 13:22:04]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
--   [web](/tags/web)
 
 </div>

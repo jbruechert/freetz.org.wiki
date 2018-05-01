@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Shell Coding Conventions
@@ -434,19 +430,6 @@ The proper interpreter magic (aka shebang) for shell script is:
 <div class="code">
 
     #!/bin/sh
-
-</div>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](shell_coding_conventions%3Faction=diff&version=17.html "Version 17 von McNetic: Link auf coding style Vorlage repariert")
-<a href="/timeline?from=2014-01-16T19%3A46%3A31Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.01.2014 19:46:31">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 16.01.2014 19:46:31]
-
-</div>
 
 </div>
 

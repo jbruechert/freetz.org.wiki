@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Freecom MusicPal
@@ -35,18 +31,5 @@ Einige Beispiele:
 
 Zum Anpassen der Standardnachricht kann die Shell-Funktion
 `default_musicpalmessage` überschrieben werden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](musicpal%3Faction=diff&version=2.html "Version 2 von buehmann")
-<a href="/timeline?from=2009-08-30T11%3A43%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.08.2009 11:43:13">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 30.08.2009 11:43:13]
-
-</div>
-
-</div>
 
 </div>

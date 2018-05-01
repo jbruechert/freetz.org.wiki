@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Apache Webserver mit PHP CGI
@@ -235,24 +231,5 @@ Weiterführende Links
 -   <a href="http://de.wikipedia.org/wiki/Php" class="ext-link"><span class="icon">​</span>Wikipedia Artikel</a>
     zu PHP
 -   <a href="http://www.xobztirf.de/selfsite.php?aktion=Apache%20und%20PHP" class="ext-link"><span class="icon">​</span>Apache 1.3.37 und PHP 5.2.0 CGI auf der FritzBox</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](apache%3Faction=diff&version=13.html "Version 13 von shooter3406: Ergänzung, Erweiterung")
-<a href="/timeline?from=2012-02-07T19%3A11%3A52Z&amp;precision=second" class="timeline" title="Siehe Journal am 07.02.2012 19:11:52">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 07.02.2012 19:11:52]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [packages](../packages.html)
--   [server](/tags/server)
--   [web](/tags/web)
 
 </div>

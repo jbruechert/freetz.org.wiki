@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Net-SNMP
@@ -153,18 +149,5 @@ The following wiki page will provide more detailed information to
 installation and configuration:
 
 -   <a href="netsnmp/mrtg.en.html" class="wiki">More detailed information and installation instructions</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](netsnmp.en%3Faction=diff&version=8.html "Version 8 von RomMon")
-<a href="/timeline?from=2014-01-22T21%3A35%3A31Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.01.2014 21:35:31">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 22.01.2014 21:35:31]
-
-</div>
-
-</div>
 
 </div>

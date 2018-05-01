@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -130,19 +126,6 @@ erweitern.
     iptables -I INPUT -i wlan -p tcp --dport 22 -j ACCEPT
     # OpenVPN
     iptables -I INPUT -i wlan -p udp --dport 1194 -j ACCEPT
-
-</div>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](split_wlan_lan%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-22T14%3A44%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 14:44:19">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 14:44:19]
-
-</div>
 
 </div>
 

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 portmap
@@ -30,22 +26,5 @@ Weiterführende Links
     (Englisch)
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](portmap%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-24T19%3A19%3A07Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 19:19:07">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 19:19:07]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

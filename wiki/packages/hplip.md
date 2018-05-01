@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 HPLIP
@@ -17,18 +13,5 @@ zur Verfügung gestellt. Außerdem bietet das Paket die nötige
 Infrastruktur für <a href="hp-utils.html" class="wiki">hp-utils</a>,
 womit man z.B. den Tintenstand und den Druckerzustand in einem
 Web-Interface anzeigen lassen kann.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](hplip%3Faction=diff&version=1.html "Version 1 von tehron")
-<a href="/timeline?from=2009-01-02T10%3A34%3A45Z&amp;precision=second" class="timeline" title="Siehe Journal am 02.01.2009 10:34:45">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 02.01.2009 10:34:45]
-
-</div>
-
-</div>
 
 </div>

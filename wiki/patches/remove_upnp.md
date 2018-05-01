@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -61,21 +57,5 @@ Weiterführende Links
 -   <a href="http://de.wikipedia.org/wiki/Universal_Plug_and_Play" class="ext-link"><span class="icon">​</span>Wikipedia: uPnP</a>
 -   <a href="http://blog.jbbr.net/2008/01/03/fritzbox-schneller-reconnect-unter-linux/" class="ext-link"><span class="icon">​</span>DSL Re-Connect per uPnP</a>
 -   <a href="http://forum.ubuntuusers.de/topic/router-hacken-mit-hilfe-von-upnp/" class="ext-link"><span class="icon">​</span>Router hacken per uPnP</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](remove_upnp%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-19T14%3A53%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.09.2008 14:53:19">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 19.09.2008 14:53:19]
-
-</div>
-
-</div>
-
--   Tags
--   [patches](../patches.html)
 
 </div>

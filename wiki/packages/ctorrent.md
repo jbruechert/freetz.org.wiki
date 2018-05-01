@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 CTorrent
@@ -32,23 +28,5 @@ Weiterführende Links
     bei Sourceforge
 -   enhanced CTorrent
     <a href="http://www.rahul.net/dholmes/ctorrent/userguide.html" class="ext-link"><span class="icon">​</span>User Guide</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ctorrent%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-23T10%3A48%3A49Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.09.2008 10:48:49">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 23.09.2008 10:48:49]
-
-</div>
-
-</div>
-
--   Tags
--   [filetransfer](/tags/filetransfer)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

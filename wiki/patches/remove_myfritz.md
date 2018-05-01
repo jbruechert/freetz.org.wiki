@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Remove MyFritz
@@ -29,18 +25,5 @@ Weiterführende Links
     (für die 7390)
 -   <a href="http://www.wehavemorefun.de/fritzbox/Myfritz.net" class="ext-link"><span class="icon">​</span>Myfritz.net</a>
     im AVM Wiki bei *WeHaveMoreFun.de*
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](remove_myfritz%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2015-09-15T09%3A40%3A27Z&amp;precision=second" class="timeline" title="Siehe Journal am 15.09.2015 09:40:27">vor 2 Jahren</a>]{}
-[Zuletzt geändert am 15.09.2015 09:40:27]
-
-</div>
-
-</div>
 
 </div>

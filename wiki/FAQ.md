@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Freetz-FAQ
@@ -944,21 +940,5 @@ branding**\
 xxx - HWRev 145 (16MB/7270\_V3) - ??? branding - 7270\_V3\
 307 - HWRev 139 (16MB/7270\_V2) - AVME branding International Version?\
 310 - HWRev 139 (16MB/7270\_V2) - AVME branding A-/CH-Version?\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](FAQ.en%3Faction=diff&version=37.html "Version 37 von kriegaex: Corrections concerning config-clean-deps-keep-busybox (harmonisation with German wording)")
-<a href="/timeline?from=2011-11-28T04%3A06%3A03Z&amp;precision=second" class="timeline" title="Siehe Journal am 28.11.2011 04:06:03">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 28.11.2011 04:06:03]
-
-</div>
-
-</div>
-
--   Tags
--   [faq](/tags/faq)
 
 </div>

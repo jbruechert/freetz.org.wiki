@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 owfs
@@ -44,22 +40,5 @@ Weiterführende Links
 -   <a href="http://1wire.org/index.html?target=p_2.html&amp;lang=en-us" class="ext-link"><span class="icon">​</span>A Guide to the 1WRJ45 Standard</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](owfs%3Faction=diff&version=5.html "Version 5 von JackTheSiper")
-<a href="/timeline?from=2010-03-22T20%3A19%3A43Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.03.2010 20:19:43">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 22.03.2010 20:19:43]
-
-</div>
-
-</div>
-
--   Tags
--   [homeautomation](/tags/homeautomation)
--   [packages](../packages.html)
 
 </div>

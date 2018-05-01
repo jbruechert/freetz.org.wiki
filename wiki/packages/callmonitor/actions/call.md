@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Allgemeine Hinweise zu Funktionsaufrufen
@@ -42,18 +38,5 @@ automatisch für die Kodierung der Umgebungsvariablen, die Text enthalten
 
 schreiben, ohne sich Gedanken über Kodierungen (URL- oder printf-)
 machen zu müssen.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](call%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-20T19%3A41%3A43Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 19:41:43">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 19:41:43]
-
-</div>
-
-</div>
 
 </div>

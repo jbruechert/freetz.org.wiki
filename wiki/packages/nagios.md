@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Nagios
@@ -42,24 +38,5 @@ Weiterführende Informationen
 -   <a href="http://de.wikipedia.org/wiki/Nagios" class="ext-link"><span class="icon">​</span>Wikipedia Artikel</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nagios%3Faction=diff&version=3.html "Version 3 von oliver: Add warning")
-<a href="/timeline?from=2009-12-13T14%3A57%3A37Z&amp;precision=second" class="timeline" title="Siehe Journal am 13.12.2009 14:57:37">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 13.12.2009 14:57:37]
-
-</div>
-
-</div>
-
--   Tags
--   [monitoring](/tags/monitoring)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

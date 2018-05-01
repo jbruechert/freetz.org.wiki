@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 The Trac User and Administration Guide
@@ -156,18 +152,5 @@ no further than the
 <a href="http://trac.edgewall.org/wiki/MailingList" class="ext-link"><span class="icon">​</span>MailingList</a>.
 It provides a friendly environment to discuss openly among Trac users
 and developers.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](/wiki/TracGuide?action=diff&version=4 "Version 4 von trac")
-<a href="/timeline?from=2012-11-03T15%3A44%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.11.2012 15:44:22">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 03.11.2012 15:44:22]
-
-</div>
-
-</div>
 
 </div>

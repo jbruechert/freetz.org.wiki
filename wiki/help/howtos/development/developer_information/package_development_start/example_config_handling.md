@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Here some examples using the tools for configuration handling to explain
@@ -39,18 +35,5 @@ To more comfortably obtain the same results:
 or use a shortcut for step 2 and 3:
 
 2.  modsave
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](example_config_handling%3Faction=diff&version=1.html "Version 1 von RomMon")
-<a href="/timeline?from=2014-01-25T12%3A52%3A18Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.01.2014 12:52:18">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 25.01.2014 12:52:18]
-
-</div>
-
-</div>
 
 </div>

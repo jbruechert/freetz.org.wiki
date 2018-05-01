@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 libftdi
@@ -103,18 +99,5 @@ Links
 -   <a href="http://www.ftdichip.com/Support/Utilities.htm#FT_Prog" class="ext-link"><span class="icon">​</span>FT_PROG - EEPROM Programming Utility</a>
     (Windows only)
 -   <a href="http://chinwah-engineering.com/USBProjects.html" class="ext-link"><span class="icon">​</span>USB PROJECTS</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ftdi.en%3Faction=diff&version=1.html "Version 1 von M66B: Moved from packages")
-<a href="/timeline?from=2011-04-20T20%3A54%3A41Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.04.2011 20:54:41">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 20.04.2011 20:54:41]
-
-</div>
-
-</div>
 
 </div>

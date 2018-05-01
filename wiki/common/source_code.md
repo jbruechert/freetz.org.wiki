@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Source code
@@ -84,18 +80,5 @@ firmware updates anymore (more
 ``` {.wiki}
 $ svn co http://svn.freetz.org/tags/ds-0.2.9-p8
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](source_code.en%3Faction=diff&version=5.html "Version 5 von er13: update git-repository URL")
-<a href="/timeline?from=2016-04-09T09%3A12%3A00Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.04.2016 09:12:00">vor 23 Monaten</a>]{}
-[Zuletzt geändert am 09.04.2016 09:12:00]
-
-</div>
-
-</div>
 
 </div>

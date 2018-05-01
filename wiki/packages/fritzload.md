@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 FritzLoad
@@ -50,18 +46,5 @@ jenseits Entpacken auf den Stick könnte dann auch verzichtet werden, und
 FritzLoad wäre zur Fehlersuche jederzeit im Handumdrehen "abziehbar".
 
 Diese Lösung sollte dann auch vom FritzLoad Autor gepflegt werden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](fritzload%3Faction=diff&version=4.html "Version 4 von hippie2000: typo")
-<a href="/timeline?from=2011-10-09T13%3A43%3A49Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.10.2011 13:43:49">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 09.10.2011 13:43:49]
-
-</div>
-
-</div>
 
 </div>

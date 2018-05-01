@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Lynx
@@ -30,23 +26,5 @@ Weiterführende Links
 -   <a href="http://people.cc.ku.edu/~grobe/early-lynx.html" class="ext-link"><span class="icon">​</span>The History of Lynx</a>
 -   <a href="http://brainstormsandraves.com/articles/browsers/lynx/" class="ext-link"><span class="icon">​</span>Tips on using Lynx</a>
 -   <a href="http://de.wikipedia.org/wiki/Liste_von_Webbrowsern" class="ext-link"><span class="icon">​</span>Liste von Web-Browsern</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](lynx%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-24T09%3A08%3A51Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 09:08:51">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 09:08:51]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [web](/tags/web)
 
 </div>

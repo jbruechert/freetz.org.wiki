@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -701,18 +697,5 @@ Meldung im Web-Interface! Kann es sein, daß es notwendig ist die
 betreffenden Daten zu überschreiben (mit binär 0 = Stringende)?
 
 Harald Becker (ralda)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](manipulation_detection%3Faction=diff&version=2.html "Version 2 von oliver: Add debug.cfg")
-<a href="/timeline?from=2012-05-14T14%3A10%3A27Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.05.2012 14:10:27">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 14.05.2012 14:10:27]
-
-</div>
-
-</div>
 
 </div>

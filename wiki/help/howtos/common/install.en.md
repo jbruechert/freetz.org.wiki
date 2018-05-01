@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -649,21 +645,5 @@ Weiterführende Links
     ***Hinweis 20091025: Link existiert nicht (mehr ?)***
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=175564" class="ext-link"><span class="icon">​</span>IPPF Thread</a>
     zum Thema
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](install.en%3Faction=diff&version=14.html "Version 14 von er13: sync "required packages"-section with the German version")
-<a href="/timeline?from=2015-11-24T18%3A20%3A21Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.11.2015 18:20:21">vor 2 Jahren</a>]{}
-[Zuletzt geändert am 24.11.2015 18:20:21]
-
-</div>
-
-</div>
-
--   Tags
--   [howto](/tags/howto)
 
 </div>

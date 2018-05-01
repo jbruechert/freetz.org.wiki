@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -62,21 +58,5 @@ Telefonnummer, Empfänger-Name und dessen Telefonnummer sowie Datum und
 Uhrzeit angezeigt. D.h. die Nachricht wird mit derselben Methode (SOAP)
 wie bei der Benachrichtigung über einen Telefonanruf verschickt, zzgl.
 der o.g. Daten.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](samsung%3Faction=diff&version=1.html "Version 1 von ao: added this section")
-<a href="/timeline?from=2010-05-24T10%3A50%3A27Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.05.2010 10:50:27">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 24.05.2010 10:50:27]
-
-</div>
-
-</div>
-
--   Tags
--   [samsung](/tags/samsung)
 
 </div>

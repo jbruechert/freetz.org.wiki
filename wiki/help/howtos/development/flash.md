@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -615,18 +611,5 @@ Weblinks
 --------
 
 -   <a href="http://gpl.back2roots.org/source/fritzbox/ALL_4.06/GPL-release_kernel/linux/drivers/mtd/maps/avalanche-flash.c" class="ext-link"><span class="icon">​</span>Avalanche MTD Treiber, Kernel 2.4</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](flash%3Faction=diff&version=37.html "Version 37 von hippie2000: Fortsetzung NAND Root")
-<a href="/timeline?from=2014-01-10T15%3A57%3A49Z&amp;precision=second" class="timeline" title="Siehe Journal am 10.01.2014 15:57:49">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 10.01.2014 15:57:49]
-
-</div>
-
-</div>
 
 </div>

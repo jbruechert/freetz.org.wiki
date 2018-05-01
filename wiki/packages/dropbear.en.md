@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Dropbear
@@ -47,18 +43,5 @@ password.\
 Selecting to edit the authorized\_keys file will redirect you to SSH
 &gt; authorized\_keys\
 Look at the [authorized\_key](authorized-keys.html) page for more info.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](dropbear.en%3Faction=diff&version=1.html "Version 1 von RomMon")
-<a href="/timeline?from=2012-09-09T21%3A07%3A53Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.09.2012 21:07:53">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 09.09.2012 21:07:53]
-
-</div>
-
-</div>
 
 </div>

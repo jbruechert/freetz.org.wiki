@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Demos Commander
@@ -23,23 +19,5 @@ die Entwicklung des "Demos Commander" zugunsten des "Bash Commander"
 eingestellt wurde - daher ist hier kaum damit zu rechnen, dass
 eventuelle "Feature Requests" noch Berücksichtigung finden werden. Auch
 eventuell gefundene Bugs darf man wahrscheinlich behalten…
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](deco%3Faction=diff&version=2.html "Version 2 von oliver: revised site")
-<a href="/timeline?from=2008-09-20T21%3A42%3A40Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 21:42:40">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 21:42:40]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Network Direct Attached Storage (NDAS) ist ein proprietäres System zur
@@ -326,18 +322,5 @@ Referenzen
 
 \[1\]
 <a href="http://de.wikipedia.org/wiki/Network_Direct_Attached_Storage" class="ext-link"><span class="icon">​</span>Wikipedia Seite zu NDAS</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ndas%3Faction=diff&version=2.html "Version 2 von oliver: Disable Links in ndas README")
-<a href="/timeline?from=2010-07-24T15%3A02%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.07.2010 15:02:19">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 24.07.2010 15:02:19]
-
-</div>
-
-</div>
 
 </div>

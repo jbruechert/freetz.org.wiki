@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -89,18 +85,5 @@ ist auch im Script
 <a href="http://www.xbmc.de/xbmc/download.php?view.150" class="ext-link"><span class="icon">​</span>xbmcfritz</a>
 enthalten, das zusätzlich die Anruferliste der FritzBox auf der XBox
 darstellen kann.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](xbox%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-20T16%3A37%3A17Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 16:37:17">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 16:37:17]
-
-</div>
-
-</div>
 
 </div>

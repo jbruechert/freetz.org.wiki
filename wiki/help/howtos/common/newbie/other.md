@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Sonstige Infos für Newbie's
@@ -714,39 +710,5 @@ b.)
 <a href="http://www.ip-phone-forum.de/showthread.php?p=313356" class="ext-link"><span class="icon">​</span>Hilfe aus dem IPPF</a>\
 c.)
 <a href="http://www.jux-net.info/jux2/docs/sys100/comm_13.html" class="ext-link"><span class="icon">​</span>weitere Homepage</a>\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](other%3Faction=diff&version=44.html "Version 44 von gismotro")
-<a href="/timeline?from=2014-07-06T16%3A32%3A39Z&amp;precision=second" class="timeline" title="Siehe Journal am 06.07.2014 16:32:39">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 06.07.2014 16:32:39]
-
-</div>
-
-</div>
-
-<div id="attachments">
-
-### Anhänge [(2)]
-
-<div>
-
--   [user.sh](/attachment/wiki/help/howtos/common/newbie/other/user.sh "Anhang ansehen")<a href="/raw-attachment/wiki/help/howtos/common/newbie/other/user.sh" class="trac-rawlink" title="Download">​</a>
-    ([392 Byte]) - hinzugefügt von *oliver*
-    <a href="/timeline?from=2010-08-21T16%3A49%3A16Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.08.2010 16:49:16">vor 8 Jahren</a>.
--   [vsftpd.zip](/attachment/wiki/help/howtos/common/newbie/other/vsftpd.zip "Anhang ansehen")<a href="/raw-attachment/wiki/help/howtos/common/newbie/other/vsftpd.zip" class="trac-rawlink" title="Download">​</a>
-    ([1.0 KB]) - hinzugefügt von *gismotro*
-    <a href="/timeline?from=2013-04-22T13%3A03%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.04.2013 13:03:19">vor 5 Jahren</a>.
-    “User Dateien für VSFTPD”
-
-Alle Anhänge herunterladen als:
-[.zip](/zip-attachment/wiki/help/howtos/common/newbie/other/)
-
-</div>
-
-</div>
 
 </div>

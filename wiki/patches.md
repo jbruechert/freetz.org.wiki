@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Freetz Patches
@@ -314,21 +310,5 @@ die Zeitsysnchronisation funktionieren weiterhin.
 Ermöglicht das Ausführen von Skripten bei einer Änderung des
 Online-Statuses der Box
 -
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](patches%3Faction=diff&version=40.html "Version 40 von Izzy")
-<a href="/timeline?from=2015-09-15T09%3A29%3A57Z&amp;precision=second" class="timeline" title="Siehe Journal am 15.09.2015 09:29:57">vor 2 Jahren</a>]{}
-[Zuletzt geändert am 15.09.2015 09:29:57]
-
-</div>
-
-</div>
-
--   Tags
--   [patches](patches.html)
 
 </div>

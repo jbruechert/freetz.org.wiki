@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 MiniDLNA
@@ -23,18 +19,5 @@ Links
 
 Projektseite:
 <a href="http://sourceforge.net/projects/minidlna/" class="ext-link"><span class="icon">​</span>http://sourceforge.net/projects/minidlna/</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](minidlna%3Faction=diff&version=1.html "Version 1 von cuma")
-<a href="/timeline?from=2012-08-07T19%3A26%3A26Z&amp;precision=second" class="timeline" title="Siehe Journal am 07.08.2012 19:26:26">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 07.08.2012 19:26:26]
-
-</div>
-
-</div>
 
 </div>

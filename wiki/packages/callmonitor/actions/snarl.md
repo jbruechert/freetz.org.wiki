@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <a href="http://www.fullphat.net/index.php" class="ext-link"><span class="icon">​</span>Snarl</a>
@@ -56,18 +52,5 @@ Callmonitor entsprechend anpassen bzw. erweitern.
 > Wichtig: "Curl" oder "getmsg" können [nicht] benutzt werden, diese
 > sind nur für das HTTP (Protokoll) geeignet und funktionieren nicht mit
 > dem SNP von Snarl.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](snarl%3Faction=diff&version=21.html "Version 21 von oliver: Use screenshots macro")
-<a href="/timeline?from=2010-06-09T12%3A52%3A43Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.06.2010 12:52:43">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 09.06.2010 12:52:43]
-
-</div>
-
-</div>
 
 </div>

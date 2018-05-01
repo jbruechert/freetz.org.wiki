@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Trac Macros
@@ -433,10 +429,6 @@ The `group` parameter determines how the list is presented:
 
 `group=none`
 :   The pages are presented in a single bulleted list.
-
-</div>
-
-</div>
 
 </div>
 

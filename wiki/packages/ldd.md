@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ldd
@@ -25,24 +21,5 @@ Weiterführende Links
 -   <a href="http://docsun.cites.uiuc.edu/sun_docs/C/solaris_9/SUNWdev/LLM/p14.html" class="ext-link"><span class="icon">​</span>Linker and Libraries guide</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ldd%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-24T08%3A47%3A56Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 08:47:56">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 08:47:56]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [programming](/tags/programming)
--   [tools](/tags/tools)
 
 </div>

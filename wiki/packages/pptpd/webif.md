@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -85,18 +81,5 @@ Siehe dazu auch folgende Paketen:
 
 -   <a href="../virtualip.html" class="wiki">Virtual IP</a>
 -   <a href="../avm-firewall.html" class="wiki">AVM Firewall CGI</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](webif%3Faction=diff&version=6.html "Version 6 von oliver: Align screenshot")
-<a href="/timeline?from=2011-07-18T09%3A33%3A05Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.07.2011 09:33:05">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 18.07.2011 09:33:05]
-
-</div>
-
-</div>
 
 </div>

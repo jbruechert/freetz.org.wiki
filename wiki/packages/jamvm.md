@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 JamVM
@@ -46,21 +42,5 @@ Weiterführende Links
 -   <a href="http://bugblogger.com/java-vms-compared-160/" class="ext-link"><span class="icon">​</span>Vergleich verschiedener JVMs</a>
 -   <a href="http://en.wikipedia.org/wiki/List_of_Java_virtual_machines" class="ext-link"><span class="icon">​</span>List of JVMs</a>
 -   <a href="http://en.wikipedia.org/wiki/Free_Java_implementations" class="ext-link"><span class="icon">​</span>freie Java Implementierungen</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](jamvm%3Faction=diff&version=2.html "Version 2 von oliver: Add hint to mini.jar")
-<a href="/timeline?from=2009-10-13T20%3A06%3A39Z&amp;precision=second" class="timeline" title="Siehe Journal am 13.10.2009 20:06:39">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 13.10.2009 20:06:39]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
 
 </div>

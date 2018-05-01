@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -137,22 +133,5 @@ Weiterführende Threads im IPPF
 <a href="http://www.ip-phone-forum.de/showthread.php?t=186260" class="ext-link"><span class="icon">​</span>[gelöst] WebDAV: davfs2_1.conf &lt;&gt; davfs2.conf</a>\
 <a href="http://www.ip-phone-forum.de/showthread.php?t=115302" class="ext-link"><span class="icon">​</span>[gelöst] WebDAV-zu-Mountpoint für die Fritz!Box</a>\
 <a href="http://www.ip-phone-forum.de/showthread.php?t=114558" class="ext-link"><span class="icon">​</span>[gelöst] WebDAV-zu-Netzwerklaufwerk-Umsetzung auf der Fritzbox</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](davfs2%3Faction=diff&version=15.html "Version 15 von oliver: Alternativer Weg zum Zertifikat (http://www.ip-phone-forum.de/showthread.php?t=242655&p=1878159)")
-<a href="/timeline?from=2012-12-16T10%3A16%3A44Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.12.2012 10:16:44">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 16.12.2012 10:16:44]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
 
 </div>

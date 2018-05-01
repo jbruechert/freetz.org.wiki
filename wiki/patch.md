@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -228,18 +224,5 @@ Links
 
 <a href="http://en.wikipedia.org/wiki/Diff" class="ext-link"><span class="icon">​</span>Wikipedia Artikel zu diff (Englisch)</a>
 <a href="http://en.wikipedia.org/wiki/Patch_(Unix)" class="ext-link"><span class="icon">​</span>Wikipedia Artikel zu patch (Englisch)</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](patch%3Faction=diff&version=8.html "Version 8 von oliver: Update patch info")
-<a href="/timeline?from=2011-07-11T08%3A27%3A53Z&amp;precision=second" class="timeline" title="Siehe Journal am 11.07.2011 08:27:53">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 11.07.2011 08:27:53]
-
-</div>
-
-</div>
 
 </div>

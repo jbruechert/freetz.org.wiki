@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 **Index by Title** |
@@ -1816,18 +1812,5 @@
 |     ([de](/wiki/visualise_makefil |                                   |
 | e.))                              |                                   |
 +-----------------------------------+-----------------------------------+
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](/wiki/TitleIndex?action=diff&version=2 "Version 2 von trac")
-<a href="/timeline?from=2010-04-12T07%3A17%3A16Z&amp;precision=second" class="timeline" title="Siehe Journal am 12.04.2010 07:17:16">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 12.04.2010 07:17:16]
-
-</div>
-
-</div>
 
 </div>

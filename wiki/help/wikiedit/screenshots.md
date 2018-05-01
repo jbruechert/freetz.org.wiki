@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -154,22 +150,5 @@ Screenshots referenzieren
 
 -   Weitere Informationen finden sich auf der
     <a href="http://trac-hacks.org/wiki/ScreenshotsPlugin" class="ext-link"><span class="icon">​</span>Projektseite</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](screenshots%3Faction=diff&version=3.html "Version 3 von oliver: Fix screenshot")
-<a href="/timeline?from=2009-11-08T10%3A17%3A24Z&amp;precision=second" class="timeline" title="Siehe Journal am 08.11.2009 10:17:24">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 08.11.2009 10:17:24]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../../help.html)
--   [wikiedit](/tags/wikiedit)
 
 </div>

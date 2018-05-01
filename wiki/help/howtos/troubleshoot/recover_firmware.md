@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Original Firmware wiederherstellen
@@ -28,22 +24,5 @@ mit `make clean`, `make dirclean` oder `make distclean` bereinigt wurde,
 und noch eine für die Box passende Konfiguartion des Mods vorhanden ist.
 In diesem Fall lädt `make recover` die unmodifizierte original Firmware
 auf die Box.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](recover_firmware%3Faction=diff&version=2.html "Version 2 von oliver: revised site")
-<a href="/timeline?from=2008-09-21T22%3A54%3A15Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.09.2008 22:54:15">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 21.09.2008 22:54:15]
-
-</div>
-
-</div>
-
--   Tags
--   [firmware](/tags/firmware)
--   [howtos](/tags/howtos)
 
 </div>

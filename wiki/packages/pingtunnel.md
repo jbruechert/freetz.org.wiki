@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 pingtunnel
@@ -93,23 +89,5 @@ Weiterführende Links
     (Blog Artikel)
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](pingtunnel%3Faction=diff&version=12.html "Version 12 von M66B: Remark about max. tunnels")
-<a href="/timeline?from=2011-04-13T15%3A58%3A38Z&amp;precision=second" class="timeline" title="Siehe Journal am 13.04.2011 15:58:38">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 13.04.2011 15:58:38]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tunnel](/tags/tunnel)
 
 </div>

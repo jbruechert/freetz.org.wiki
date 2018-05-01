@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 FritzBox als Printserver für mehrere Drucker
@@ -49,21 +45,5 @@ Weiterführende Links
 
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=161756" class="ext-link"><span class="icon">​</span>http://www.ip-phone-forum.de/showthread.php?t=161756</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=195811" class="ext-link"><span class="icon">​</span>http://www.ip-phone-forum.de/showthread.php?t=195811</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](multpile_printers%3Faction=diff&version=1.html "Version 1 von oliver: Add ippf post to multiple_printers page")
-<a href="/timeline?from=2011-03-21T15%3A58%3A31Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.03.2011 15:58:31">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 21.03.2011 15:58:31]
-
-</div>
-
-</div>
-
--   Tags
--   [patches](../patches.html)
 
 </div>

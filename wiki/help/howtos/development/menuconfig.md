@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -377,21 +373,5 @@ Oder so:
 ... MK-Code ...
 }}}
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](menuconfig%3Faction=diff&version=14.html "Version 14 von badmaxx: schreibfehler behoben")
-<a href="/timeline?from=2012-08-30T19%3A07%3A01Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.08.2012 19:07:01">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 30.08.2012 19:07:01]
-
-</div>
-
-</div>
-
--   Tags
--   [development](/tags/development)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -60,21 +56,5 @@ Wartung*.
 [[[![Callmonitor:
 Wartung](/screenshots/24?width=500&format=raw&height=294)](/screenshots/24?format=raw "Callmonitor: Wartung")[[Callmonitor:
 Wartung](/screenshots/24 "Callmonitor: Wartung")]]]\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](maintenance%3Faction=diff&version=5.html "Version 5 von oliver")
-<a href="/timeline?from=2011-05-05T07%3A38%3A55Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.05.2011 07:38:55">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 05.05.2011 07:38:55]
-
-</div>
-
-</div>
-
--   Tags
--   [callmonitor](/tags/callmonitor)
 
 </div>

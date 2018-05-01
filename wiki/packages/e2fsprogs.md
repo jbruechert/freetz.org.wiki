@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 e2fsprogs
@@ -30,22 +26,5 @@ bei
 <a href="http://en.wikipedia.org/wiki/E2fsprogs" class="ext-link"><span class="icon">​</span>Wikipedia</a>
 und im inoffiziellen
 <a href="http://wehavemorefun.de/fritzbox/PACKAGE_E2FSPROGS" class="ext-link"><span class="icon">​</span>FRITZ!Box Wiki</a>.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](e2fsprogs%3Faction=diff&version=2.html "Version 2 von hippie2000")
-<a href="/timeline?from=2011-08-06T21%3A15%3A36Z&amp;precision=second" class="timeline" title="Siehe Journal am 06.08.2011 21:15:36">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 06.08.2011 21:15:36]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
 
 </div>

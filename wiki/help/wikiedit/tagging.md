@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -131,22 +127,5 @@ Artikeltext verloren - was wohl ein Bug im Tags-Plugin zu sein scheint.
 Ähnlich verhält es sich beim Umbenennen einer Seite: Laut Dokumentation
 des Tags-Plugins sollte man hier zunächst die Tags entfernen, den
 Artikel umbenennen, und schließlich die Tags wieder hinzufügen.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](tagging%3Faction=diff&version=4.html "Version 4 von oliver: Use TracLinks")
-<a href="/timeline?from=2008-10-20T14%3A48%3A49Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.10.2008 14:48:49">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.10.2008 14:48:49]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../../help.html)
--   [wikiedit](/tags/wikiedit)
 
 </div>

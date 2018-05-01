@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 lsof
@@ -26,22 +22,5 @@ cron        353     root  cwd   VDIR  222,5      512 254550 /var -- atjobs
 
 Weitere Informationen finden sich u.a. bei
 <a href="http://en.wikipedia.org/wiki/Lsof" class="ext-link"><span class="icon">​</span>Wikipedia</a>.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](lsof%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-22T13%3A33%3A21Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 13:33:21">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 13:33:21]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
 
 </div>

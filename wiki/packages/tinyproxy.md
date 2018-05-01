@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Tinyproxy
@@ -57,24 +53,5 @@ After some use:
 -   VmRSS: 508 kB
 
 Privoxy will use twice as much.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](tinyproxy%3Faction=diff&version=9.html "Version 9 von M66B: typo")
-<a href="/timeline?from=2011-05-15T07%3A38%3A01Z&amp;precision=second" class="timeline" title="Siehe Journal am 15.05.2011 07:38:01">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 15.05.2011 07:38:01]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [proxy](/tags/proxy)
--   [web](/tags/web)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Trac Macros
@@ -118,9 +114,5 @@ A list of 3 most recently changed wiki pages starting with 'Trac':
 |                                   |                                   |
 |                                   | </div>                            |
 +-----------------------------------+-----------------------------------+
-
-</div>
-
-</div>
 
 </div>

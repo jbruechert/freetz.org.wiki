@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Empty
@@ -19,24 +15,5 @@ usw. arbeiten sollen. In einigen Fällen kann *Empty* der einfachste
 Ersatz für
 <a href="http://expect.nist.gov/" class="ext-link"><span class="icon">​</span>TCL/expect</a>
 und ähnliche Programmiertools sein.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](empty%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-23T11%3A23%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.09.2008 11:23:19">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 23.09.2008 11:23:19]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [programming](/tags/programming)
--   [tools](/tags/tools)
 
 </div>

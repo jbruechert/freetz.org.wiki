@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ### **Was ist digitemp?**
@@ -127,23 +123,5 @@ rc.rrdstats start
     "<a href="http://www.ip-phone-forum.de/showthread.php?t=183491" class="ext-link"><span class="icon">​</span>[Trunk #3003] Visualisierung von DigiTemp</a>"
     im IP-Phone-Forum (nicht auf Trunk [\#3003] beschränkt, sondern
     stetig aktualisiert)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](digitemp%3Faction=diff&version=9.html "Version 9 von ralf")
-<a href="/timeline?from=2014-03-22T15%3A55%3A37Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.03.2014 15:55:37">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 22.03.2014 15:55:37]
-
-</div>
-
-</div>
-
--   Tags
--   [homeautomation](/tags/homeautomation)
--   [packages](../packages.html)
--   [usb](/tags/usb)
 
 </div>

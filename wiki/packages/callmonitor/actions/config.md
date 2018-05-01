@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -163,18 +159,5 @@ erforderlich, um die Funktionen anzuzeigen oder zu ändern. Alternativ
 lassen sich diese mit dem
 <a href="http://wehavemorefun.de/fritzbox/index.php/Ctlmgr_ctl" class="ext-link"><span class="icon">​</span>ctlmgr_ctl</a>
 von AVM bearbeiten.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](config%3Faction=diff&version=9.html "Version 9 von buehmann")
-<a href="/timeline?from=2012-11-01T12%3A12%3A28Z&amp;precision=second" class="timeline" title="Siehe Journal am 01.11.2012 12:12:28">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 01.11.2012 12:12:28]
-
-</div>
-
-</div>
 
 </div>

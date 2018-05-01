@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 SANE
@@ -236,24 +232,5 @@ Weiterführende Links
 -   <a href="http://www.xsane.org/" class="ext-link"><span class="icon">​</span>XSane</a>
 -   <a href="http://hplipopensource.com/" class="ext-link"><span class="icon">​</span>HPLIP</a>
 -   <a href="http://hplipopensource.com/hplip-web/supported_devices/index.html" class="ext-link"><span class="icon">​</span>Von HPLIP unterstützte Geräte</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](sane-backends%3Faction=diff&version=22.html "Version 22 von hippie2000")
-<a href="/timeline?from=2013-09-17T17%3A39%3A57Z&amp;precision=second" class="timeline" title="Siehe Journal am 17.09.2013 17:39:57">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 17.09.2013 17:39:57]
-
-</div>
-
-</div>
-
--   Tags
--   [hardware](/tags/hardware)
--   [packages](../packages.html)
--   [scanner](/tags/scanner)
--   [usb](/tags/usb)
 
 </div>

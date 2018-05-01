@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 iodine
@@ -89,23 +85,5 @@ DNS-server on another port with this switch:
 ``` {.wiki}
 -b 5353
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](iodine%3Faction=diff&version=11.html "Version 11 von M66B: Added forwarding")
-<a href="/timeline?from=2011-03-30T16%3A53%3A56Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.03.2011 16:53:56">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 30.03.2011 16:53:56]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tunnel](/tags/tunnel)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -623,18 +619,5 @@ Viel Spaß beim Herumspielen.
 ![:-)](../../../../chrome/wikiextras-icons-16/smiley.png)
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](analyse_image_names%3Faction=diff&version=3.html "Version 3 von kriegaex: Minor changes in wiki mark-up")
-<a href="/timeline?from=2012-01-29T13%3A11%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 29.01.2012 13:11:04">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 29.01.2012 13:11:04]
-
-</div>
-
-</div>
 
 </div>

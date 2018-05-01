@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 RADVD
@@ -135,18 +131,5 @@ If you have a similar problem you can try the following:\
       netsh int ipv6 reset c:\ipv6_reset.log
       netsh interface isatap set state enabled
     ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](radvd.en%3Faction=diff&version=3.html "Version 3 von RomMon")
-<a href="/timeline?from=2012-10-08T18%3A02%3A00Z&amp;precision=second" class="timeline" title="Siehe Journal am 08.10.2012 18:02:00">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 08.10.2012 18:02:00]
-
-</div>
-
-</div>
 
 </div>

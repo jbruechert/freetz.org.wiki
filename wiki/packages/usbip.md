@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 USB/IP
@@ -51,23 +47,5 @@ Weiterführende Links
     <a href="https://sourceforge.net/projects/usbip/files/usbip_windows/" class="ext-link"><span class="icon">​</span>usbip_windows_v0.1.0.0_signed.zip</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](usbip%3Faction=diff&version=8.html "Version 8 von cuma")
-<a href="/timeline?from=2011-02-22T23%3A38%3A45Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.02.2011 23:38:45">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 22.02.2011 23:38:45]
-
-</div>
-
-</div>
-
--   Tags
--   [hardware](/tags/hardware)
--   [packages](../packages.html)
--   [usb](/tags/usb)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -295,21 +291,5 @@ Benachrichtigung per Email bei Faxempfang:
 ``` {.wiki}
 in:disconnect ^ 0401234567$ mailmessage -s "Faxeingang von $SOURCE"
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](listeners%3Faction=diff&version=13.html "Version 13 von webhilfe: Einige Beispiele")
-<a href="/timeline?from=2013-12-14T23%3A14%3A59Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.12.2013 23:14:59">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 14.12.2013 23:14:59]
-
-</div>
-
-</div>
-
--   Tags
--   [callmonitor](/tags/callmonitor)
 
 </div>

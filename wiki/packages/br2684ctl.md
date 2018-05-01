@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 br2684ctl
@@ -24,22 +20,5 @@ Weiterführende Informationen
 -   <a href="http://home.sch.bme.hu/~cell/br2684/" class="ext-link"><span class="icon">​</span>Homepage of 2684 bridge under Linux</a>
 -   <a href="http://home.sch.bme.hu/~cell/br2684/USAGE.br2684" class="ext-link"><span class="icon">​</span>Tutorial written by Joonbum Byun</a>
 -   <a href="http://www.tldp.org/HOWTO/ATM-Linux-HOWTO/" class="ext-link"><span class="icon">​</span>Linux ATM Howto</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](br2684ctl%3Faction=diff&version=3.html "Version 3 von RomMon")
-<a href="/timeline?from=2013-06-03T18%3A44%3A08Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.06.2013 18:44:08">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 03.06.2013 18:44:08]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

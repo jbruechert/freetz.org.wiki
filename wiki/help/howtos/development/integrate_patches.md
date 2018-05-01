@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -294,21 +290,5 @@ aktuellen Verzeichnis liegen:
 
 Nun ist der Patch in den entpackten Freetz eingespielt und man kann mit
 dem Erstellen des Image fortfahren.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](integrate_patches%3Faction=diff&version=3.html "Version 3 von Izzy")
-<a href="/timeline?from=2008-09-22T08%3A40%3A08Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 08:40:08">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 08:40:08]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
 
 </div>

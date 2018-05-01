@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 autofs
@@ -93,18 +89,5 @@ Momentan nicht möglich, da
 <a href="http://sourceforge.net/projects/curlftpfs/" class="ext-link"><span class="icon">​</span>CurlFtpFS</a>
 momentan nicht in Freetz verfügbar ist. Siehe auch
 <a href="https://wiki.archlinux.org/index.php/Autofs" class="ext-link"><span class="icon">​</span>archLinux Wiki</a>.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](autofs%3Faction=diff&version=7.html "Version 7 von cuma: fix renamed page")
-<a href="/timeline?from=2012-11-10T13%3A02%3A50Z&amp;precision=second" class="timeline" title="Siehe Journal am 10.11.2012 13:02:50">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 10.11.2012 13:02:50]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -130,23 +126,5 @@ Weiterführende Links
 
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=176375" class="ext-link"><span class="icon">​</span>IPPF Thread</a>:
     POP3/IMAP Konten mit *checkmaild*
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](checkmaild%3Faction=diff&version=4.html "Version 4 von oliver: Update checkmaild description")
-<a href="/timeline?from=2011-06-17T17%3A39%3A32Z&amp;precision=second" class="timeline" title="Siehe Journal am 17.06.2011 17:39:32">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 17.06.2011 17:39:32]
-
-</div>
-
-</div>
-
--   Tags
--   [im](/tags/im)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

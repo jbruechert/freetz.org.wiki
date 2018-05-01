@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Quagga
@@ -40,24 +36,5 @@ Weiterführende Links
 -   <a href="http://martybugs.net/wireless/openwrt/quagga.cgi" class="ext-link"><span class="icon">​</span>Quagga auf OpenWRT</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](quagga%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-24T19%3A37%3A12Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 19:37:12">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 19:37:12]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
 
 </div>

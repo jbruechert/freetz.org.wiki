@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <a href="Impressum.html" class="wiki">Impressum</a>
@@ -47,18 +43,5 @@ verlinkten Seiten bestehen, bitten wir um sofortige Benachrichtigung.
 Der Anbieter wird dann so schnell wie möglich reagieren und ggf. die
 betroffenen Inhalte korrigieren bzw. beseitigen. Dies gilt vor allem für
 eventuelle Fälle von Urheberrechtsverletzungen.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](Impressum%3Faction=diff&version=2.html "Version 2 von oliver: Fix Impressum")
-<a href="/timeline?from=2011-01-12T12%3A58%3A56Z&amp;precision=second" class="timeline" title="Siehe Journal am 12.01.2011 12:58:56">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 12.01.2011 12:58:56]
-
-</div>
-
-</div>
 
 </div>

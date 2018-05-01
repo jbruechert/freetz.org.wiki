@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 igmpproxy
@@ -80,23 +76,5 @@ Weiterführende Links
 
 -   <a href="http://sourceforge.net/projects/igmpproxy/" class="ext-link"><span class="icon">​</span>igmpproxy SourceForge</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=208004&amp;highlight=aontv" class="ext-link"><span class="icon">​</span>IPPF-Thread: AONTV mit der FritzBox</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](igmpproxy%3Faction=diff&version=4.html "Version 4 von oliver: Fix link")
-<a href="/timeline?from=2010-05-27T13%3A09%3A18Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.05.2010 13:09:18">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 27.05.2010 13:09:18]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
 
 </div>

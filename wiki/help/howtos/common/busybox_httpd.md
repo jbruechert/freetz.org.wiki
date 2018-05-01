@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -196,18 +192,5 @@ Weiterführende Links
 --------------------
 
 -   <a href="http://www.ip-phone-forum.de/showthread.php?p=1211135" class="ext-link"><span class="icon">​</span>IPPF Artikel</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](busybox_httpd%3Faction=diff&version=2.html "Version 2 von elmicha")
-<a href="/timeline?from=2010-10-03T15%3A12%3A55Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.10.2010 15:12:55">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 03.10.2010 15:12:55]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Paketverwaltung für Freetz
@@ -129,18 +125,5 @@ Siehe auch
 [/ticket/1173](/ticket/1173)
 
 [AddComment?]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](package_development_dynamic%3Faction=diff&version=11.html "Version 11 von Spalanzani: Link aktualisiert")
-<a href="/timeline?from=2011-12-30T16%3A37%3A52Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.12.2011 16:37:52">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 30.12.2011 16:37:52]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 FAQ
@@ -260,21 +256,5 @@ ka_removeVariable ds_off
 
 Ergänzender Hinweis: Analog schaltet `dbg_off=y` das Abarbeiten der
 debug.cfg beim Starten ab.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](fritz_faq%3Faction=diff&version=22.html "Version 22 von fr0tz: Korrektur")
-<a href="/timeline?from=2013-06-28T08%3A24%3A11Z&amp;precision=second" class="timeline" title="Siehe Journal am 28.06.2013 08:24:11">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 28.06.2013 08:24:11]
-
-</div>
-
-</div>
-
--   Tags
--   [faq](/tags/faq)
 
 </div>

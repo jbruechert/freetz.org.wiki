@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -521,21 +517,5 @@ NFS-Share mounten
 Mit dem <a href="../../../packages/nfs.html" class="wiki">NFS Paket</a>
 lässt sich gleiches erreichen wie mit WebDAV (s.o.), nur etwas stabiler
 ![:)](../../../../chrome/wikiextras-icons-16/smiley.png)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](integrate_own_files%3Faction=diff&version=17.html "Version 17 von hippie2000")
-<a href="/timeline?from=2015-01-04T17%3A46%3A43Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.01.2015 17:46:43">vor 3 Jahren</a>]{}
-[Zuletzt geändert am 04.01.2015 17:46:43]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -73,23 +69,5 @@ anderen PCs) aufwecken lässt. Hierdurch ist sichergestellt, dass der PC
 richtig konfiguriert ist. Weiterhin kann man statt dem Busybox
 `ether-wake` Applet das <a href="wol.html" class="wiki">wol</a> Binary
 probieren.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](wol%3Faction=diff&version=4.html "Version 4 von oliver: Merge wol-cgi into wol")
-<a href="/timeline?from=2010-11-04T19%3A29%3A44Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.11.2010 19:29:44">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 04.11.2010 19:29:44]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [network](/tags/network)
--   [wol](/tags/wol)
 
 </div>

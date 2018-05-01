@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 vim
@@ -41,23 +37,5 @@ Weiterführende Links
 -   <a href="http://www.learn2use.de/tag/Vim" class="ext-link"><span class="icon">​</span>vim Videotutorials</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](vim%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-25T20%3A32%3A34Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.09.2008 20:32:34">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 25.09.2008 20:32:34]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -122,22 +118,5 @@ Weiterführende Links
 -   <a href="callmonitor/faq.html" class="wiki">FAQ</a>
 -   <a href="http://sourceforge.net/projects/callmonitor/" class="ext-link"><span class="icon">​</span>Entwicklungsseite bei Sourceforge</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=191723" class="ext-link"><span class="icon">​</span>Forumsseite für Fragen und Diskussionen</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](callmonitor%3Faction=diff&version=16.html "Version 16 von buehmann")
-<a href="/timeline?from=2013-02-04T08%3A53%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.02.2013 08:53:25">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 04.02.2013 08:53:25]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
--   [phone](/tags/phone)
 
 </div>

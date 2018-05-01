@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -50,25 +46,5 @@ Weiterführende Links
 -   <a href="http://www.heise.de/netze/artikel/Dezentrales-VPN-mit-Tinc-785436.html" class="ext-link"><span class="icon">​</span>Heise.DE Netze: Dezentrales VPN mit Tinc</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](tinc%3Faction=diff&version=3.html "Version 3 von skara: added german Heise Netze articel ")
-<a href="/timeline?from=2009-10-05T18%3A24%3A49Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.10.2009 18:24:49">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 05.10.2009 18:24:49]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
--   [security](/tags/security)
--   [vpn](/tags/vpn)
 
 </div>

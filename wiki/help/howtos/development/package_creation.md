@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -413,18 +409,5 @@ Ein Demo-Package "Hello World" —-
     erste Mal erzeugt werden (aus: "/")
 
 to be continued…
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](package_creation%3Faction=diff&version=22.html "Version 22 von badmaxx: schreibfehler behoben")
-<a href="/timeline?from=2012-08-30T19%3A19%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.08.2012 19:19:58">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 30.08.2012 19:19:58]
-
-</div>
-
-</div>
 
 </div>

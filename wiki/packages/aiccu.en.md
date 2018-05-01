@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 AICCU
@@ -112,18 +108,5 @@ the router.\
 Look
 <a href="http://support.microsoft.com/kb/2533454/en-us" class="ext-link"><span class="icon">​</span>here</a>
 for a option to make IPv4 more prefered than IPv6.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](aiccu.en%3Faction=diff&version=4.html "Version 4 von RomMon")
-<a href="/timeline?from=2012-09-18T21%3A01%3A32Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.09.2012 21:01:32">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 18.09.2012 21:01:32]
-
-</div>
-
-</div>
 
 </div>

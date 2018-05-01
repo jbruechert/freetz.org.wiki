@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -367,22 +363,5 @@ sind und die deshalb weiter laufen und Speicher verbrauchen würden.
 
 Dieser Code funktioniert übrigens nicht nur in der Rudi-Shell, sondern
 grundsätzlich auch innerhalb einer Telnet- oder SSH-Sitzung.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](tips%3Faction=diff&version=6.html "Version 6 von oliver: Update")
-<a href="/timeline?from=2011-03-16T21%3A36%3A28Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.03.2011 21:36:28">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 16.03.2011 21:36:28]
-
-</div>
-
-</div>
-
--   Tags
--   [https](/tags/https)
--   [remote](/tags/remote)
 
 </div>

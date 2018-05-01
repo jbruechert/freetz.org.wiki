@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -70,21 +66,5 @@ verwendet, wenn die volle Rückwärtssuche kein Ergebnis liefert.
 [[[![Callmonitor:
 Rückwärtssuche](/screenshots/23?width=500&format=raw&height=295)](/screenshots/23?format=raw "Callmonitor: Rückwärtssuche")[[Callmonitor:
 Rückwärtssuche](/screenshots/23 "Callmonitor: Rückwärtssuche")]]]\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](reverse_search%3Faction=diff&version=7.html "Version 7 von oliver")
-<a href="/timeline?from=2011-05-05T07%3A39%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.05.2011 07:39:13">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 05.05.2011 07:39:13]
-
-</div>
-
-</div>
-
--   Tags
--   [callmonitor](/tags/callmonitor)
 
 </div>

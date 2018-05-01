@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 OpenDD
@@ -74,23 +70,5 @@ werden:
   Timeout             Wie lange auf eine Antwort des E-Mail Servers gewartet wird (nur Freetz, [\#2132](/ticket/2132))
   max. Versuche       Maximale Anzahl an Versuchen den E-Mail Server zu erreichen (nur Freetz, [\#2132](/ticket/2132))
   ------------------- --------------------------------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](opendd%3Faction=diff&version=10.html "Version 10 von cuma: timeout & retry")
-<a href="/timeline?from=2013-09-11T21%3A06%3A06Z&amp;precision=second" class="timeline" title="Siehe Journal am 11.09.2013 21:06:06">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 11.09.2013 21:06:06]
-
-</div>
-
-</div>
-
--   Tags
--   [dyndns](/tags/dyndns)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

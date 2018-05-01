@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Virtual IP
@@ -90,25 +86,5 @@ virtuellen IP - vergebens. Deaktiviert man virtual-ip und ruft
 4.80 und Freetz 1.1.3.
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](virtualip%3Faction=diff&version=16.html "Version 16 von cuma: closes #1575")
-<a href="/timeline?from=2012-11-11T04%3A30%3A17Z&amp;precision=second" class="timeline" title="Siehe Journal am 11.11.2012 04:30:17">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 11.11.2012 04:30:17]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
--   [überarbeiten](/tags/%C3%BCberarbeiten)
 
 </div>

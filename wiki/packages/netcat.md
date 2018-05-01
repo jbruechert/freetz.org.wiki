@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 netcat
@@ -32,24 +28,5 @@ Weiterführende Links
 -   <a href="http://www.highgames.com/?set=hardwareview&amp;view=2" class="ext-link"><span class="icon">​</span>Deutschsprachige Anleitung zu Netcat und Cryptcat</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](netcat%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-24T13%3A13%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 13:13:13">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 13:13:13]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

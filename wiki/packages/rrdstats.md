@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 RRDstats
@@ -267,22 +263,5 @@ Links
 
 Entstanden aus diesem Thread im IPPF:
 <a href="http://www.ip-phone-forum.de/showthread.php?t=183491" class="ext-link"><span class="icon">​</span>http://www.ip-phone-forum.de/showthread.php?t=183491</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](rrdstats%3Faction=diff&version=24.html "Version 24 von cuma")
-<a href="/timeline?from=2013-09-17T18%3A34%3A51Z&amp;precision=second" class="timeline" title="Siehe Journal am 17.09.2013 18:34:51">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 17.09.2013 18:34:51]
-
-</div>
-
-</div>
-
--   Tags
--   [monitoring](/tags/monitoring)
--   [packages](../packages.html)
 
 </div>

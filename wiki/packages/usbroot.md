@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -178,23 +174,5 @@ Verbesserungsmöglichkeiten
     aber für entfernte Systeme, ohne von außen erreichbaren SSH-Zugang
     weiterhin brauchbar.
 2.  Die sich wiederholenden Befehle in ein bash-script packen
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](usbroot%3Faction=diff&version=20.html "Version 20 von oliver: Nummerierung korrigiert")
-<a href="/timeline?from=2014-02-15T11%3A12%3A00Z&amp;precision=second" class="timeline" title="Siehe Journal am 15.02.2014 11:12:00">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 15.02.2014 11:12:00]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
--   [usb](/tags/usb)
 
 </div>

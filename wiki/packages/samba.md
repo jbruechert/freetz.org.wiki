@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -215,26 +211,5 @@ Nichtexperten können diese Einstellung einfach leer lassen.\
 Falls bei Windows 7 64-bit ein BSOD auftritt "oplocks = no" setzen,
 siehe
 <a href="http://www.ip-phone-forum.de/showpost.php?p=1538911&amp;postcount=1" class="ext-link"><span class="icon">​</span>IPPF</a>.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](samba%3Faction=diff&version=25.html "Version 25 von colonia27: fixed link")
-<a href="/timeline?from=2015-01-06T12%3A35%3A37Z&amp;precision=second" class="timeline" title="Siehe Journal am 06.01.2015 12:35:37">vor 3 Jahren</a>]{}
-[Zuletzt geändert am 06.01.2015 12:35:37]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
--   [samba](/tags/samba)
--   [server](/tags/server)
--   [überarbeiten](/tags/%C3%BCberarbeiten)
 
 </div>

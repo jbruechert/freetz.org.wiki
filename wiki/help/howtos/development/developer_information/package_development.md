@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Package Development
@@ -71,18 +67,5 @@ pkg\_apply\_def()
 pkg\_post\_def()
 :   Executed after settings were saved to flash when loading the package
     defaults.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](package_development%3Faction=diff&version=6.html "Version 6 von oliver: Name changed from help/howtos/development/developer_information/package_development  to help/howtos/development/developer_information/package_development")
-<a href="/timeline?from=2008-10-22T11%3A29%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.10.2008 11:29:22">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.10.2008 11:29:22]
-
-</div>
-
-</div>
 
 </div>

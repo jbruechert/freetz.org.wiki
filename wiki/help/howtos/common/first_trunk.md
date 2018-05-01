@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Wie baue ich meinen ersten trunk ?
@@ -402,21 +398,5 @@ Boxtyp: 7570 VDSL\
 Alientyp: W920V
 
 [[[![Speedport\_Trunk\_4](/screenshots/198?width=409&format=raw&height=325)](/screenshots/198?format=raw "Speedport_Trunk_4")[Speedport\_Trunk\_4]]]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](first_trunk%3Faction=diff&version=115.html "Version 115 von gismotro")
-<a href="/timeline?from=2014-07-06T16%3A50%3A46Z&amp;precision=second" class="timeline" title="Siehe Journal am 06.07.2014 16:50:46">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 06.07.2014 16:50:46]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
 
 </div>

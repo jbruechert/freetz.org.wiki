@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Web-interface HTTPTunnel
@@ -371,18 +367,5 @@ To help with Bash Shell scripts:
 -   <a href="http://www.linuxjournal.com/content/bash-preserving-whitespace-using-set-and-eval" class="ext-link"><span class="icon">​</span>http://www.linuxjournal.com/content/bash-preserving-whitespace-using-set-and-eval</a>
 -   [/wiki/help/howtos/development/developer\_information/shell\_coding\_conventions\#ShellCodingConventions](../shell_coding_conventions#ShellCodingConventions)
 -   <a href="http://www.ooblick.com/text/sh/" class="ext-link"><span class="icon">​</span>http://www.ooblick.com/text/sh/</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](webinterface_example_1%3Faction=diff&version=4.html "Version 4 von RomMon")
-<a href="/timeline?from=2014-04-07T18%3A31%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 07.04.2014 18:31:19">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 07.04.2014 18:31:19]
-
-</div>
-
-</div>
 
 </div>

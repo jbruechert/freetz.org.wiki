@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 FREETZMOUNT
@@ -41,21 +37,5 @@ IP-Phone-Forums:
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=200293" class="ext-link"><span class="icon">​</span>FREETZMOUNT: Mounten ohne 1000 und ein Mal zu patchen</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=200293" class="ext-link"><span class="icon">​</span>/etc/hotplug/run_mount modifizieren</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=181859" class="ext-link"><span class="icon">​</span>Skript für immer gleiche Mountpoints (auch nach Verlust des Mounts)</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](freetzmount%3Faction=diff&version=11.html "Version 11 von oliver: Update")
-<a href="/timeline?from=2011-01-21T12%3A35%3A45Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.01.2011 12:35:45">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 21.01.2011 12:35:45]
-
-</div>
-
-</div>
-
--   Tags
--   [hotplug](/tags/hotplug)
 
 </div>

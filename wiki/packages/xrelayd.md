@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -81,23 +77,5 @@ cat host.key > /tmp/flash/.xrelayd/key.pem
 cat host.cert > /tmp/flash/.xrelayd/certs.pem
 modsave flash
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](xrelayd%3Faction=diff&version=11.html "Version 11 von oliver: xrelayd: Add screenshot and cert generation hint")
-<a href="/timeline?from=2011-03-16T21%3A29%3A55Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.03.2011 21:29:55">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 16.03.2011 21:29:55]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tunnel](/tags/tunnel)
 
 </div>

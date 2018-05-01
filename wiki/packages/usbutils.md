@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 usbutils
@@ -23,24 +19,5 @@ Weiterführende Links
     bei Linux-Wiki
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](usbutils%3Faction=diff&version=3.html "Version 3 von oliver: add hint to binary Name")
-<a href="/timeline?from=2014-03-22T13%3A56%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.03.2014 13:56:58">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 22.03.2014 13:56:58]
-
-</div>
-
-</div>
-
--   Tags
--   [hardware](/tags/hardware)
--   [packages](../packages.html)
--   [tools](/tags/tools)
--   [usb](/tags/usb)
 
 </div>

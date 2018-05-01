@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -394,18 +390,5 @@ Questions
 -   Should UDP 80 not be blocked?
 -   Should 224.0.0.1/24 and 239.255.255.250 not be blocked on the WAN
     side?
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](iptables.en%3Faction=diff&version=12.html "Version 12 von RomMon")
-<a href="/timeline?from=2017-03-26T22%3A04%3A07Z&amp;precision=second" class="timeline" title="Siehe Journal am 26.03.2017 22:04:07">vor 11 Monaten</a>]{}
-[Zuletzt geändert am 26.03.2017 22:04:07]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 PPTP Client
@@ -44,26 +40,5 @@ Fritzbox einen Rechner im Firmennetz anpingen.
 Routing/NAT infos folgen
 
 Screenshot?
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](pptp%3Faction=diff&version=2.html "Version 2 von oliver")
-<a href="/timeline?from=2009-03-31T07%3A57%3A12Z&amp;precision=second" class="timeline" title="Siehe Journal am 31.03.2009 07:57:12">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 31.03.2009 07:57:12]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [security](/tags/security)
--   [server](/tags/server)
--   [tunnel](/tags/tunnel)
 
 </div>

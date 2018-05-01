@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Replace onlinechanged
@@ -58,18 +54,5 @@ IP-Adresse?
 > Anfragen an externe STUN-Server. Dadurch wird auch ein Caching der
 > IP-Adresse überflüssig. Die Variable `IPADDR` wird übrigens auch im
 > AVM-Original von *multid* bei Aufruf von *onlinechanged* gesetzt.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](replace_onlinechanged%3Faction=diff&version=3.html "Version 3 von kriegaex: How to use `IPADDR` instead of `get_ip`")
-<a href="/timeline?from=2012-01-02T11%3A45%3A11Z&amp;precision=second" class="timeline" title="Siehe Journal am 02.01.2012 11:45:11">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 02.01.2012 11:45:11]
-
-</div>
-
-</div>
 
 </div>

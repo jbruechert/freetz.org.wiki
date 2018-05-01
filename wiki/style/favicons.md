@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Favicons
@@ -79,18 +75,5 @@ Icon dsl123]]]
 [[[![AVM Icon
 hansolo](/screenshots/141?width=40&format=raw&height=40)](/screenshots/141?format=raw "AVM Icon hansolo")[AVM
 Icon hansolo]]]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](favicons%3Faction=diff&version=6.html "Version 6 von cuma: add favicon pictures")
-<a href="/timeline?from=2010-02-18T13%3A17%3A18Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.02.2010 13:17:18">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 18.02.2010 13:17:18]
-
-</div>
-
-</div>
 
 </div>

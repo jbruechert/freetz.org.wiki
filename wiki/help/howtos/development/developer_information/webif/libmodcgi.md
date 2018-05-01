@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 libmodcgi.sh
@@ -207,18 +203,5 @@ Die Prüfung ist momentan recht lax (hauptsächlich nur Schutz gegen
 Pfadoperationen wie "." und "/" im Namen). Die Ausgabe von `valid`
 sollte momentan nicht als Maßstab genommen werden, um gültige Namen zu
 konstruieren.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](libmodcgi%3Faction=diff&version=6.html "Version 6 von buehmann: cgi --help=PATH")
-<a href="/timeline?from=2010-08-13T13%3A59%3A35Z&amp;precision=second" class="timeline" title="Siehe Journal am 13.08.2010 13:59:35">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 13.08.2010 13:59:35]
-
-</div>
-
-</div>
 
 </div>

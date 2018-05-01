@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Prosody IM
@@ -40,18 +36,5 @@ Links
 -   <a href="http://en.wikipedia.org/wiki/Extensible_Messaging_and_Presence_Protocol" class="ext-link"><span class="icon">​</span>Wikipedia: XMPP</a>
     (Jabber)
 -   <a href="http://open-wrt.ru/forum/viewtopic.php?id=21643" class="ext-link"><span class="icon">​</span>OpenWrt thread</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](prosody.en%3Faction=diff&version=2.html "Version 2 von M66B: Style fix")
-<a href="/timeline?from=2011-07-25T16%3A48%3A48Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.07.2011 16:48:48">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 25.07.2011 16:48:48]
-
-</div>
-
-</div>
 
 </div>

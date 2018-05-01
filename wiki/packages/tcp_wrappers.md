@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 TCP Wrapper
@@ -32,23 +28,5 @@ Weiterführende Links
 -   <a href="http://docs.sun.com/app/docs/doc/820-2980/ipconfig-111?l=de&amp;a=view" class="ext-link"><span class="icon">​</span>Sun Dokumentation: Überwachen und Modifizieren der Transportschichtservices</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](tcp_wrappers%3Faction=diff&version=2.html "Version 2 von oliver")
-<a href="/timeline?from=2008-09-25T21%3A32%3A55Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.09.2008 21:32:55">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 25.09.2008 21:32:55]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [security](/tags/security)
 
 </div>

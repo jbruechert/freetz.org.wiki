@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Subversion
@@ -75,25 +71,5 @@ anon-access = none
 auth-access = write
 password-db = passwd
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](subversion%3Faction=diff&version=5.html "Version 5 von er13: added configuration section")
-<a href="/timeline?from=2011-07-03T17%3A31%3A21Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.07.2011 17:31:21">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 03.07.2011 17:31:21]
-
-</div>
-
-</div>
-
--   Tags
--   [inetd](/tags/inetd)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [programming](/tags/programming)
--   [server](/tags/server)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -75,23 +71,5 @@ Weiterführende Links
 
 -   <a href="http://de.wikipedia.org/wiki/Screen" class="ext-link"><span class="icon">​</span>Screen</a>
     bei Wikipedia
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](screen%3Faction=diff&version=3.html "Version 3 von oliver: revised site")
-<a href="/timeline?from=2008-09-21T00%3A04%3A39Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.09.2008 00:04:39">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 21.09.2008 00:04:39]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

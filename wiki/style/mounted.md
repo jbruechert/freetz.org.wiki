@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Aussehen von mounted.cgi
@@ -38,18 +34,5 @@ historischen Gründen basierend auf einem entsprechenden Patch in FREETZ
 übernommen. [[[![mounted.cgi
 grau](/screenshots/136?width=852&format=raw&height=559)](/screenshots/136?format=raw "mounted.cgi grau")[mounted.cgi
 grau]]]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](mounted%3Faction=diff&version=2.html "Version 2 von hermann: Aussehen von mounted.cgi: Screenshoots eingefügt")
-<a href="/timeline?from=2010-02-13T11%3A04%3A24Z&amp;precision=second" class="timeline" title="Siehe Journal am 13.02.2010 11:04:24">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 13.02.2010 11:04:24]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -132,21 +128,5 @@ MD5: `D2F9E508363E8F09E1588BC07CF31488`
 <a href="/browser/tags/freetz-1.0/CHANGELOG" class="source">Changelog</a><a href="/export/HEAD/tags/freetz-1.0/CHANGELOG" class="trac-rawlink" title="Download">​</a>\
 <a href="/browser/tags/freetz-1.0/FIRMWARES" class="source">Unterstützte Boxen und Firmwares</a><a href="/export/HEAD/tags/freetz-1.0/FIRMWARES" class="trac-rawlink" title="Download">​</a>\
 MD5: `8EE2D9BF552C565F89024AAE6F1F8394`
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](Download%3Faction=diff&version=20.html "Version 20 von cuma: md5")
-<a href="/timeline?from=2013-02-05T23%3A41%3A38Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.02.2013 23:41:38">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 05.02.2013 23:41:38]
-
-</div>
-
-</div>
-
--   Tags
--   [download](/tags/download)
 
 </div>

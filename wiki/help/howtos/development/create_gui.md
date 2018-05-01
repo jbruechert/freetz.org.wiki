@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -657,21 +653,5 @@ ein kleines Script, welches die Dateien temporär ins RAM kopiert.
     cd -
 
 </div>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](create_gui%3Faction=diff&version=10.html "Version 10 von RomMon")
-<a href="/timeline?from=2014-01-26T21%3A05%3A59Z&amp;precision=second" class="timeline" title="Siehe Journal am 26.01.2014 21:05:59">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 26.01.2014 21:05:59]
-
-</div>
-
-</div>
-
--   Tags
--   [development](/tags/development)
 
 </div>

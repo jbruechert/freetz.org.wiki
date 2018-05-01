@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -294,21 +290,5 @@ nicht nötig sein.
     aktualisiert:
     -   `./busybox/busybox-<target-ref>`
     -   `./busybox/busybox-<target-ref>.links`
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](make_busybox%3Faction=diff&version=4.html "Version 4 von gismotro")
-<a href="/timeline?from=2010-01-16T14%3A17%3A09Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.01.2010 14:17:09">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 16.01.2010 14:17:09]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
 
 </div>

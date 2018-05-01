@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 SMStools3
@@ -47,18 +43,5 @@ Weiteres
 -   Falls der Stick nicht richtig erkannt wird, sondern nur als
     Datenträger:
     <a href="ppp#Weiteres" class="wiki">wiki:/packages/ppp#Weiteres</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](smstools3%3Faction=diff&version=7.html "Version 7 von cuma: listsms")
-<a href="/timeline?from=2012-09-17T05%3A39%3A41Z&amp;precision=second" class="timeline" title="Siehe Journal am 17.09.2012 05:39:41">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 17.09.2012 05:39:41]
-
-</div>
-
-</div>
 
 </div>

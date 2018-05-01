@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 NTFS-3G
@@ -33,22 +29,5 @@ Weiterführende Links
 -   <a href="http://en.wikipedia.org/wiki/NTFS3G" class="ext-link"><span class="icon">​</span>Wikipedia Artikel</a>
     (englisch)
 -   <a href="http://www.csamuel.org/2007/04/25/comparing-ntfs-3g-to-zfs-fuse-for-fuse-performance/" class="ext-link"><span class="icon">​</span>Comparing JFS, XFS, NTFS-3G and ZFS-FUSE performance</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ntfs-3g%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-23T12%3A05%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.09.2008 12:05:19">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 23.09.2008 12:05:19]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
 
 </div>

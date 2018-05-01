@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 madplay
@@ -27,22 +23,5 @@ Weiterführende Links
     (Sourceforge)
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](madplay%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-24T09%3A21%3A55Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 09:21:55">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 09:21:55]
-
-</div>
-
-</div>
-
--   Tags
--   [audio](/tags/audio)
--   [packages](../packages.html)
 
 </div>

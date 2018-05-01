@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -433,26 +429,5 @@ mindestens 5x Reboot am Tag (W900V)
 (<a href="/ticket/260" class="closed ticket" title="defect: ip_conntrack causes reboot (closed: fixed)">Ticket 260</a>)
 
 > — crissi
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](iptables%3Faction=diff&version=46.html "Version 46 von markus: fett geschrieben")
-<a href="/timeline?from=2013-01-05T09%3A41%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.01.2013 09:41:04">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 05.01.2013 09:41:04]
-
-</div>
-
-</div>
-
--   Tags
--   [firewall](/tags/firewall)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
--   [security](/tags/security)
--   [überarbeiten](/tags/%C3%BCberarbeiten)
 
 </div>

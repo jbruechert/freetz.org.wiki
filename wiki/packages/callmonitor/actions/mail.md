@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -87,18 +83,5 @@ werden, wann ein Anruf verpasst wurde.
 Aber natürlich kann man sich so auch per Mail über alle eingehenden
 Anrufe informieren lassen, oder über alle ausgehenden an eine bestimmte
 Nummer oder oder oder …
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](mail%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-20T15%3A22%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 15:22:04">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 15:22:04]
-
-</div>
-
-</div>
 
 </div>

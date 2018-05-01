@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ### &lt;package&gt;.cgi
@@ -74,18 +70,5 @@ cat /bin/lang
 #!/bin/sh
 echo '*** error: language not set ***'
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](%3Cpackage%3E.cgi%3Faction=diff&version=1.html "Version 1 von RomMon")
-<a href="/timeline?from=2014-01-26T00%3A48%3A59Z&amp;precision=second" class="timeline" title="Siehe Journal am 26.01.2014 00:48:59">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 26.01.2014 00:48:59]
-
-</div>
-
-</div>
 
 </div>

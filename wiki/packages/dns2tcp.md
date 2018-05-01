@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Dns2Tcp
@@ -81,23 +77,5 @@ Weiterführende Links
 -   <a href="http://www.hsc.fr/ressources/outils/dns2tcp/" class="ext-link"><span class="icon">​</span>Dns2Tcp Homepage</a>
 -   <a href="https://netzhure.de/2007/10/22/127-TCP-over-DNS-mit-dns2tcp.html" class="ext-link"><span class="icon">​</span>Artikel: TCP over DNS mit dns2tcp</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=156586" class="ext-link"><span class="icon">​</span>IPPF Forumsdiskussion zu Dns2Tcp</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](dns2tcp%3Faction=diff&version=8.html "Version 8 von M66B")
-<a href="/timeline?from=2010-06-13T15%3A19%3A50Z&amp;precision=second" class="timeline" title="Siehe Journal am 13.06.2010 15:19:50">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 13.06.2010 15:19:50]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tunnel](/tags/tunnel)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Lua
@@ -26,22 +22,5 @@ Weiterführende Links
 -   [LUA for Haserl](/ticket/1326)
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](lua%3Faction=diff&version=4.html "Version 4 von M66B: Added LUA for Haserl")
-<a href="/timeline?from=2011-05-03T13%3A01%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.05.2011 13:01:58">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 03.05.2011 13:01:58]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
--   [programming](/tags/programming)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Prosody IM
@@ -223,18 +219,5 @@ Links
 -   <a href="http://en.wikipedia.org/wiki/Extensible_Messaging_and_Presence_Protocol" class="ext-link"><span class="icon">​</span>Wikipedia: XMPP</a>
     (Jabber)
 -   <a href="http://open-wrt.ru/forum/viewtopic.php?id=21643" class="ext-link"><span class="icon">​</span>OpenWrt thread</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](prosody%3Faction=diff&version=11.html "Version 11 von Spalanzani")
-<a href="/timeline?from=2011-08-19T21%3A54%3A08Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.08.2011 21:54:08">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 19.08.2011 21:54:08]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 hp-utils
@@ -31,18 +27,5 @@ Folgende Tools sind enthalten:
   **hp-timedate**    Set the time and date on an HP Officejet.
   **hp-faxsetup**    Setup fax settings on an HP Officejet.
   ------------------ ---------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](hp-utils%3Faction=diff&version=3.html "Version 3 von tehron")
-<a href="/timeline?from=2009-01-12T18%3A34%3A45Z&amp;precision=second" class="timeline" title="Siehe Journal am 12.01.2009 18:34:45">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 12.01.2009 18:34:45]
-
-</div>
-
-</div>
 
 </div>

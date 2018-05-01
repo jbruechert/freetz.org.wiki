@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -110,26 +106,5 @@ muss man es auch nicht installieren.
 Auswahl von iptables-cgi in `make menuconfig` wird *conntrack* u.U.
 rekursiv mit ausgewählt. Man kann es jedoch manuell abwählen, sodass
 dessen Installation unterbleibt.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](iptables-cgi%3Faction=diff&version=2.html "Version 2 von M66B: Fixed formatting")
-<a href="/timeline?from=2011-04-22T12%3A25%3A44Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.04.2011 12:25:44">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 22.04.2011 12:25:44]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [firewall](/tags/firewall)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
--   [security](/tags/security)
 
 </div>

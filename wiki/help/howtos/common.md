@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -248,18 +244,5 @@ Allgemeines
 In dieser Rubrik finden sich allgemeine Themen - und vielleicht auch
 das, was sich woanders nicht recht einsortieren ließ. Was das genau ist,
 lässt sich dem Inhaltsverzeichnis zur Rechten übernehmen.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](common%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-22T11%3A29%3A10Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 11:29:10">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 11:29:10]
-
-</div>
-
-</div>
 
 </div>

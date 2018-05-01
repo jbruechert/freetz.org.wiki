@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -67,18 +63,5 @@ Security
 Sicherheitsrelevante Dinge sind in dieser Rubrik beschrieben. Eine
 Übersicht über vorhandene Themen soll rechts-stehendes
 Inhaltsverzeichnis geben.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](security%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-22T11%3A31%3A00Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 11:31:00">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 11:31:00]
-
-</div>
-
-</div>
 
 </div>

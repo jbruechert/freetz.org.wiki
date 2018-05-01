@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -92,21 +88,5 @@ auftaucht.
   **Paketname**                                    **Beschreibung**                       **ex**   **St**                                              **Größe**
   <a href="libs/ftdi.html" class="wiki">ftdi</a>   ftdi drivers for RS-232-USB adapters            ![{o}](../chrome/wikiextras-icons-16/testing.png)   
   ------------------------------------------------ -------------------------------------- -------- --------------------------------------------------- -----------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](libs%3Faction=diff&version=4.html "Version 4 von kriegaex: config-clean-deps-keep-busybox")
-<a href="/timeline?from=2011-11-28T04%3A09%3A52Z&amp;precision=second" class="timeline" title="Siehe Journal am 28.11.2011 04:09:52">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 28.11.2011 04:09:52]
-
-</div>
-
-</div>
-
--   Tags
--   [libs](libs.html)
 
 </div>

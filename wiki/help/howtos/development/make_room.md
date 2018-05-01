@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -712,18 +708,5 @@ Seite von mir eingepflegt. In diesem Sinne:
 hilfreich.**
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](make_room%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-22T10%3A00%3A16Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 10:00:16">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 10:00:16]
-
-</div>
-
-</div>
 
 </div>

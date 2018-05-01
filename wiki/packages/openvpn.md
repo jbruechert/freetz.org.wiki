@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -647,25 +643,5 @@ anzulegen:
 `http://fritz.box:81/cgi-bin/conf/openvpn?genconfigname=OpenVPN_TCP`
 
 ACHTUNG: Nicht den Config-Namen "OpenVPN" oder "openvpn" verwenden!
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](openvpn%3Faction=diff&version=25.html "Version 25 von Whoopie")
-<a href="/timeline?from=2017-12-04T10%3A07%3A24Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.12.2017 10:07:24">vor 3 Monaten</a>]{}
-[Zuletzt geändert am 04.12.2017 10:07:24]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
--   [security](/tags/security)
--   [vpn](/tags/vpn)
 
 </div>

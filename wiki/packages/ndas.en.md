@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 NDAS
@@ -346,18 +342,5 @@ NetDrive, via a Win7 pc over HDMI to my TV.\
 I found it possible to play a movie of about 25GB with 1080p, only the
 very high detailed fragments where causing issues.\
 It is still the CPU resources on the 7390 causing a bottleneck.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ndas.en%3Faction=diff&version=14.html "Version 14 von RomMon")
-<a href="/timeline?from=2014-01-04T20%3A53%3A41Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.01.2014 20:53:41">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 04.01.2014 20:53:41]
-
-</div>
-
-</div>
 
 </div>

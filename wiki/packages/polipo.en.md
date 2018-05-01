@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Using with Tor
@@ -103,23 +99,5 @@ Links
 -   <a href="http://192.168.178.1:8123/polipo/status?" class="ext-link"><span class="icon">​</span>Polipo status</a>
 -   <a href="http://192.168.178.1:8123/polipo/config?" class="ext-link"><span class="icon">​</span>Polipo configuration</a>
 -   <a href="tor.html" class="wiki">Package Tor</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](polipo.en%3Faction=diff&version=14.html "Version 14 von M66B")
-<a href="/timeline?from=2011-05-14T19%3A49%3A05Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.05.2011 19:49:05">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 14.05.2011 19:49:05]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [proxy](/tags/proxy)
 
 </div>

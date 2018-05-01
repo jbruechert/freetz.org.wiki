@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Wake on LAN
@@ -25,18 +21,5 @@ Options:
         -i iface        Use interface ifname instead of the default "eth0"
         -p pass Append the four or six byte password PW to the packet
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](wol%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-20T16%3A45%3A07Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 16:45:07">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 16:45:07]
-
-</div>
-
-</div>
 
 </div>

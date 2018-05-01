@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -208,22 +204,5 @@ lassen kann. Konkret gehe man wie folgt vor:
 
     FINISHED
     ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](repack_fw%3Faction=diff&version=16.html "Version 16 von er13: link sign-image-article")
-<a href="/timeline?from=2017-02-21T20%3A41%3A33Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.02.2017 20:41:33">vor 12 Monaten</a>]{}
-[Zuletzt geändert am 21.02.2017 20:41:33]
-
-</div>
-
-</div>
-
--   Tags
--   [firmware](/tags/firmware)
--   [howtos](/tags/howtos)
 
 </div>

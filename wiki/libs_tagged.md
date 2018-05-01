@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -88,21 +84,5 @@ Hardware
 -   [packages/ftdi](/wiki/packages/ftdi)
 
 </div>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](libs_tagged%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-11-10T12%3A29%3A43Z&amp;precision=second" class="timeline" title="Siehe Journal am 10.11.2008 12:29:43">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 10.11.2008 12:29:43]
-
-</div>
-
-</div>
-
--   Tags
--   [libs](libs.html)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -468,22 +464,5 @@ Weiterführende Links
 -   <a href="http://www.martin-bock.de/pc/pc-0604.html" class="ext-link"><span class="icon">​</span>Deutsche Beschreibung</a>
 -   <a href="http://www.thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html" class="ext-link"><span class="icon">​</span>Man-Page</a>
 -   <a href="http://www.thekelleys.org.uk/dnsmasq/docs/dnsmasq.conf.example" class="ext-link"><span class="icon">​</span>Beispiel-Konfiguration</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](dnsmasq%3Faction=diff&version=30.html "Version 30 von cuma: veraltet wegen libmultid")
-<a href="/timeline?from=2012-05-15T09%3A03%3A09Z&amp;precision=second" class="timeline" title="Siehe Journal am 15.05.2012 09:03:09">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 15.05.2012 09:03:09]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

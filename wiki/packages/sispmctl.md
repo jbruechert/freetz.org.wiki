@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 sispmctl
@@ -200,23 +196,5 @@ sispmctl](/screenshots/211?width=287&format=raw&height=383)](/screenshots/211?fo
 von sispmctl]]]
 
 \
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](sispmctl%3Faction=diff&version=19.html "Version 19 von hippie2000: Google skin screenshot 209 entfernt (Refs #1677)")
-<a href="/timeline?from=2014-01-25T17%3A03%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.01.2014 17:03:25">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 25.01.2014 17:03:25]
-
-</div>
-
-</div>
-
--   Tags
--   [homeautomation](/tags/homeautomation)
--   [packages](../packages.html)
--   [usb](/tags/usb)
 
 </div>

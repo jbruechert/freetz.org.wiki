@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 External
@@ -149,21 +145,5 @@ entpackt wird. Es wird empfohlen, erst die external hochzuladen
 \[Freetz-WebIf → System → Firmware-Update\] und danach erst die
 Firmware. So stehen die external-Pakete der aktualisierten Firmware
 schon zur Verfügung.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](external%3Faction=diff&version=14.html "Version 14 von cuma: typo")
-<a href="/timeline?from=2013-10-10T11%3A22%3A45Z&amp;precision=second" class="timeline" title="Siehe Journal am 10.10.2013 11:22:45">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 10.10.2013 11:22:45]
-
-</div>
-
-</div>
-
--   Tags
--   [external](/tags/external)
 
 </div>

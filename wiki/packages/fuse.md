@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 FUSE
@@ -43,22 +39,5 @@ Weiterführende Links
 -   <a href="http://www.ibm.com/developerworks/linux/library/l-fuse/" class="ext-link"><span class="icon">​</span>Develop your own filesystem with FUSE</a>
 -   s3fslite für Freetz:
     <a href="/ticket/796" class="new ticket" title="addition: New package &#39;s3fs&#39; (almost) (new)">#796</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](fuse%3Faction=diff&version=3.html "Version 3 von oliver: Fix link")
-<a href="/timeline?from=2010-05-27T12%3A54%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.05.2010 12:54:25">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 27.05.2010 12:54:25]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
 
 </div>

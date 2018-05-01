@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Ruby
@@ -49,22 +45,5 @@ Weiterführende Links
 -   <a href="http://de.wikibooks.org/wiki/Ruby-Programmierung" class="ext-link"><span class="icon">​</span>WikiBooks: Ruby Programmierung</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ruby%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-25T09%3A07%3A15Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.09.2008 09:07:15">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 25.09.2008 09:07:15]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
--   [programming](/tags/programming)
 
 </div>

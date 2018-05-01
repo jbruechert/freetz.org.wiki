@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 (Freetz-) MOD
@@ -199,21 +195,5 @@ ausgeführt.\
 
 Regeln die von UDEV ausgeführt werden. Siehe
 <a href="../patches/custom_udev_rules.html" class="wiki">Custom UDEV rules</a>.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](mod%3Faction=diff&version=20.html "Version 20 von cuma: udev added")
-<a href="/timeline?from=2012-01-19T17%3A10%3A21Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.01.2012 17:10:21">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 19.01.2012 17:10:21]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
 
 </div>

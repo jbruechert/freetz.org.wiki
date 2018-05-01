@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -971,18 +967,5 @@ Yet another option is to integrate static data, like certificates, into
 the flash image, see
 <a href="help/howtos/development/integrate_own_files#FesteIntegrationüberdasFreetzImage" class="wiki">here</a>
 for details.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](packages%3Faction=diff&version=188.html "Version 188 von Izzy")
-<a href="/timeline?from=2015-09-14T21%3A03%3A20Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.09.2015 21:03:20">vor 2 Jahren</a>]{}
-[Zuletzt geändert am 14.09.2015 21:03:20]
-
-</div>
-
-</div>
 
 </div>

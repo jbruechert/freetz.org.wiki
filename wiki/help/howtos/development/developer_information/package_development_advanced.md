@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Package Developing - Advanced Topics
@@ -309,18 +305,5 @@ packages:
 <a href="/browser/trunk/make/lighttpd/lighttpd.mk" class="source">lighttpd</a><a href="/export/HEAD/trunk/make/lighttpd/lighttpd.mk" class="trac-rawlink" title="Download">​</a>,
 <a href="/browser/trunk/make/subversion/subversion.mk" class="source">subversion</a><a href="/export/HEAD/trunk/make/subversion/subversion.mk" class="trac-rawlink" title="Download">​</a>.
 They all use the techniques like those described above.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](package_development_advanced%3Faction=diff&version=4.html "Version 4 von cuma: freud...")
-<a href="/timeline?from=2013-12-01T09%3A00%3A33Z&amp;precision=second" class="timeline" title="Siehe Journal am 01.12.2013 09:00:33">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 01.12.2013 09:00:33]
-
-</div>
-
-</div>
 
 </div>

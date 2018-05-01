@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Skins
@@ -25,18 +21,5 @@ Aussehen
 ### Newfreetz
 
 [[[![](/screenshots/242?width=996&format=raw&height=595)](/screenshots/242?format=raw)[]]]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](skins%3Faction=diff&version=1.html "Version 1 von cuma")
-<a href="/timeline?from=2012-03-03T03%3A08%3A05Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.03.2012 03:08:05">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 03.03.2012 03:08:05]
-
-</div>
-
-</div>
 
 </div>

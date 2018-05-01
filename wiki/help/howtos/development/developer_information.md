@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Developer Information
@@ -144,18 +140,5 @@ freetz.
 
 -   [Interner Entwicklerbereich]: Nur für Entwickler: Interner Bereich
     zur Abstimmung.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](developer_information%3Faction=diff&version=17.html "Version 17 von McNetic: Link auf Entwicklerbereich wieder eingefügt")
-<a href="/timeline?from=2011-09-23T18%3A52%3A05Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.09.2011 18:52:05">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 23.09.2011 18:52:05]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 hiawatha
@@ -62,18 +58,5 @@ Links
 -   <a href="http://www.hiawatha-webserver.org/" class="ext-link"><span class="icon">​</span>Homepage</a>
 -   [Ticket with patches](/ticket/1139)
 -   <a href="http://www.linux-magazine.com/Issues/2009/107/Hiawatha" class="ext-link"><span class="icon">​</span>Linux magazine about hiawatha</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](hiawatha%3Faction=diff&version=3.html "Version 3 von M66B: Added security section")
-<a href="/timeline?from=2011-04-26T05%3A50%3A35Z&amp;precision=second" class="timeline" title="Siehe Journal am 26.04.2011 05:50:35">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 26.04.2011 05:50:35]
-
-</div>
-
-</div>
 
 </div>

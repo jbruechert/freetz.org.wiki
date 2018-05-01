@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Freetz for beginners
@@ -314,18 +310,5 @@ Links
 <a href="newbie/other#Wiek%C3%B6nntemeinn%C3%A4chstesImageaussehen:" class="wiki">What could my next image look like?</a>
 
 <a href="newbie/other.html" class="wiki">Other information</a>\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](newbie.en%3Faction=diff&version=9.html "Version 9 von Whoopie")
-<a href="/timeline?from=2014-06-29T14%3A25%3A32Z&amp;precision=second" class="timeline" title="Siehe Journal am 29.06.2014 14:25:32">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 29.06.2014 14:25:32]
-
-</div>
-
-</div>
 
 </div>

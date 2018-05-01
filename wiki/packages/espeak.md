@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -71,23 +67,5 @@ Weiterführende Links
 --------------------
 
 -   <a href="http://espeak.sourceforge.net" class="ext-link"><span class="icon">​</span>http://espeak.sourceforge.net</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](espeak%3Faction=diff&version=4.html "Version 4 von oliver: revised site")
-<a href="/timeline?from=2008-09-20T22%3A58%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 22:58:22">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 22:58:22]
-
-</div>
-
-</div>
-
--   Tags
--   [audio](/tags/audio)
--   [packages](../packages.html)
--   [phone](/tags/phone)
 
 </div>

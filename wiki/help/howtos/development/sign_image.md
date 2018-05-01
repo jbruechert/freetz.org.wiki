@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Signieren von Firmware
@@ -149,18 +145,5 @@ Durch das Aktivieren dieser Optionen wird folgendes bewirkt:
     sich auf der Box, so kann jedes weitere mit genau demselben
     Schlüsselpaar signierte Image über das AVM-Web-Interface geflasht
     werden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](sign_image%3Faction=diff&version=1.html "Version 1 von er13: add new article: "sign image"")
-<a href="/timeline?from=2017-02-21T20%3A25%3A01Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.02.2017 20:25:01">vor 12 Monaten</a>]{}
-[Zuletzt geändert am 21.02.2017 20:25:01]
-
-</div>
-
-</div>
 
 </div>

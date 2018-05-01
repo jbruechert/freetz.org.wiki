@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -57,23 +53,5 @@ eingerichet werden. Ausführlich wird das Thema z.B. beim Paket
 <a href="openvpn#Portweiterleitung" class="wiki">OpenVPN</a> behandelt,
 als Freetz Nutzer bietet sich dafür das Paket
 <a href="avm-firewall.html" class="wiki">AVM Firewall</a> an
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](vtund%3Faction=diff&version=3.html "Version 3 von oliver: Name changed from packages/vtun to packages/vtund")
-<a href="/timeline?from=2010-11-04T19%3A56%3A18Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.11.2010 19:56:18">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 04.11.2010 19:56:18]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tunnel](/tags/tunnel)
 
 </div>

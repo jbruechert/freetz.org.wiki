@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -104,23 +100,5 @@ http://fritz.box/cgi-bin/shell.cgi?echo "Erster Befehl"; cat /etc/motd; echo "Dr
 Viel Spaß beim Ausprobieren!
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nano-shell%3Faction=diff&version=3.html "Version 3 von kriegaex: Fix table headers")
-<a href="/timeline?from=2012-01-07T15%3A58%3A43Z&amp;precision=second" class="timeline" title="Siehe Journal am 07.01.2012 15:58:43">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 07.01.2012 15:58:43]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Example 2: par2cmdline
@@ -375,18 +371,5 @@ the two files which you had edited above:
 tar cfz par2cmdline.tar.gz make/par2cmdline --exclude .svn
 tar tfz par2cmdline.tar.gz
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](example_2%3Faction=diff&version=2.html "Version 2 von RomMon")
-<a href="/timeline?from=2013-11-27T23%3A21%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.11.2013 23:21:25">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 27.11.2013 23:21:25]
-
-</div>
-
-</div>
 
 </div>

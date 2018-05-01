@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -148,18 +144,5 @@ Trac-Links
     — Syntax zur Formatierung von Tickets und Wiki
 -   <a href="wiki/TitleIndex.html" class="wiki">TitleIndex</a> — Liste
     aller vorhandenen Wiki Einträge
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](wiki/WikiStart%3Faction=diff&version=120.html "Version 120 von oliver: Weiterer Hinweis zum IPPF")
-<a href="/timeline?from=2016-10-30T16%3A47%3A28Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.10.2016 16:47:28">vor 16 Monaten</a>]{}
-[Zuletzt geändert am 30.10.2016 16:47:28]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -135,18 +131,5 @@ Trac links
     Formatting syntax for tickets and wiki
 -   <a href="TitleIndex.html" class="wiki">TitleIndex</a> — List of all
     Wikisites
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](WikiStart.en%3Faction=diff&version=27.html "Version 27 von Whoopie")
-<a href="/timeline?from=2016-07-05T20%3A24%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.07.2016 20:24:04">vor 20 Monaten</a>]{}
-[Zuletzt geändert am 05.07.2016 20:24:04]
-
-</div>
-
-</div>
 
 </div>

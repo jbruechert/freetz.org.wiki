@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -391,18 +387,5 @@ grundsätzlich für jeden Firmware-Bastler frei entscheidbar. Die anderen
 Rahmenbedingungen sind so, wie ich es eben beschrieben habe.
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](firmware_update_details%3Faction=diff&version=2.html "Version 2 von Izzy")
-<a href="/timeline?from=2008-09-22T08%3A38%3A41Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 08:38:41">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 08:38:41]
-
-</div>
-
-</div>
 
 </div>

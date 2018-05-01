@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 lighttpd Webserver
@@ -133,24 +129,5 @@ Weiterführende Links
     setting up webdav with lighttpd in Debian Etch
 -   <a href="http://www.howtoforge.de/howto/wie-man-webdav-mit-lighttpd-auf-debian-etch-konfiguriert" class="ext-link"><span class="icon">​</span>HowTo</a>
     (s.o., auf Deutsch)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](lighttpd%3Faction=diff&version=5.html "Version 5 von M66B: Added LUA links")
-<a href="/timeline?from=2011-04-29T17%3A24%3A46Z&amp;precision=second" class="timeline" title="Siehe Journal am 29.04.2011 17:24:46">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 29.04.2011 17:24:46]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [packages](../packages.html)
--   [server](/tags/server)
--   [web](/tags/web)
 
 </div>

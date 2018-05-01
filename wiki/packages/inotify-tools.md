@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -343,24 +339,5 @@ neuen Thema
 <a href="http://www.ip-phone-forum.de/showthread.php?t=150597" class="ext-link"><span class="icon">​</span>Paket Inotify-Tools + Anwendungen</a>
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](inotify-tools%3Faction=diff&version=4.html "Version 4 von oliver: Name changed from packages/inotify_tools to packages/inotify-tools")
-<a href="/timeline?from=2010-11-04T19%3A51%3A59Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.11.2010 19:51:59">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 04.11.2010 19:51:59]
-
-</div>
-
-</div>
-
--   Tags
--   [init](/tags/init)
--   [monitoring](/tags/monitoring)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

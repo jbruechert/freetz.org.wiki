@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 socat
@@ -17,24 +13,5 @@ der Installation über
 automatisch mit ausgewählt werden.
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](socat%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-24T13%3A17%3A54Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 13:17:54">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 13:17:54]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

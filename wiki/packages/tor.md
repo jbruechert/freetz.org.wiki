@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -223,25 +219,5 @@ Diskussion
 Fragen und Anmerkungen zu diesem Package werden vorzugsweise in diesem
 <a href="http://www.ip-phone-forum.de/showthread.php?p=693909#post693909" class="ext-link"><span class="icon">​</span>Thread</a>
 diskutiert.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](tor%3Faction=diff&version=10.html "Version 10 von mandy28: link korrigiert")
-<a href="/timeline?from=2013-09-24T19%3A26%3A26Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2013 19:26:26">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2013 19:26:26]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [privacy](/tags/privacy)
--   [proxy](/tags/proxy)
--   [routing](/tags/routing)
 
 </div>

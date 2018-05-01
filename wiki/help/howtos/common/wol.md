@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -91,22 +87,5 @@ Automation" für Wake-On-Lan:
 
 Kommentar: Sollte dieses Wake on LAN-Skript nicht in eines der Packages?
 Oder gibt es das vielleicht schon?
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](wol%3Faction=diff&version=9.html "Version 9 von oliver")
-<a href="/timeline?from=2011-05-05T07%3A16%3A39Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.05.2011 07:16:39">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 05.05.2011 07:16:39]
-
-</div>
-
-</div>
-
--   Tags
--   [howto](/tags/howto)
--   [wol](/tags/wol)
 
 </div>

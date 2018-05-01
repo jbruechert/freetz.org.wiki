@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Bash
@@ -101,22 +97,5 @@ Weiterführende Links
     der **A**dvanced **B**ash **S**cripting Guide
 -   <a href="http://bashscripts.org/" class="ext-link"><span class="icon">​</span>Bash Online Forum</a>
 -   <a href="http://linuxwiki.de/Bash" class="ext-link"><span class="icon">​</span>bash - Die Bourne again shell im LinuxWiki</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](bash%3Faction=diff&version=6.html "Version 6 von ao")
-<a href="/timeline?from=2010-11-05T18%3A33%3A16Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.11.2010 18:33:16">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 05.11.2010 18:33:16]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [packages](../packages.html)
 
 </div>

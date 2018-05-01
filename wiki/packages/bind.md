@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 bind
@@ -50,18 +46,5 @@ $TTL 300
         IN      NS      ns.example.org.
 *       IN      A       85.214.209.234
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](bind%3Faction=diff&version=4.html "Version 4 von cuma")
-<a href="/timeline?from=2011-03-29T16%3A45%3A30Z&amp;precision=second" class="timeline" title="Siehe Journal am 29.03.2011 16:45:30">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 29.03.2011 16:45:30]
-
-</div>
-
-</div>
 
 </div>

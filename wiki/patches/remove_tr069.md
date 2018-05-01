@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Remove tr069 stuff
@@ -89,21 +85,5 @@ Weiterführende Links
 -   <a href="http://www.netzwelt.de/news/78076-tr-069-router-plug-and-play-mit-risiken.html" class="ext-link"><span class="icon">​</span>TR-069: Router-Plug-and-Play mit Risiken</a>
 -   <a href="http://www.heise.de/netze/DSL-fernkonfiguriert--/artikel/99963/3" class="ext-link"><span class="icon">​</span>Heise: TR-069 im laufenden Betrieb</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=146089" class="ext-link"><span class="icon">​</span>IPPF Thread: tr069 verstehen und nutzen</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](remove_tr069%3Faction=diff&version=7.html "Version 7 von hippie2000: link ins faq - ssl topic")
-<a href="/timeline?from=2010-06-12T06%3A19%3A39Z&amp;precision=second" class="timeline" title="Siehe Journal am 12.06.2010 06:19:39">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 12.06.2010 06:19:39]
-
-</div>
-
-</div>
-
--   Tags
--   [patches](../patches.html)
 
 </div>

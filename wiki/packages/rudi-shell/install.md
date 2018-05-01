@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -80,21 +76,5 @@ einfach, daß ich für die dortige *uClibc-0.9.26* nicht selbst kompiliere
 und mir eine vorhandene Version aus dem Forum, gebaut von Oliver
 (olistudent), geschnappt habe. Ansonsten würde die 0.9.16 sicher auch
 unter dem alten Kernel laufen, nur müßte man sie dafür mal kompilieren.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](install%3Faction=diff&version=2.html "Version 2 von oliver: revised site")
-<a href="/timeline?from=2008-09-20T19%3A56%3A27Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 19:56:27">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 19:56:27]
-
-</div>
-
-</div>
-
--   Tags
--   [rudi-shell](/tags/rudi-shell)
 
 </div>

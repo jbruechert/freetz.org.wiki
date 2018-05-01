@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ### &lt;package&gt;.cfg
@@ -67,18 +63,5 @@ The usage of this file is also explained in
 <a href="../package_development_start#ConfigurationHandling" class="wiki">Configuration Handling</a>.\
 The Configuration Handling explains how a config file is generated and
 how it is saved in non-volatile memory, so it survives a reboot.\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](%3Cpackage%3E.cfg%3Faction=diff&version=1.html "Version 1 von RomMon")
-<a href="/timeline?from=2014-01-25T23%3A37%3A41Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.01.2014 23:37:41">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 25.01.2014 23:37:41]
-
-</div>
-
-</div>
 
 </div>

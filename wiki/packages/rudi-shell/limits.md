@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -75,21 +71,5 @@ automatisch terminierenden Variante. Von interaktiven Editoren wie `vi`
 rede ich jetzt mal gar nicht - es gibt ja `sed` und `awk` für
 kommandozeilenbasiertes Editieren. Für interaktives gibt es Down- und
 Uploads (dazwischen offline am Client editieren, klar).
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](limits%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-20T18%3A51%3A10Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 18:51:10">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 18:51:10]
-
-</div>
-
-</div>
-
--   Tags
--   [rudi-shell](/tags/rudi-shell)
 
 </div>

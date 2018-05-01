@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 tcpdump
@@ -39,24 +35,5 @@ Weiterführende Links
 -   <a href="http://www.tippscout.de/tcpdump-unter-linux-netzwerk-verkehr-aufzeichnen-mit-tcpdump_tipp_2180.html" class="ext-link"><span class="icon">​</span>noch ein kleiner Workshop</a>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](tcpdump%3Faction=diff&version=3.html "Version 3 von M66B")
-<a href="/timeline?from=2011-06-25T10%3A19%3A00Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.06.2011 10:19:00">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 25.06.2011 10:19:00]
-
-</div>
-
-</div>
-
--   Tags
--   [console](/tags/console)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Anpassen der Benachrichtigungstexte
@@ -27,18 +23,5 @@ für diesen Typ Aktion erzeugt; diese Funktion kann also einfach
 z.B. `mail_subject` und `mail_body`; bei anderen Aktionen hilft nur ein
 Blick in den Quelltext (oder eine Nachfrage), solange bis deren
 Funktionen auch im Wiki beschrieben sind.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](adapt_messages%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-20T15%3A16%3A05Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 15:16:05">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 15:16:05]
-
-</div>
-
-</div>
 
 </div>

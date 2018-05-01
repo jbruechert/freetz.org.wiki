@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -224,22 +220,5 @@ Weiterführende Links
 --------------------
 
 -   <a href="http://web.archive.org/web/20110830124914/http://dtmfbox.v3v.de/" class="ext-link"><span class="icon">​</span>http://web.archive.org/web/20110830124914/http://dtmfbox.v3v.de/</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](dtmfbox%3Faction=diff&version=5.html "Version 5 von leo22: Website nicht mehr erreichbar")
-<a href="/timeline?from=2015-09-24T10%3A21%3A09Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2015 10:21:09">vor 2 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2015 10:21:09]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
--   [phone](/tags/phone)
 
 </div>

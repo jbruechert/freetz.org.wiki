@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Kaputtes Telefonbuch reparieren
@@ -65,22 +61,5 @@ Und dann wieder den Stromstecker ziehen, wie oben beschrieben.
 
 > *Quelle:
 > <a href="http://www.ip-phone-forum.de/showthread.php?t=176144" class="ext-link"><span class="icon">​</span>IPPF Thread</a>*
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](repair_phonebook%3Faction=diff&version=2.html "Version 2 von Izzy")
-<a href="/timeline?from=2008-10-02T06%3A26%3A55Z&amp;precision=second" class="timeline" title="Siehe Journal am 02.10.2008 06:26:55">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 02.10.2008 06:26:55]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../../../help.html)
--   [howtos](/tags/howtos)
 
 </div>

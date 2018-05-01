@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -440,24 +436,5 @@ Schlüsselaustausch.)
 
 Mit diesen beiden Maßnahmen verbinde ich mich nun (beim zweiten bis
 n-ten Mal) in Sekundenbruchteilen mit meiner Fritzbox.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](dropbear%3Faction=diff&version=17.html "Version 17 von buehmann: Howto: SSH-Verbindung ohne nerviges Warten")
-<a href="/timeline?from=2012-03-04T16%3A49%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.03.2012 16:49:13">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 04.03.2012 16:49:13]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [server](/tags/server)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 FreetzConf 2011
@@ -27,21 +23,5 @@ wollen, weil er vergessen wurde und/oder vorhat, in irgendeiner Form zum
 Projekt beizutragen, so möge er sich bitte im
 <a href="http://www.ip-phone-forum.de/forumdisplay.php?f=525" class="ext-link"><span class="icon">​</span>IPPF</a>
 per PN an olistudent oder kriegaex wenden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](FreetzConf2011%3Faction=diff&version=5.html "Version 5 von kriegaex: Added link to CCC FFM page with FreetzConf announcement")
-<a href="/timeline?from=2011-11-06T05%3A54%3A47Z&amp;precision=second" class="timeline" title="Siehe Journal am 06.11.2011 05:54:47">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 06.11.2011 05:54:47]
-
-</div>
-
-</div>
-
--   Tags
--   [FreetzConf](/tags/FreetzConf)
 
 </div>

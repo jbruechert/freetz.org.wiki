@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ### &lt;package&gt;\_conf
@@ -103,18 +99,5 @@ Using `find ./*/files/root/etc/default.*/ -name *_conf` from
 `~/freetz-trunk/make` gives you a list of all scripts already included
 in freetz.\
 Use these as example for creating your own script.\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](%3Cpackage%3E_conf%3Faction=diff&version=3.html "Version 3 von RomMon")
-<a href="/timeline?from=2014-01-26T19%3A49%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 26.01.2014 19:49:04">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 26.01.2014 19:49:04]
-
-</div>
-
-</div>
 
 </div>

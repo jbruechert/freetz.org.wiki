@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -449,21 +445,5 @@ verschiedene Tools
 </div>
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](packages_tagged%3Faction=diff&version=20.html "Version 20 von Izzy")
-<a href="/timeline?from=2011-04-11T20%3A42%3A48Z&amp;precision=second" class="timeline" title="Siehe Journal am 11.04.2011 20:42:48">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 11.04.2011 20:42:48]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](packages.html)
 
 </div>

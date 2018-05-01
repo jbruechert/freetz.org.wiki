@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -317,21 +313,5 @@ die Angabe der *CFLAGS* kann nicht schaden:
 ``` {.wiki}
 ./configure ... CC="mipsel-linux-gcc" CFLAGS="-Os -pipe -march=4kc -Wa,--trap"
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](compile_own_progs%3Faction=diff&version=3.html "Version 3 von Izzy")
-<a href="/timeline?from=2008-09-22T08%3A38%3A09Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.09.2008 08:38:09">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.09.2008 08:38:09]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
 
 </div>

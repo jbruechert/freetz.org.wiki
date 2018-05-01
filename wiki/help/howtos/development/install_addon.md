@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -293,22 +289,5 @@ Addon Paket um eine andere Version eines bereits integrierten Pakets
 handelt, so sollte das ursprüngliche Paket in `make menuconfig` unter
 *Package selection* deaktiviert werden, um Versionskonflikte zu
 vermeiden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](install_addon%3Faction=diff&version=4.html "Version 4 von oliver")
-<a href="/timeline?from=2009-03-27T17%3A28%3A20Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.03.2009 17:28:20">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 27.03.2009 17:28:20]
-
-</div>
-
-</div>
-
--   Tags
--   [addons](/tags/addons)
--   [howtos](/tags/howtos)
 
 </div>

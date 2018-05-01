@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 trickle
@@ -128,22 +124,5 @@ Weiterführende Links
 <a href="http://monkey.org/~marius/trickle/trickled.conf.5.txt" class="ext-link"><span class="icon">​</span>manpage trickled.conf</a>
 
 <a href="http://patch-tracker.debian.org/package/trickle/1.07-9" class="ext-link"><span class="icon">​</span>trickle bei Debian</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](trickle%3Faction=diff&version=2.html "Version 2 von Izzy")
-<a href="/timeline?from=2011-04-10T22%3A35%3A26Z&amp;precision=second" class="timeline" title="Siehe Journal am 10.04.2011 22:35:26">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 10.04.2011 22:35:26]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

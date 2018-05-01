@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 NFS
@@ -55,22 +51,5 @@ Alternative
 Komfortabler geht das ganze mit
 <a href="autofs.html" class="wiki">autofs</a>, damit werden die
 Verzeichnisse nur bei Bedarf gemountet.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nfs%3Faction=diff&version=5.html "Version 5 von cuma: Hinweis auf autofs ")
-<a href="/timeline?from=2012-08-07T19%3A28%3A47Z&amp;precision=second" class="timeline" title="Siehe Journal am 07.08.2012 19:28:47">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 07.08.2012 19:28:47]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
 
 </div>

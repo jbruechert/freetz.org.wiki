@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Patch USB storage names, make FAT filesystems world-writable, automount feature
@@ -23,21 +19,5 @@ Was passiert nun im einzelnen?
 
 Dieser Patch ist in freetzmount eingeflossen und steht nicht mehr zur
 Verfügung.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](usb_names%3Faction=diff&version=2.html "Version 2 von oliver: Add hint to freetzmount")
-<a href="/timeline?from=2011-03-21T15%3A52%3A39Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.03.2011 15:52:39">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 21.03.2011 15:52:39]
-
-</div>
-
-</div>
-
--   Tags
--   [patches](../patches.html)
 
 </div>

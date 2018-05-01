@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 httptunnel
@@ -44,23 +40,5 @@ Weiterführende Links
 -   <a href="http://en.wikipedia.org/wiki/HTTP_tunnel" class="ext-link"><span class="icon">​</span>Wikipedia Artikel zum HTTP Tunneling</a>
     (Englisch)
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=167980" class="ext-link"><span class="icon">​</span>Thread im IP-Phone-Forum</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](httptunnel%3Faction=diff&version=5.html "Version 5 von ao: added link "Mini-HowTo bei LinuxWiki.org"")
-<a href="/timeline?from=2008-10-01T08%3A10%3A37Z&amp;precision=second" class="timeline" title="Siehe Journal am 01.10.2008 08:10:37">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 01.10.2008 08:10:37]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tunnel](/tags/tunnel)
 
 </div>

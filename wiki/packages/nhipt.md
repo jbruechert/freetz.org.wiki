@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -335,62 +331,5 @@ SCREENSHOTS
 [[[![nhipt
 Webinterface](/screenshots/179?width=1154&format=raw&height=595)](/screenshots/179?format=raw "nhipt Webinterface")[[nhipt
 Webinterface](/screenshots/6 "Callmonitor WebInterface")]]]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nhipt%3Faction=diff&version=32.html "Version 32 von dml: für Anfänger leichter zu verstehen")
-<a href="/timeline?from=2011-01-25T17%3A33%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.01.2011 17:33:04">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 25.01.2011 17:33:04]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [firewall](/tags/firewall)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [routing](/tags/routing)
--   [security](/tags/security)
-
-<div id="attachments">
-
-### Anhänge [(5)]
-
-<div>
-
--   [nhipt.cgi(0.8.2).tar.gz](/attachment/wiki/packages/nhipt/nhipt.cgi(0.8.2).tar.gz "Anhang ansehen")<a href="/raw-attachment/wiki/packages/nhipt/nhipt.cgi(0.8.2).tar.gz" class="trac-rawlink" title="Download">​</a>
-    ([13.7 KB]) - hinzugefügt von *cando*
-    <a href="/timeline?from=2009-11-19T10%3A27%3A09Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.11.2009 10:27:09">vor 8 Jahren</a>.
-    “Stand-Alone Web GUI”
--   [ipt(0.8.2).tar.gz](/attachment/wiki/packages/nhipt/ipt(0.8.2).tar.gz "Anhang ansehen")<a href="/raw-attachment/wiki/packages/nhipt/ipt(0.8.2).tar.gz" class="trac-rawlink" title="Download">​</a>
-    ([17.1 KB]) - hinzugefügt von *cando*
-    <a href="/timeline?from=2009-11-19T10%3A28%3A16Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.11.2009 10:28:16">vor 8 Jahren</a>.
-    “Dynamic freetz integration Package (for external USB device)”
--   [Iptables\_Tutorial\_1.2.pdf](/attachment/wiki/packages/nhipt/Iptables_Tutorial_1.2.pdf "Anhang ansehen")<a href="/raw-attachment/wiki/packages/nhipt/Iptables_Tutorial_1.2.pdf" class="trac-rawlink" title="Download">​</a>
-    ([1.9 MB]) - hinzugefügt von *cando*
-    <a href="/timeline?from=2009-11-19T10%3A34%3A57Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.11.2009 10:34:57">vor 8 Jahren</a>.
-    “extended iptables tutorial v1.2.2 Copyright © 2001-2006 Oskar
-    Andreasson”
--   [nhipt.patch(0.8.2).tar.gz](/attachment/wiki/packages/nhipt/nhipt.patch(0.8.2).tar.gz "Anhang ansehen")<a href="/raw-attachment/wiki/packages/nhipt/nhipt.patch(0.8.2).tar.gz" class="trac-rawlink" title="Download">​</a>
-    ([27.1 KB]) - hinzugefügt von *cando*
-    <a href="/timeline?from=2009-11-19T11%3A48%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.11.2009 11:48:04">vor 8 Jahren</a>.
-    “Patch zur manuellen Integration in die Firmware (ROM)”
--   [nhipt.patch.tar.gz](/attachment/wiki/packages/nhipt/nhipt.patch.tar.gz "Anhang ansehen")<a href="/raw-attachment/wiki/packages/nhipt/nhipt.patch.tar.gz" class="trac-rawlink" title="Download">​</a>
-    ([3.4 KB]) - hinzugefügt von *cando*
-    <a href="/timeline?from=2010-08-19T09%3A52%3A31Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.08.2010 09:52:31">vor 8 Jahren</a>.
-    “Patch nhipt für andere Boxen (7390, 71xx), funktioniert auch mit
-    der 7270”
-
-Alle Anhänge herunterladen als:
-[.zip](/zip-attachment/wiki/packages/nhipt/)
-
-</div>
-
-</div>
 
 </div>

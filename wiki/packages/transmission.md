@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Blocklist
@@ -106,18 +102,5 @@ Links
     (external)
 -   <a href="http://en.wikipedia.org/wiki/Micro_Transport_Protocol" class="ext-link"><span class="icon">​</span>Wikipedia about µTP</a>
 -   <a href="http://code.google.com/p/transmisson-remote-gui/" class="ext-link"><span class="icon">​</span>Transmission Remote GUI</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](transmission.en%3Faction=diff&version=14.html "Version 14 von M66B: Added link")
-<a href="/timeline?from=2011-05-18T08%3A32%3A53Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.05.2011 08:32:53">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 18.05.2011 08:32:53]
-
-</div>
-
-</div>
 
 </div>

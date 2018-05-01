@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Halt-on-Lan ist ein Paket zum Steuern vom Rechner im lokalen Netz von
@@ -69,23 +65,5 @@ Sobald alle rechnerseitigen Anwendungen vollständig implementiert und
 ausreichend getestet sind, werden hier die
 <a href="../Download.html" class="wiki">Download</a>-Informationen dafür
 überarbeitet.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](hol%3Faction=diff&version=3.html "Version 3 von humfri: update: Link "remotehalt"")
-<a href="/timeline?from=2011-08-24T15%3A46%3A04Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.08.2011 15:46:04">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 24.08.2011 15:46:04]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

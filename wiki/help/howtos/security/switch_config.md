@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -437,18 +433,5 @@ cpmaccfg ssms eth0 0x07 eth1 0x19
 #              x------- Port 3   ---------------x
 #            x--------- Port 4   --------------x
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](switch_config%3Faction=diff&version=30.html "Version 30 von RomMon: added info about 7390 and 7490")
-<a href="/timeline?from=2017-03-16T20%3A00%3A56Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.03.2017 20:00:56">vor 12 Monaten</a>]{}
-[Zuletzt geändert am 16.03.2017 20:00:56]
-
-</div>
-
-</div>
 
 </div>

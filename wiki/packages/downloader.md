@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Downloader-CGI
@@ -47,24 +43,5 @@ Hauptseite]]]
 **Downloader-Logs beim Hochfahren der Box:** [[[![Downloader:
 Startlog](/screenshots/19?width=770&format=raw&height=680)](/screenshots/19?format=raw "Downloader: Startlog")[Downloader:
 Startlog]]]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](downloader%3Faction=diff&version=6.html "Version 6 von oliver: Name changed from packages/downloader-cgi to packages/downloader")
-<a href="/timeline?from=2010-11-04T19%3A10%3A10Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.11.2010 19:10:10">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 04.11.2010 19:10:10]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

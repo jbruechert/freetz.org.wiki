@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -166,18 +162,5 @@ Bemerkungen
 -   Damit die erstellten Dateien nicht durch einen Neustart der Fritzbox
     verlorengehen, muss noch der Befehl "modsave flash" ausgeführt
     werden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](shutdown%3Faction=diff&version=16.html "Version 16 von franzb")
-<a href="/timeline?from=2009-08-27T13%3A32%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.08.2009 13:32:25">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 27.08.2009 13:32:25]
-
-</div>
-
-</div>
 
 </div>

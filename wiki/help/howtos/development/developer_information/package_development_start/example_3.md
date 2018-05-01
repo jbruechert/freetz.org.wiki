@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Example 3: NZBGet
@@ -262,24 +258,5 @@ the two files which you had edited above:
 tar cfz nzbget.tar.gz make/nzbget --exclude .svn
 tar tfz nzbget.tar.gz
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](example_3%3Faction=diff&version=3.html "Version 3 von RomMon")
-<a href="/timeline?from=2013-11-29T00%3A06%3A42Z&amp;precision=second" class="timeline" title="Siehe Journal am 29.11.2013 00:06:42">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 29.11.2013 00:06:42]
-
-</div>
-
-</div>
-
--   Tags
--   [development](/tags/development)
--   [howto](/tags/howto)
--   [howtos](/tags/howtos)
--   [packages](../../../../../packages.html)
 
 </div>

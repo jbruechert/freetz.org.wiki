@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 [[[![ppp-cgi](/screenshots/121?width=320&format=raw&height=281)](/screenshots/121?format=raw "ppp-cgi")[ppp-cgi]]]
@@ -158,23 +154,5 @@ einmaligem `at^u2diag=0` an das 2. virtuelle, serielle Interface (meist
 einzuschalten.
 
 \
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ppp%3Faction=diff&version=17.html "Version 17 von ralf")
-<a href="/timeline?from=2012-01-07T16%3A38%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 07.01.2012 16:38:25">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 07.01.2012 16:38:25]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

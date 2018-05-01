@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 gw6
@@ -19,22 +15,5 @@ Alternativen
 ------------
 
 -   <a href="aiccu.html" class="wiki">Aiccu</a> für SixXS
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](gw6%3Faction=diff&version=2.html "Version 2 von cuma: fix wiki-link")
-<a href="/timeline?from=2010-10-18T23%3A55%3A54Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.10.2010 23:55:54">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 18.10.2010 23:55:54]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

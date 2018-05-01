@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Häufige selbständige Reboots
@@ -30,18 +26,5 @@ Weiterführende Links
     zum Thema "Tor heizt ein" (hohe CPU-Last, Reboots)
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=172138" class="ext-link"><span class="icon">​</span>noch ein IPPF Thread</a>
     zum Thema "selbständige Reboots" mit "Hardware-Lösung" (Kühlkörper)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](reboots%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-10-12T20%3A22%3A29Z&amp;precision=second" class="timeline" title="Siehe Journal am 12.10.2008 20:22:29">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 12.10.2008 20:22:29]
-
-</div>
-
-</div>
 
 </div>

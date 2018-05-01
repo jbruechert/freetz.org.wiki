@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Development Howtos
@@ -84,19 +80,6 @@ Interessantes. Einzelheiten finden sich hinter den Links.
     erstellen](development/create_cross-compiler_toolchain#EigeneDownload-Toolchainerstellen)
 36. [Target/Native-Compiler-Toolchain
     erstellen](development/create_cross-compiler_toolchain#TargetNative-Compiler-Toolchainerstellen)
-
-</div>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](development%3Faction=diff&version=2.html "Version 2 von oliver: Display TOC inline, restrict depth to 1")
-<a href="/timeline?from=2008-10-22T11%3A14%3A16Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.10.2008 11:14:16">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 22.10.2008 11:14:16]
-
-</div>
 
 </div>
 

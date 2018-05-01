@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Nmap
@@ -76,18 +72,5 @@ Links
 -   <a href="http://nmap.org/" class="ext-link"><span class="icon">​</span>home page</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=188842" class="ext-link"><span class="icon">​</span>IPPF: Port 8080</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=213465" class="ext-link"><span class="icon">​</span>IPPF: Offene (Freetz-)Ports</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nmap%3Faction=diff&version=10.html "Version 10 von cuma: contfiltd added")
-<a href="/timeline?from=2011-07-11T13%3A02%3A09Z&amp;precision=second" class="timeline" title="Siehe Journal am 11.07.2011 13:02:09">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 11.07.2011 13:02:09]
-
-</div>
-
-</div>
 
 </div>

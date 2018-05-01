@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 DemoPackageA "Hello World"
@@ -35,18 +31,5 @@ Quellen
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=177052" class="ext-link"><span class="icon">​</span>Thread im IPPF</a>
 -   <a href="http://de.wikipedia.org/wiki/Hello_world" class="ext-link"><span class="icon">​</span>Wikipedia</a>
 -   <a href="http://www.gnu.org/software/hello" class="ext-link"><span class="icon">​</span>GNU Hello</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](DemoPackageA%3Faction=diff&version=3.html "Version 3 von oliver: Use TracLinks")
-<a href="/timeline?from=2008-10-20T14%3A38%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.10.2008 14:38:58">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.10.2008 14:38:58]
-
-</div>
-
-</div>
 
 </div>

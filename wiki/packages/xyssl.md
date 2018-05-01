@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 *<a href="http://www.ohloh.net/p/xyssl" class="ext-link"><span class="icon">​</span>XySSL</a>
@@ -16,18 +12,5 @@ closed-source projects, such as Adobe's flash player.*
 
 Inzwischen wird XySSL nicht mehr weiter entwickelt. Der Nachfolger heißt
 <a href="http://www.polarssl.org/" class="ext-link"><span class="icon">​</span>PolarSSL</a>.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](xyssl%3Faction=diff&version=1.html "Version 1 von oliver: Add xyssl infopage")
-<a href="/timeline?from=2009-12-25T22%3A43%3A37Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.12.2009 22:43:37">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 25.12.2009 22:43:37]
-
-</div>
-
-</div>
 
 </div>

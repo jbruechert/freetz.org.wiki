@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -159,22 +155,5 @@ Entities
   ´    &acute;        ¡       &iexcl;        ±       &plusmn;       ‍     &zwj;
   æ    &aelig;        ì       &igrave;       £       &pound;        ‌     &zwnj;
   ---- ----------- -- ------- ----------- -- ------- ----------- -- ----- ------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](goodies%3Faction=diff&version=3.html "Version 3 von Izzy")
-<a href="/timeline?from=2008-09-20T21%3A49%3A36Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.09.2008 21:49:36">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 20.09.2008 21:49:36]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../../help.html)
--   [wikiedit](/tags/wikiedit)
 
 </div>

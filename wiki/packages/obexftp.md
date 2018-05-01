@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ObexFTP
@@ -24,25 +20,5 @@ Weiterführende Links
     (Englisch - ausführlich)
 
 ------------------------------------------------------------------------
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](obexftp%3Faction=diff&version=2.html "Version 2 von Izzy")
-<a href="/timeline?from=2008-09-24T16%3A21%3A05Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.09.2008 16:21:05">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.09.2008 16:21:05]
-
-</div>
-
-</div>
-
--   Tags
--   [bluetooth](/tags/bluetooth)
--   [bluez](/tags/bluez)
--   [filetransfer](/tags/filetransfer)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

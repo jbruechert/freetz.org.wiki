@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -202,22 +198,5 @@ klappt das leider nicht (Bug im TagsPlugin: Es werden dann zwar die Tags
 aktualisiert, aber der ganze Artikeltext, bzw. die gemachten Änderungen,
 gehen verloren). Wozu Tags nun wiederum wichtig sind, und wie man sie
 verwendet, findet sich im gerade dazu verlinkten Artikel.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](formatting_guide%3Faction=diff&version=5.html "Version 5 von kriegaex")
-<a href="/timeline?from=2009-02-14T09%3A49%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.02.2009 09:49:25">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 14.02.2009 09:49:25]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../../help.html)
--   [wikiedit](/tags/wikiedit)
 
 </div>

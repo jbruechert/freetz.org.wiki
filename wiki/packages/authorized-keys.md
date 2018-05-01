@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 authorized\_keys
@@ -24,23 +20,5 @@ Anmeldung. Diese beiden Dateien haben nichts mit den Host-Keys zu tun.
 Diese sind für den SSH-Server notwendig, und sie werden automatisch
 erstellt, wenn sie noch nicht vorhanden sind. Damit weist sich der
 Server gegenüber dem Client aus.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](authorized-keys%3Faction=diff&version=5.html "Version 5 von oliver")
-<a href="/timeline?from=2011-02-17T20%3A49%3A34Z&amp;precision=second" class="timeline" title="Siehe Journal am 17.02.2011 20:49:34">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 17.02.2011 20:49:34]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [security](/tags/security)
 
 </div>

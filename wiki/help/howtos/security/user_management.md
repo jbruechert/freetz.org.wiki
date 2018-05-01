@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -136,23 +132,5 @@ der Freetz-Weboberfläche die Option "Login nur für root erlauben"
 deaktivieren. Das Entfernen des Patches
 `make/dropbear/patches/100-root-login-only.patch` ist - anders als in
 früheren Versionen - nicht mehr nötig.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](user_management%3Faction=diff&version=6.html "Version 6 von Simon")
-<a href="/timeline?from=2013-09-03T19%3A48%3A36Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.09.2013 19:48:36">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 03.09.2013 19:48:36]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
--   [security](/tags/security)
--   [user](/tags/user)
 
 </div>

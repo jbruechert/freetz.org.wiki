@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -71,21 +67,5 @@ geändert werden
 [[[![Callmonitor
 Callers](/screenshots/216?width=677&format=raw&height=472)](/screenshots/216?format=raw "Callmonitor Callers")[[Callmonitor
 Callers](/screenshots/216 "Callmonitor Callers")]]]\
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](phonebook%3Faction=diff&version=5.html "Version 5 von oliver: Update screenshot link")
-<a href="/timeline?from=2011-05-05T07%3A35%3A48Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.05.2011 07:35:48">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 05.05.2011 07:35:48]
-
-</div>
-
-</div>
-
--   Tags
--   [callmonitor](/tags/callmonitor)
 
 </div>

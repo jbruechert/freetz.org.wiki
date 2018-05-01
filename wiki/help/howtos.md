@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -83,22 +79,5 @@ Troubleshooting
 -   <a href="howtos/troubleshoot/recover_firmware.html" class="wiki">Original Firmware wiederherstellen</a>
 -   <a href="howtos/troubleshoot/repair_phonebook.html" class="wiki">Kaputtes Telefonbuch reparieren</a>
 -   <a href="howtos/troubleshoot/reboots.html" class="wiki">Häufige selbstständige Reboots</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](howtos%3Faction=diff&version=32.html "Version 32 von treaki: link zum wehavemorefun fritzboxwiki korrigiert, mein etwas WIPiges tutorial eingefügt")
-<a href="/timeline?from=2014-12-23T13%3A05%3A12Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.12.2014 13:05:12">vor 3 Jahren</a>]{}
-[Zuletzt geändert am 23.12.2014 13:05:12]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../help.html)
--   [howtos](/tags/howtos)
 
 </div>

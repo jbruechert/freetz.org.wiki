@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Homepage:
@@ -18,18 +14,5 @@ möglich.
 
 Thread im IPPF:
 <a href="http://www.ip-phone-forum.de/showthread.php?p=1329692" class="ext-link"><span class="icon">​</span>http://www.ip-phone-forum.de/showthread.php?p=1329692</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ser2net%3Faction=diff&version=2.html "Version 2 von lxuser")
-<a href="/timeline?from=2009-05-18T16%3A16%3A03Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.05.2009 16:16:03">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 18.05.2009 16:16:03]
-
-</div>
-
-</div>
 
 </div>

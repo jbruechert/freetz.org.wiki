@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Syslogd
@@ -70,24 +66,5 @@ Siehe auch
 ----------
 
 -   <a href="../costumscript_dublesyslog.html" class="wiki">costumscript_dublesyslog</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](syslogd%3Faction=diff&version=13.html "Version 13 von hippie2000")
-<a href="/timeline?from=2014-12-23T13%3A01%3A11Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.12.2014 13:01:11">vor 3 Jahren</a>]{}
-[Zuletzt geändert am 23.12.2014 13:01:11]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [debug](/tags/debug)
--   [packages](../packages.html)
--   [system](/tags/system)
 
 </div>

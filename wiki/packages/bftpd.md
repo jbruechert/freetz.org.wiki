@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -113,26 +109,5 @@ man nun bestehende Benutzerdaten entsprechend automatisch umbiegt,
 beschreibe ich
 <a href="http://www.ip-phone-forum.de/showthread.php?p=958801#post958801" class="ext-link"><span class="icon">​</span>dort</a>
 im Forum.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](bftpd%3Faction=diff&version=6.html "Version 6 von Izzy: kleinere Formatierungsanpassungen. Bedarf noch immer Anpassungen bzgl. ds-mod => Freetz !")
-<a href="/timeline?from=2008-09-26T15%3A30%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 26.09.2008 15:30:13">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 26.09.2008 15:30:13]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [filetransfer](/tags/filetransfer)
--   [ftp](/tags/ftp)
--   [packages](../packages.html)
--   [server](/tags/server)
--   [überarbeiten](/tags/%C3%BCberarbeiten)
 
 </div>

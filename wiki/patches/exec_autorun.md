@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -53,21 +49,5 @@ Hinweis
 Dieser Patch ist in
 <a href="freetzmount.html" class="wiki">Freetzmount</a> eingeflossen.
 Hier können die Einstellungen dazu im Webinterface vorgenommen werden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](exec_autorun%3Faction=diff&version=6.html "Version 6 von oliver: Update hint to freetzmount")
-<a href="/timeline?from=2011-03-21T15%3A53%3A42Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.03.2011 15:53:42">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 21.03.2011 15:53:42]
-
-</div>
-
-</div>
-
--   Tags
--   [patches](../patches.html)
 
 </div>

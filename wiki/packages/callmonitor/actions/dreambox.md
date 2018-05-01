@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -111,18 +107,5 @@ vorhanden) und die Telefonnummer des Anrufers anzeigt:\
 ``` {.wiki}
 in:request ^ ^ dream2message 192.168.178.25 "${SOURCE_NAME} ${SOURCE} ruft an."
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](dreambox%3Faction=diff&version=7.html "Version 7 von oliver")
-<a href="/timeline?from=2009-12-20T17%3A48%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 20.12.2009 17:48:22">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 20.12.2009 17:48:22]
-
-</div>
-
-</div>
 
 </div>

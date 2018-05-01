@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Konfiguration
@@ -158,18 +154,5 @@ Toolchain zum fixen neu bauen muss:
 
 Update\[18.07.11\]: Das Problem sollte mit Freetz-1.2 bzw. einem
 aktuellen Trunk nicht mehr auftreten.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](config%3Faction=diff&version=9.html "Version 9 von oliver: Delete obsolete comments")
-<a href="/timeline?from=2011-07-18T09%3A34%3A45Z&amp;precision=second" class="timeline" title="Siehe Journal am 18.07.2011 09:34:45">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 18.07.2011 09:34:45]
-
-</div>
-
-</div>
 
 </div>

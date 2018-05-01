@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Benutzer dauerhaft in der passwd speichern
@@ -132,44 +128,5 @@ User nun in der passwd erhalten bleiben.
 Man kann die Einträge aus 1.) auch direkt in die rc.custom schreiben.
 Die Benutzer und Passwörter müssen natürlich auch in diesem Fall
 angepasst werden.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](user%3Faction=diff&version=48.html "Version 48 von Spalanzani")
-<a href="/timeline?from=2011-10-09T22%3A16%3A35Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.10.2011 22:16:35">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 09.10.2011 22:16:35]
-
-</div>
-
-</div>
-
-<div id="attachments">
-
-### Anhänge [(4)]
-
-<div>
-
--   [Editor.JPG](/attachment/wiki/help/howtos/common/user/Editor.JPG "Anhang ansehen")<a href="/raw-attachment/wiki/help/howtos/common/user/Editor.JPG" class="trac-rawlink" title="Download">​</a>
-    ([36.1 KB]) - hinzugefügt von *gismotro*
-    <a href="/timeline?from=2009-06-14T17%3A44%3A53Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.06.2009 17:44:53">vor 9 Jahren</a>.
--   [rc.coustom.JPG](/attachment/wiki/help/howtos/common/user/rc.coustom.JPG "Anhang ansehen")<a href="/raw-attachment/wiki/help/howtos/common/user/rc.coustom.JPG" class="trac-rawlink" title="Download">​</a>
-    ([50.8 KB]) - hinzugefügt von *gismotro*
-    <a href="/timeline?from=2009-06-14T17%3A45%3A03Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.06.2009 17:45:03">vor 9 Jahren</a>.
--   [Rudi.JPG](/attachment/wiki/help/howtos/common/user/Rudi.JPG "Anhang ansehen")<a href="/raw-attachment/wiki/help/howtos/common/user/Rudi.JPG" class="trac-rawlink" title="Download">​</a>
-    ([96.1 KB]) - hinzugefügt von *gismotro*
-    <a href="/timeline?from=2009-06-14T17%3A45%3A14Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.06.2009 17:45:14">vor 9 Jahren</a>.
--   [usb.JPG](/attachment/wiki/help/howtos/common/user/usb.JPG "Anhang ansehen")<a href="/raw-attachment/wiki/help/howtos/common/user/usb.JPG" class="trac-rawlink" title="Download">​</a>
-    ([79.8 KB]) - hinzugefügt von *gismotro*
-    <a href="/timeline?from=2009-06-14T17%3A45%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.06.2009 17:45:25">vor 9 Jahren</a>.
-
-Alle Anhänge herunterladen als:
-[.zip](/zip-attachment/wiki/help/howtos/common/user/)
-
-</div>
-
-</div>
 
 </div>

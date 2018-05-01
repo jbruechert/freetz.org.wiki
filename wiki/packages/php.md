@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 PHP
@@ -48,18 +44,5 @@ Links
 
 -   <a href="http://www.php.net/" class="ext-link"><span class="icon">​</span>Home page</a>
 -   <a href="http://www.w3schools.com/php/" class="ext-link"><span class="icon">​</span>PHP Tutorial</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](php%3Faction=diff&version=3.html "Version 3 von M66B")
-<a href="/timeline?from=2011-04-28T07%3A36%3A37Z&amp;precision=second" class="timeline" title="Siehe Journal am 28.04.2011 07:36:37">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 28.04.2011 07:36:37]
-
-</div>
-
-</div>
 
 </div>

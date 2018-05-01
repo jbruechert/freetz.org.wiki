@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -162,21 +158,5 @@ hierfür ist gesorgt - das sieht dann so aus:
 [[[![Rudi-Shell: Fehler beim
 Datei-Upload](/screenshots/47?width=539&format=raw&height=216)](/screenshots/47?format=raw "Rudi-Shell: Fehler beim Datei-Upload")[Rudi-Shell:
 Fehler beim Datei-Upload]]]
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](usage%3Faction=diff&version=2.html "Version 2 von Izzy")
-<a href="/timeline?from=2008-09-21T13%3A51%3A41Z&amp;precision=second" class="timeline" title="Siehe Journal am 21.09.2008 13:51:41">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 21.09.2008 13:51:41]
-
-</div>
-
-</div>
-
--   Tags
--   [rudi-shell](/tags/rudi-shell)
 
 </div>

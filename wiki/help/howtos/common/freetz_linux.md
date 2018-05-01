@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Freetz Linux
@@ -173,18 +169,5 @@ Und noch ein paar Screenshots passend zu den Hinweisen oben:\
 [[[![vpc2007\_freetz\_linux.jpg](/screenshots/231?width=644&format=raw&height=404)](/screenshots/231?format=raw "vpc2007_freetz_linux.jpg")[vpc2007\_freetz\_linux.jpg]]]\
 [[[![vpc2007\_grub.jpg](/screenshots/235?width=647&format=raw&height=262)](/screenshots/235?format=raw "vpc2007_grub.jpg")[vpc2007\_grub.jpg]]]\
 \
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](freetz_linux%3Faction=diff&version=2.html "Version 2 von hauruck")
-<a href="/timeline?from=2014-06-07T20%3A59%3A10Z&amp;precision=second" class="timeline" title="Siehe Journal am 07.06.2014 20:59:10">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 07.06.2014 20:59:10]
-
-</div>
-
-</div>
 
 </div>

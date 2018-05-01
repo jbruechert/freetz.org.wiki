@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 ziproxy
@@ -90,18 +86,5 @@ Links
     (includes statistics)
 -   <a href="https://www.kb.cert.org/vuls/id/MAPG-7N9GN8" class="ext-link"><span class="icon">​</span>Security note</a>
 -   <a href="http://www.linux.com/archive/feature/148438" class="ext-link"><span class="icon">​</span>Linux.com</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](ziproxy%3Faction=diff&version=10.html "Version 10 von M66B: Note about inet, few URL fixes")
-<a href="/timeline?from=2011-06-08T12%3A19%3A19Z&amp;precision=second" class="timeline" title="Siehe Journal am 08.06.2011 12:19:19">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 08.06.2011 12:19:19]
-
-</div>
-
-</div>
 
 </div>

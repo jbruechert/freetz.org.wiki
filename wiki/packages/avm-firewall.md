@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 AVM-firewall-cgi
@@ -210,25 +206,5 @@ gibt es zur AVM Firewall einige Threads, z.B.:
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=156778" class="ext-link"><span class="icon">​</span>Aufruf zur Dokumentation der internen Firewall</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=159802" class="ext-link"><span class="icon">​</span>(NEU) AVM-Firewall package für Freetz</a>
 -   <a href="http://www.realriot.de/2007/05/die-interne-fritzbox-stateful-firewall_30.html" class="ext-link"><span class="icon">​</span>Blog von real-riot</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](avm-firewall%3Faction=diff&version=22.html "Version 22 von neomabre: noch mehr sprachliche Fehler gefunden")
-<a href="/timeline?from=2012-10-03T11%3A42%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.10.2012 11:42:58">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 03.10.2012 11:42:58]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [firewall](/tags/firewall)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [security](/tags/security)
 
 </div>

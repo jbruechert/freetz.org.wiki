@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 hd-idle
@@ -22,23 +18,5 @@ active/idle (normal operation)
 standby (low power mode, drive has spun down)
 sleeping (lowest power mode, drive is completely shut down) 
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](hd-idle%3Faction=diff&version=2.html "Version 2 von oliver: Add standby/sleep information")
-<a href="/timeline?from=2009-03-23T18%3A07%3A47Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.03.2009 18:07:47">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 23.03.2009 18:07:47]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [hardware](/tags/hardware)
--   [packages](../packages.html)
 
 </div>

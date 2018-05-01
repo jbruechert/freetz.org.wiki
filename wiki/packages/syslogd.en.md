@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Syslog
@@ -44,18 +40,5 @@ logread -f
 ```
 
 (With CTRL-C you can stop the monitoring.)
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](syslogd.en%3Faction=diff&version=2.html "Version 2 von RomMon")
-<a href="/timeline?from=2013-09-05T21%3A43%3A20Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.09.2013 21:43:20">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 05.09.2013 21:43:20]
-
-</div>
-
-</div>
 
 </div>

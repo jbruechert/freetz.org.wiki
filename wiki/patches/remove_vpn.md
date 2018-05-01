@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Remove AVM vpn
@@ -36,21 +32,5 @@ Weiterführende Links
 -   <a href="http://de.wikipedia.org/wiki/Virtual_Private_Network" class="ext-link"><span class="icon">​</span>Wikipedia: VPN</a>
 -   Unsolved problem:
     <a href="http://www.ip-phone-forum.de/showthread.php?t=233204" class="ext-link"><span class="icon">​</span>AVM WebIF: no response anymore</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](remove_vpn%3Faction=diff&version=2.html "Version 2 von M66B: Added unsolved problem")
-<a href="/timeline?from=2011-04-27T10%3A43%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 27.04.2011 10:43:13">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 27.04.2011 10:43:13]
-
-</div>
-
-</div>
-
--   Tags
--   [patches](../patches.html)
 
 </div>

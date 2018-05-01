@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -686,18 +682,5 @@ hat. Der Bootloader hat immer 64 KB, das TFFS 256 KB, der Rest hängt von
 der Box und der Firmware-Version ab.
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](save_mtd_1%3Faction=diff&version=8.html "Version 8 von kriegaex: Answer question concerning mtd{block} offsets and bootloader sizes. Clean up table header layout.")
-<a href="/timeline?from=2012-01-06T13%3A57%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 06.01.2012 13:57:13">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 06.01.2012 13:57:13]
-
-</div>
-
-</div>
 
 </div>

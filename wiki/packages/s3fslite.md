@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 s3fslite
@@ -62,18 +58,5 @@ Links
     (with patch)
 -   <a href="http://aws.amazon.com/s3/" class="ext-link"><span class="icon">​</span>Amazon S3</a>
 -   <a href="http://optics.ph.unimelb.edu.au/help/rsync/rsync.html" class="ext-link"><span class="icon">​</span>Man page rsync</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](s3fslite%3Faction=diff&version=2.html "Version 2 von M66B: Password file, mime types")
-<a href="/timeline?from=2010-06-09T08%3A21%3A13Z&amp;precision=second" class="timeline" title="Siehe Journal am 09.06.2010 08:21:13">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 09.06.2010 08:21:13]
-
-</div>
-
-</div>
 
 </div>

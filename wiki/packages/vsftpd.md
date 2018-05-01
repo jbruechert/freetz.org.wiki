@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 *TODO: Paket überarbeiten, so dass die Optionen vom AVM ftpd übernommen
@@ -344,26 +340,5 @@ Weiterführende Links
     Aktives/passives FTP auf die Box von außen mit *vsftpd* auf der Box
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=187488" class="ext-link"><span class="icon">​</span>IPPF Thread</a>:
     vsFTP und Samba mit Benutzerrechten für FAT32-USB-Platte
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](vsftpd%3Faction=diff&version=17.html "Version 17 von gismotro")
-<a href="/timeline?from=2011-04-12T10%3A13%3A46Z&amp;precision=second" class="timeline" title="Siehe Journal am 12.04.2011 10:13:46">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 12.04.2011 10:13:46]
-
-</div>
-
-</div>
-
--   Tags
--   [filetransfer](/tags/filetransfer)
--   [ftp](/tags/ftp)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [server](/tags/server)
--   [überarbeiten](/tags/%C3%BCberarbeiten)
 
 </div>

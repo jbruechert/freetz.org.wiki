@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -677,36 +673,5 @@ Für folgende Modelle existiert kein EVA Update:
 Für einige dieser Modelle könnte Freetz ein EVA Update einer anderen Box
 Alien patchen. Bei der FRITZBox SL und 2030 mit 2MB Flash und 8MB RAM
 wird es wohl nie Freetz geben.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](adam2%3Faction=diff&version=65.html "Version 65 von hippie2000: XRef Brandings + 2 Labor-Recoveries mit Boatloader-Inkonsistenz")
-<a href="/timeline?from=2014-01-22T23%3A21%3A17Z&amp;precision=second" class="timeline" title="Siehe Journal am 22.01.2014 23:21:17">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 22.01.2014 23:21:17]
-
-</div>
-
-</div>
-
-<div id="attachments">
-
-### Anhänge [(1)]
-
-<div>
-
--   [hwr.txt](/attachment/wiki/help/howtos/development/adam2/hwr.txt "Anhang ansehen")<a href="/raw-attachment/wiki/help/howtos/development/adam2/hwr.txt" class="trac-rawlink" title="Download">​</a>
-    ([4.0 KB]) - hinzugefügt von *hippie2000*
-    <a href="/timeline?from=2014-01-19T21%3A15%3A59Z&amp;precision=second" class="timeline" title="Siehe Journal am 19.01.2014 21:15:59">vor 4 Jahren</a>.
-    “Komplette HWR-Liste aller 419 bekannten Recoveries, CSV”
-
-Alle Anhänge herunterladen als:
-[.zip](/zip-attachment/wiki/help/howtos/development/adam2/)
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Hilfe
@@ -39,18 +35,5 @@ Hier findet sich Hilfe für Freetz - und auch für das Wiki:
 -   <a href="help/fritz_faq.html" class="wiki">FAQ: Antworten auf häufige allg. Fragen zur Fritzbox</a>
 -   <a href="help/howtos.html" class="wiki">HowTos: 'Wie mache ich …'</a>
 -   <a href="help/wikiedit.html" class="wiki">Wiki Bearbeitung</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](help%3Faction=diff&version=5.html "Version 5 von dileks: Move "Wiki, Forum und IRC" from wikistart-page")
-<a href="/timeline?from=2012-04-14T10%3A41%3A40Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.04.2012 10:41:40">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 14.04.2012 10:41:40]
-
-</div>
-
-</div>
 
 </div>

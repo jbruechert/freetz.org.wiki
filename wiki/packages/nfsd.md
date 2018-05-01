@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 *TODO: Hinweise aus Forums Thread reinkopieren?*
@@ -106,24 +102,5 @@ Links
 
 -   <a href="http://linux.die.net/man/8/nfsd" class="ext-link"><span class="icon">​</span>Man page nsfd</a>
 -   <a href="http://linux.die.net/man/5/exports" class="ext-link"><span class="icon">​</span>Man page exports</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](nfsd%3Faction=diff&version=16.html "Version 16 von oliver: Hinweis auf no_root_squash hinzugefügt")
-<a href="/timeline?from=2013-03-05T21%3A14%3A43Z&amp;precision=second" class="timeline" title="Siehe Journal am 05.03.2013 21:14:43">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 05.03.2013 21:14:43]
-
-</div>
-
-</div>
-
--   Tags
--   [cgi](/tags/cgi)
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
--   [überarbeiten](/tags/%C3%BCberarbeiten)
 
 </div>

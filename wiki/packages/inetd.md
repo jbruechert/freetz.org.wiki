@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 inetd
@@ -88,23 +84,5 @@ generiert wurde. Sie kann hier nicht geändert werden.
 -   Erweiterung eines Paketes mit 2 Diensten, wobei der Webserver
     inetd-fähig wird (vnstat-cgi):
     <a href="/changeset/4926" class="changeset" title="vnstat-cgi: add inetd support for webserver">r4926</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](inetd%3Faction=diff&version=6.html "Version 6 von oliver: 7170 has inetd")
-<a href="/timeline?from=2012-12-16T18%3A29%3A39Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.12.2012 18:29:39">vor 5 Jahren</a>]{}
-[Zuletzt geändert am 16.12.2012 18:29:39]
-
-</div>
-
-</div>
-
--   Tags
--   [daemons](/tags/daemons)
--   [packages](../packages.html)
--   [tools](/tags/tools)
 
 </div>

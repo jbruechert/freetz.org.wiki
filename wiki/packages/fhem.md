@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 FHEM
@@ -37,24 +33,5 @@ Weiterführende Links
     — FHZxxxxPC unter Linux
 -   <a href="fhzctrl.html" class="wiki">fhzctrl</a> ist eine
     resourcenschonendere, aber auch weniger mächtige Variante
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](fhem%3Faction=diff&version=2.html "Version 2 von Izzy")
-<a href="/timeline?from=2010-01-08T16%3A50%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 08.01.2010 16:50:22">vor 8 Jahren</a>]{}
-[Zuletzt geändert am 08.01.2010 16:50:22]
-
-</div>
-
-</div>
-
--   Tags
--   [addons](/tags/addons)
--   [homeautomation](/tags/homeautomation)
--   [network](/tags/network)
--   [packages](../packages.html)
 
 </div>

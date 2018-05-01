@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Dynamische Bandbreitenanzeige per SVG
@@ -51,22 +47,5 @@ angeben, dann werden die SVG-Graphen in die entsprechenden Tags gehüllt.
 
 *(Quelle:
 <a href="http://www.ip-phone-forum.de/showthread.php?t=174653" class="ext-link"><span class="icon">​</span>IPPF Thread</a>)*
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](bandwidth_svg%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-10-03T15%3A54%3A20Z&amp;precision=second" class="timeline" title="Siehe Journal am 03.10.2008 15:54:20">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 03.10.2008 15:54:20]
-
-</div>
-
-</div>
-
--   Tags
--   [howtos](/tags/howtos)
--   [install](/tags/install)
 
 </div>

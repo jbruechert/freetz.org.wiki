@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Example 1: Httptunnel
@@ -391,24 +387,5 @@ etc.\
 In case of questions, please do not hesitate to visit
 <a href="http://www.ip-phone-forum.de/showthread.php?t=167980" class="ext-link"><span class="icon">​</span>this thread</a>
 in the IPPF. Thank you.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](example_1%3Faction=diff&version=2.html "Version 2 von RomMon")
-<a href="/timeline?from=2013-11-25T22%3A14%3A01Z&amp;precision=second" class="timeline" title="Siehe Journal am 25.11.2013 22:14:01">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 25.11.2013 22:14:01]
-
-</div>
-
-</div>
-
--   Tags
--   [development](/tags/development)
--   [howto](/tags/howto)
--   [howtos](/tags/howtos)
--   [packages](../../../../../packages.html)
 
 </div>

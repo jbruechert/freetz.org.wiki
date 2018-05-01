@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 BIP
@@ -94,24 +90,5 @@ Links
 Hier findet man noch weitere Erläuterungen zu BIP und welche
 Einstellungen man beim IRC-Client vornehmen muss:
 <a href="http://nerderati.com/2010/11/perpetual-irc-the-proxy-edition/" class="ext-link"><span class="icon">​</span>http://nerderati.com/2010/11/perpetual-irc-the-proxy-edition/</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](bip%3Faction=diff&version=7.html "Version 7 von stan23: link added")
-<a href="/timeline?from=2011-04-17T07%3A04%3A54Z&amp;precision=second" class="timeline" title="Siehe Journal am 17.04.2011 07:04:54">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 17.04.2011 07:04:54]
-
-</div>
-
-</div>
-
--   Tags
--   [im](/tags/im)
--   [network](/tags/network)
--   [packages](../packages.html)
--   [proxy](/tags/proxy)
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 MediaTomb
@@ -32,18 +28,5 @@ Weiterführende Links
 
 -   <a href="http://mediatomb.cc/" class="ext-link"><span class="icon">​</span>MediaTomb Homepage</a>
 -   <a href="http://wiki.ubuntuusers.de/Mediatomb" class="ext-link"><span class="icon">​</span>UbuntuWiki MediaTomb Artikel</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](mediatomb%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2014-05-23T19%3A31%3A58Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.05.2014 19:31:58">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 23.05.2014 19:31:58]
-
-</div>
-
-</div>
 
 </div>

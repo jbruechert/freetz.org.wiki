@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Ausgeführt auf einer Fritzbox 7330 mit Firmware: 107.06.03 rev27364
@@ -144,18 +140,5 @@ root@FB:/var/mod/root#
 ```
 
 happy hacking wünscht treaki —~~~~
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](costumscript_dublesyslog%3Faction=diff&version=1.html "Version 1 von treaki")
-<a href="/timeline?from=2014-12-23T12%3A39%3A39Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.12.2014 12:39:39">vor 3 Jahren</a>]{}
-[Zuletzt geändert am 23.12.2014 12:39:39]
-
-</div>
-
-</div>
 
 </div>

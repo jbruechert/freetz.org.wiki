@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -194,18 +190,5 @@ Zuguterletzt erstellen wird das endgültige Image mit:
 ``` {.wiki}
 make
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](install%3Faction=diff&version=5.html "Version 5 von cuma")
-<a href="/timeline?from=2009-06-24T14%3A42%3A22Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.06.2009 14:42:22">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 24.06.2009 14:42:22]
-
-</div>
-
-</div>
 
 </div>

@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 mini\_fo
@@ -116,23 +112,5 @@ Siehe auch
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=111226" class="ext-link"><span class="icon">​</span>diesen Thread</a>
     im Forum.
 -   <a href="http://www.denx.de/twiki/bin/view/Know/MiniFOHome" class="ext-link"><span class="icon">​</span>mini_fo project page</a>.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](mini_fo%3Faction=diff&version=23.html "Version 23 von hippie2000: Nebeneffekte für dsld")
-<a href="/timeline?from=2013-10-13T00%3A40%3A28Z&amp;precision=second" class="timeline" title="Siehe Journal am 13.10.2013 00:40:28">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 13.10.2013 00:40:28]
-
-</div>
-
-</div>
-
--   Tags
--   [filesystem](/tags/filesystem)
--   [packages](../packages.html)
--   [überarbeiten](/tags/%C3%BCberarbeiten)
 
 </div>

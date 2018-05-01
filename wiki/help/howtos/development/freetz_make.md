@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -674,18 +670,5 @@ eingebracht werden.
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>\
 Überarbeitet von Oliver Metz
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](freetz_make%3Faction=diff&version=4.html "Version 4 von oliver: typo")
-<a href="/timeline?from=2011-06-01T08%3A29%3A18Z&amp;precision=second" class="timeline" title="Siehe Journal am 01.06.2011 08:29:18">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 01.06.2011 08:29:18]
-
-</div>
-
-</div>
 
 </div>

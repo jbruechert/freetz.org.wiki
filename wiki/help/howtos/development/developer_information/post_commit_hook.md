@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Trac Hooks
@@ -71,18 +67,5 @@ Your editor will start after
 ``` {.wiki}
 svnceF <REVISION>
 ```
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](post_commit_hook%3Faction=diff&version=7.html "Version 7 von cuma")
-<a href="/timeline?from=2012-04-30T16%3A56%3A59Z&amp;precision=second" class="timeline" title="Siehe Journal am 30.04.2012 16:56:59">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 30.04.2012 16:56:59]
-
-</div>
-
-</div>
 
 </div>

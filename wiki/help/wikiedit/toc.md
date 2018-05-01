@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -148,22 +144,5 @@ Es gibt noch weitere Parameter, und somit weitere Möglichkeiten, das
 TOC-Makro zu manipulieren. Diese werden auf der
 <a href="../../WikiMacros.html" class="wiki">WikiMakros</a> Seite
 erläutert.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](toc%3Faction=diff&version=1.html "Version 1 von Izzy")
-<a href="/timeline?from=2008-09-23T05%3A38%3A15Z&amp;precision=second" class="timeline" title="Siehe Journal am 23.09.2008 05:38:15">vor 9 Jahren</a>]{}
-[Zuletzt geändert am 23.09.2008 05:38:15]
-
-</div>
-
-</div>
-
--   Tags
--   [help](../../help.html)
--   [wikiedit](/tags/wikiedit)
 
 </div>

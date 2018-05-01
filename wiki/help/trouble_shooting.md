@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 <div class="wiki-toc">
@@ -57,18 +53,5 @@ $ make                   <--- Versuchen problematische Software von Anfang neu z
 Bei Nichterfolg können
 <a href="../WikiStart#WikiForumundIRC" class="wiki">Wiki, Forum und IRC</a>
 genutzt werden, um das Problem weiter zu behandeln.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](trouble_shooting%3Faction=diff&version=4.html "Version 4 von cuma")
-<a href="/timeline?from=2012-04-14T10%3A57%3A25Z&amp;precision=second" class="timeline" title="Siehe Journal am 14.04.2012 10:57:25">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 14.04.2012 10:57:25]
-
-</div>
-
-</div>
 
 </div>

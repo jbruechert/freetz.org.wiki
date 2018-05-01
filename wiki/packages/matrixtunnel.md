@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 matrixtunnel
@@ -28,23 +24,5 @@ matrixtunnel wird nicht mehr gefplegt, der Autor hat aber einen
 Nachfolger <a href="xrelayd.html" class="wiki">xrelayd</a> vorgestellt,
 der jedoch etwas mehr Platz als die Kombination matrixtunnel/matrixssl
 benötigt.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](matrixtunnel%3Faction=diff&version=4.html "Version 4 von oliver")
-<a href="/timeline?from=2011-03-16T21%3A33%3A28Z&amp;precision=second" class="timeline" title="Siehe Journal am 16.03.2011 21:33:28">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 16.03.2011 21:33:28]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tunnel](/tags/tunnel)
 
 </div>

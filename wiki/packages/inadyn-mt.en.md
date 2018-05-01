@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Inadyn
@@ -94,18 +90,5 @@ INADYN to show only Inadyn related messages. You will see that the every
 10 minutes by default the IP address is verified for changes. Only if
 the IP address changed, your account at your DNS provider is updates
 with this new IP address.
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](inadyn-mt.en%3Faction=diff&version=4.html "Version 4 von RomMon")
-<a href="/timeline?from=2014-04-07T18%3A14%3A27Z&amp;precision=second" class="timeline" title="Siehe Journal am 07.04.2014 18:14:27">vor 4 Jahren</a>]{}
-[Zuletzt geändert am 07.04.2014 18:14:27]
-
-</div>
-
-</div>
 
 </div>

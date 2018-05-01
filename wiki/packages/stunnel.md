@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 Stunnel
@@ -78,23 +74,5 @@ Weiterführende Links
 -   <a href="xrelayd.html" class="wiki">xrelayd</a> — Nachfolger von
     Matrixtunnel
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=123174" class="ext-link"><span class="icon">​</span>Artikel im Forum</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](stunnel%3Faction=diff&version=6.html "Version 6 von schlimmchen: pfadanpassung für zertifikat und schlüssel")
-<a href="/timeline?from=2012-04-24T18%3A30%3A01Z&amp;precision=second" class="timeline" title="Siehe Journal am 24.04.2012 18:30:01">vor 6 Jahren</a>]{}
-[Zuletzt geändert am 24.04.2012 18:30:01]
-
-</div>
-
-</div>
-
--   Tags
--   [network](/tags/network)
--   [packages](../packages.html)
--   [tunnel](/tags/tunnel)
 
 </div>

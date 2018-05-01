@@ -1,7 +1,3 @@
-<div id="content" class="wiki">
-
-<div class="wikipage searchable">
-
 <div id="wikipage" class="trac-content">
 
 fortune
@@ -83,21 +79,5 @@ Weiterführende Links
 -   <a href="http://en.wikipedia.org/wiki/Fortune_%28Unix%29" class="ext-link"><span class="icon">​</span>fortune auf Wikipedia</a>\
 -   <a href="http://linux.die.net/man/6/fortune" class="ext-link"><span class="icon">​</span>fortune man page</a>\
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=196686" class="ext-link"><span class="icon">​</span>IPPF-Thread</a>
-
-</div>
-
-<div class="trac-modifiedby">
-
-[[zuletzt
-geändert](fortune%3Faction=diff&version=5.html "Version 5 von oliver: Add screenshot")
-<a href="/timeline?from=2011-07-04T09%3A21%3A54Z&amp;precision=second" class="timeline" title="Siehe Journal am 04.07.2011 09:21:54">vor 7 Jahren</a>]{}
-[Zuletzt geändert am 04.07.2011 09:21:54]
-
-</div>
-
-</div>
-
--   Tags
--   [packages](../packages.html)
 
 </div>
