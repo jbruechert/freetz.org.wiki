@@ -20,7 +20,7 @@ eine im Wurzelverzeichnis des Sticks (also /var/media/ftp/uStorXY/)
 befindliche `autorun.sh` anschließend auch ohne Rückfrage ausgeführt
 (sowie `autoend.sh` beim Auswerfen des Sticks über das AVM WebIF).
 
-> ![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Falls ein
+> ![/!\\](chrome/wikiextras-icons-16/exclamation.png) Falls ein
 > Dateisystem mit Berechtigungen genutzt wird, müssen die Dateien
 > ausführbar gemacht werden.
 
@@ -37,11 +37,11 @@ Vorteile
 Nachteile
 ---------
 
--   ![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) ein "böser
-    Bube" könnte auf diese Weise in die Box eindringen, ohne das
-    Passwort zu kennen - sofern er "physischen Zugang" hat (also ein
-    USB-Gerät an die Box anschließen, bzw. ein für diesen Zweck ständig
-    verwendetes Medium modifizieren kann)
+-   ![/!\\](chrome/wikiextras-icons-16/exclamation.png) ein "böser Bube"
+    könnte auf diese Weise in die Box eindringen, ohne das Passwort zu
+    kennen - sofern er "physischen Zugang" hat (also ein USB-Gerät an
+    die Box anschließen, bzw. ein für diesen Zweck ständig verwendetes
+    Medium modifizieren kann)
 
 Hinweis
 =======

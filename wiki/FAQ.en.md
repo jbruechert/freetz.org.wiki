@@ -132,7 +132,7 @@ Project name and history
 > <a href="http://openwrt.org" class="ext-link"><span class="icon">​</span>OpenWrt</a>
 > .) We don't claim that the name is fantastic, but it is short and
 > hopefully easy to remember.
-> ![:-)](../chrome/wikiextras-icons-16/smiley.png)
+> ![:-)](chrome/wikiextras-icons-16/smiley.png)
 
 ### How should I pronounce Freetz?
 
@@ -713,7 +713,7 @@ Configuration
 > # 2 : no configuration files can be modified
 > ```
 
-![/!\\](../chrome/wikiextras-icons-16/exclamation.png) **ATTENTION:**
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **ATTENTION:**
 Between x and &gt; there must be at least a single blank space. If there
 isn't, the file will be empty. (echo will redirect to stdout. The output
 would be empty then. Alternatively, you could also write
@@ -739,9 +739,8 @@ requires security level "0").
 > configuration file. An empty script /tmp/flash/webcfg\_conf will
 > create an empty configuration file without a password.
 
-> ![/!\\](../chrome/wikiextras-icons-16/exclamation.png) For
-> Freetz-1.1.x replace */tmp/flash/webcfg\_conf* with
-> */tmp/flash/httpd\_conf* .
+> ![/!\\](chrome/wikiextras-icons-16/exclamation.png) For Freetz-1.1.x
+> replace */tmp/flash/webcfg\_conf* with */tmp/flash/httpd\_conf* .
 
 ### How can i change the password for the Freetz-Website?
 
@@ -811,7 +810,7 @@ Problems During Working
 > modsave flash
 > ```
 
-![/!\\](../chrome/wikiextras-icons-16/exclamation.png) As of
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) As of
 <a href="/changeset/5706" class="changeset" title=" * Remove variable MOD_LIMIT
   * max size for /var/flash/freetz is 32 KB ...">r5706</a> the setting
 MOD\_LIMIT is obsolete.
@@ -877,13 +876,13 @@ Because this character device is created in a
 <a href="http://de.wikipedia.org/wiki/RAM-Disk" class="ext-link"><span class="icon">​</span>ramdisk</a>
 under `/var/`, this command must be executed every time during a
 restart. The content is achieving
-![(?)](../chrome/wikiextras-icons-16/question.png).
-![/!\\](../chrome/wikiextras-icons-16/exclamation.png) To edit such
+![(?)](chrome/wikiextras-icons-16/question.png).
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) To edit such
 character devices **never** use vi! For this case, there is the wrapper
 script nvi.
 
-![/!\\](../chrome/wikiextras-icons-16/exclamation.png) **ATTENTION:**
-The flash partition of the TFFS is very small and not capable to contain
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **ATTENTION:** The
+flash partition of the TFFS is very small and not capable to contain
 files &gt; 10-30 KB (depending on the size of the other files).
 
 The current fill level can be shown like this:

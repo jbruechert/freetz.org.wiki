@@ -18,9 +18,9 @@ Einfache TCP-Verbindungen (rawmsg)
 
 ------------------------------------------------------------------------
 
-![&lt;!&gt;](../../../../chrome/wikiextras-icons-16/exclamation-red.png)
-Die **folgenden Funktionen basieren** auf `rawmsg` und unterstützen
-daher dieselben Optionen. Passend für den entsprechenden Empfänger sind
+![&lt;!&gt;](chrome/wikiextras-icons-16/exclamation-red.png) Die
+**folgenden Funktionen basieren** auf `rawmsg` und unterstützen daher
+dieselben Optionen. Passend für den entsprechenden Empfänger sind
 URL-Template (`-t`), die Standard-Nachricht (`-d`) und der Port (`-p`)
 schon vorbelegt.
 

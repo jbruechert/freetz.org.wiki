@@ -5,11 +5,10 @@ microperl
 
 **microperl** ist eine Perl Distribution, die noch kleiner ist als
 *miniperl* (deswegen auch "micro" - vielleicht kommen bald noch nanoperl
-und picoperl?
-![:-?](../../chrome/wikiextras-icons-16/smiley-confuse.png)) Doch der
-Name täuscht leicht: Das Binary hat noch satte 2 MB, dazu kommen 11 MB
-and Libraries (die zum Glück nicht zwingend notwendig sind) - so Micro
-ist es also dann doch nicht…
+und picoperl? ![:-?](chrome/wikiextras-icons-16/smiley-confuse.png))
+Doch der Name täuscht leicht: Das Binary hat noch satte 2 MB, dazu
+kommen 11 MB and Libraries (die zum Glück nicht zwingend notwendig sind)
+- so Micro ist es also dann doch nicht…
 
 Weiterführende Links
 --------------------

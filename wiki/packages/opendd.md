@@ -52,7 +52,7 @@ Hier werden die Daten des DNS-Kontos eingetragen:
   -------------- ------------------------------------------------------------------------------
 
 Das SSL-Zertifikat findet sich in der Buildumgebung unter:\
-`.../freetz-trunk/packages/target-mipsel_uClibc-0.9.29/opendd-0.7.9/root/etc/default.opendd/opendd.pem`
+`.freetz-trunk/packages/target-mipsel_uClibc-0.9.29/opendd-0.7.9/root/etc/default.opendd/opendd.pem`
 
 E-Mail
 ------

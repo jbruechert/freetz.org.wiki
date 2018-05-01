@@ -29,7 +29,7 @@ entfernen. Und wer sich dessen nicht ganz sicher ist, kann es ja
 zunächst in der Web-Oberfläche deaktivieren und schauen, ob irgend ein
 Programm schreit - passiert dies bis zum nächsten Firmware-Update nicht,
 kann man den Kram dann rauswerfen
-![;)](../../chrome/wikiextras-icons-16/smiley-wink.png)
+![;)](chrome/wikiextras-icons-16/smiley-wink.png)
 
 Was wird entfernt?
 ------------------

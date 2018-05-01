@@ -10,6 +10,6 @@ Wenn Ihr diesen Schriftzug in der Weboberfläche weg bekommen wollt, dann
 solltet ihr diesen Patch auswählen.
 
 Details und Hintergründe dazu gibt es in einem Artikel von Alexander
-"<a href="../help/howtos/development/manipulation_detection.html" class="wiki">Wie die Fritz!Box Manipulationen erkennt</a>".
+"<a href="help/howtos/development/manipulation_detection.html" class="wiki">Wie die Fritz!Box Manipulationen erkennt</a>".
 
 </div>

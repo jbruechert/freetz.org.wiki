@@ -6,8 +6,8 @@ SMStools3
 [[[![SMStools3](/screenshots/251?width=493&format=raw&height=268)](/screenshots/251?format=raw "SMStools3")[[SMStools3](/screenshots/251 "SMStools3")]]]
 Package um SMS mit einem UMTS-Stick zu versenden und zu empfangen.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Falls die
-FritzBox UMTS-Unterstützung hat, am besten den umtsd herauspatchen.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Falls die FritzBox
+UMTS-Unterstützung hat, am besten den umtsd herauspatchen.
 
 SMStools3 kann komplett per Webif bedient werden oder alternativ per
 Terminal.\

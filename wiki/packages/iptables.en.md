@@ -177,11 +177,11 @@ How to build iptables for Freetz?
 ---------------------------------
 
 -   select iptables **and** all needed modules using
-    **<a href="../help/howtos/common/install/menuconfig.html" class="wiki">make menuconfig</a>**
+    **<a href="help/howtos/common/install/menuconfig.html" class="wiki">make menuconfig</a>**
     while building the firmware (unstable branch)\
 -   not listed modules (e.g. ULOG target) can be added after
     reconfiguring and replacing the kernel
-    **<a href="../help/howtos/development/make_kernel.html" class="wiki">replace kernel</a>**
+    **<a href="help/howtos/development/make_kernel.html" class="wiki">replace kernel</a>**
     / **make kernelconfig** (for experienced developers only!)\
 -   the availability of the modules depends on the kernel version and
     configured kernel options.\
@@ -370,14 +370,14 @@ The guest network can only use the internet. Assuming the default subnet
 More Links
 ----------
 
--   <a href="../help/howtos/security/switch_config.html" class="wiki">cpmaccfg</a> -
+-   <a href="help/howtos/security/switch_config.html" class="wiki">cpmaccfg</a> -
     How to build a DMZ\
 -   <a href="openvpn.html" class="wiki">OpenVPN</a> - VPN Tunnel on the
     FritzBox\
 -   <a href="avm-firewall.html" class="wiki">AVM Firewall</a> - The
     little Brother of iptables\
--   <a href="../help/howtos/security/router_and_firewall.html" class="wiki">Freetz as interner Router / Firewall</a>\
--   <a href="../help/howtos/security/split_wlan_lan.html" class="wiki">Split WLAN and LAN using iptables</a>\
+-   <a href="help/howtos/security/router_and_firewall.html" class="wiki">Freetz as interner Router / Firewall</a>\
+-   <a href="help/howtos/security/split_wlan_lan.html" class="wiki">Split WLAN and LAN using iptables</a>\
 -   <a href="http://www.ip-phone-forum.de/showpost.php?p=1488444&amp;postcount=74" class="ext-link"><span class="icon">​</span>IPv6 Sicherheit</a>\
 -   <a href="http://wiki.openwrt.org/doc/howto/netfilter" class="ext-link"><span class="icon">​</span>On Netfilter</a>\
 -   Search

@@ -16,8 +16,8 @@ is the
 <a href="http://www.nocrew.org/software/httptunnel.html" class="ext-link"><span class="icon">​</span>HTTP tunnel server</a>.
 This package is an easy to compile, and a good choice for your first
 freetz package.
-*<a href="../../../../packages/httptunnel.html" class="wiki">Httptunnel</a>*
-is already included in freetz nowadays.\
+*<a href="packages/httptunnel.html" class="wiki">Httptunnel</a>* is
+already included in freetz nowadays.\
 \
 
 The
@@ -42,9 +42,9 @@ Build Environment
 -----------------
 
 There are
-<a href="../../common/install.html" class="wiki">different platforms</a>
-which you may use to build your package, but usually all involve Linux
-in some way. Currently Freetz-Linux looks to be the most updated choice.
+<a href="common/install.html" class="wiki">different platforms</a> which
+you may use to build your package, but usually all involve Linux in some
+way. Currently Freetz-Linux looks to be the most updated choice.
 
 Just use the latest
 <a href="http://sourceforge.net/projects/freetz-linux/files/?source=navbar" class="ext-link"><span class="icon">​</span>freetz-linux</a>
@@ -58,10 +58,10 @@ availble. I used:
     install imagemagick)
 
 Very helpful information on *make*-targets such as
-*<a href="../../common/install/menuconfig.html" class="wiki">menuconfig</a>*,
+*<a href="common/install/menuconfig.html" class="wiki">menuconfig</a>*,
 *toolchain*, *precompiled*, *recover* etc. may be retrieved in the
-<a href="../../../howtos.html" class="wiki">HowTos</a> section of the
-Freetz wiki.
+<a href="howtos.html" class="wiki">HowTos</a> section of the Freetz
+wiki.
 
 ### Toolchain
 
@@ -304,7 +304,7 @@ Trouble shooting
 
 ### References
 
--   [/wiki/help/howtos/development/create\_gui](../create_gui.html)
+-   [/wiki/help/howtos/development/create\_gui](create_gui.html)
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=90425" class="ext-link"><span class="icon">​</span>http://www.ip-phone-forum.de/showthread.php?t=90425</a>
 
 </div>

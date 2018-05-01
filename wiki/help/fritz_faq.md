@@ -27,7 +27,7 @@ FAQ
 </div>
 
 Während das FAQ zu Freetz spezifischen Fragen
-<a href="../FAQ.html" class="wiki">hier</a> zu finden ist sollen hier
+<a href="FAQ.html" class="wiki">hier</a> zu finden ist sollen hier
 allgemeine Fragen und Antworten zur FritzBox gesammelt werden.
 
 ### Wie kann ich einen eigenen/anderen DNS-Server für alle angeschlossenen PCs und Fritzbox verwenden ?
@@ -38,8 +38,8 @@ Gegensatz zu anderen Routern über die Benutzeroberfläche derzeit(Ende
 
 -   dnsmasq: Installation eines eigenen DNS-Servers auf der Fritzbox
     mittels dem Packet
-    <a href="../packages/dnsmasq.html" class="wiki">dnsmasq</a>. Dies
-    ist ein allgemeiner Weg der auf jeder Box funktioniert, jedoch einen
+    <a href="packages/dnsmasq.html" class="wiki">dnsmasq</a>. Dies ist
+    ein allgemeiner Weg der auf jeder Box funktioniert, jedoch einen
     Neubau des Images (freetzen) erfordert. Zusammen mit einer
     geänderten Datei /etc/resolv.conf (im Trunk möglich über die GUI mit
     "Einstellungen"→"Freetz: resolv.conf") kann ein DNS-Server so
@@ -78,13 +78,13 @@ Da dieses character device in der
 <a href="http://de.wikipedia.org/wiki/RAM-Disk" class="ext-link"><span class="icon">​</span>Ramdisk</a>
 unter `/var/` erzeugt wurde, muss dieser Befehl jedesmal beim Neustart
 ausgeführt werden. Der Inhalt bleibt aber erhalten.
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Zum Bearbeiten
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Zum Bearbeiten
 solcher character devices **niemals** vi verwenden! Dafür gibt es das
 Wrapper-Skript nvi.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) **ACHTUNG:**
-Die Flash Partition des TFFS ist sehr klein und nicht geeignet Dateien
-&gt; 10-30 KB aufzunehmen (je nach Größe der anderen Dateien).
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **ACHTUNG:** Die
+Flash Partition des TFFS ist sehr klein und nicht geeignet Dateien &gt;
+10-30 KB aufzunehmen (je nach Größe der anderen Dateien).
 
 Der aktuelle Füllstand kann wie folgt ausgelesen werden:
 

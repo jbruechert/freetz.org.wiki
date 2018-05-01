@@ -98,7 +98,7 @@ iptables -t nat -A POSTROUTING                           -o ppp0 -j MASQUERADE
 
 Hierzu werden die iptables-Module *state* und *MASQUERADE* benötigt.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Diese lassen
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Diese lassen
 (ließen?) Boxen mit altem Kernel 2.6.13.1 wie zB die 7170 nach einer
 gewissen Zeit rebooten, siehe Ticket
 <a href="/ticket/260" class="closed ticket" title="defect: ip_conntrack causes reboot (closed: fixed)">#260</a>.
@@ -113,8 +113,8 @@ Module wieder zu entladen.
 Fallback
 ========
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Dieses Feature
-ist noch exprimentell. Fehlfunktionen und hohe Kosten können nicht
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Dieses Feature ist
+noch exprimentell. Fehlfunktionen und hohe Kosten können nicht
 ausgeschlossen werden!
 
 Bei Aktivierung von Fallback wird die DSL/ATA-Internetverbindung alle X
@@ -139,9 +139,9 @@ aber nötig sein es mit eigenen Parameter zu laden, zB durch
 Was ist noch zu beachten? (2do-Liste)
 =====================================
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Es können
-momentan nur SIMs mit deaktivierter PIN-Abfrage genutzt werden. (dies
-ist allerdings mit dem Package *gcom* möglich)
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Es können momentan
+nur SIMs mit deaktivierter PIN-Abfrage genutzt werden. (dies ist
+allerdings mit dem Package *gcom* möglich)
 
 \
 

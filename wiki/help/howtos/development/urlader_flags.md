@@ -286,10 +286,10 @@ gibt es folgende Gründe:
 -   Gewisse Funktionalitäten würden wir gerne aufrufen, ***bevor***
     *`rc.S`* läuft. Bestes Beispiel sind Root-Mounts, z.B. das
     Freetz-Paket
-    <a href="../../../packages/mini_fo.html" class="wiki">mini_fo</a>,
-    dessen Init-Skript sich in `/etc/inittab` vor `rc.S` einträgt.
-    Würden wir jetzt gerne einen Schalter haben, der das Laden von
-    `mini_fo` verhindern kann, hätten wir ein Problem.
+    <a href="packages/mini_fo.html" class="wiki">mini_fo</a>, dessen
+    Init-Skript sich in `/etc/inittab` vor `rc.S` einträgt. Würden wir
+    jetzt gerne einen Schalter haben, der das Laden von `mini_fo`
+    verhindern kann, hätten wir ein Problem.
 
 Lösungsmöglichkeiten
 --------------------
@@ -299,17 +299,17 @@ Kein Problem ohne Lösung. Wir könnten innerhalb von `rc.mini_fo` selbst
 Abfragen der gewünschten Information wieder aufräumen mit `rm`, damit
 später `rc.S` nicht irritiert wird beim erneuten Erzeugen des Nodes. Es
 gibt tatsächlich ein Paket
-(<a href="../../../packages/nfs.html" class="wiki">NFS-Root</a>),
-welches diese Technik verwendet, um auf AVM-Konfigurationsdaten aus dem
-TFFS zuzugreifen, zusätzlich aber auch noch Informationen von woanders
+(<a href="packages/nfs.html" class="wiki">NFS-Root</a>), welches diese
+Technik verwendet, um auf AVM-Konfigurationsdaten aus dem TFFS
+zuzugreifen, zusätzlich aber auch noch Informationen von woanders
 einholt, und zwar aus dem sog. Bootloader Environment
 (Urlader-Umgebungsvariablen). Schon seit 15.0 greifen auch zwei (noch)
 undokumentierte Logging-Werkzeuge des DS-Mod,
-<a href="../../../packages/inotify-tools.html" class="wiki">Inotify-Tools</a>
-und *Dmesg-Recording*, auf diese Umgebungsvariablen zu, die beiden
-Letzteren sogar über ein kleines, funktional auf bestimmte
-Anwendungsfälle eingegrenztes Shell-API, das ich mir habe einfallen
-lassen. Dazu später mehr.
+<a href="packages/inotify-tools.html" class="wiki">Inotify-Tools</a> und
+*Dmesg-Recording*, auf diese Umgebungsvariablen zu, die beiden Letzteren
+sogar über ein kleines, funktional auf bestimmte Anwendungsfälle
+eingegrenztes Shell-API, das ich mir habe einfallen lassen. Dazu später
+mehr.
 
 Bootloader Environment
 ----------------------
@@ -480,7 +480,7 @@ praktische Hilfe, denn spätestens beim sechsten Anlauf würde ja die
 fehlerhafte Funktion nicht mehr aktiviert sein und die Box normal weiter
 gestartet werden. Wir retten uns hiermit also vor uns selbst und ziehen
 uns an den eigenen Haaren aus dem Sumpf!
-![;-)](../../../../chrome/wikiextras-icons-16/smiley-wink.png)
+![;-)](chrome/wikiextras-icons-16/smiley-wink.png)
 
 ### Grenzen des kernel\_args-API
 

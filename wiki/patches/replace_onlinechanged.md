@@ -27,8 +27,8 @@ Vorteile dieser Methode gegenüber dem AVM-Mechanismus sind:
 Mehr Hintergründe zur Funktionsweise siehe Hilfetext in
 <a href="/browser/trunk/patches/Config.in?rev=8350#L1076" class="source">patches/Config.in</a><a href="/export/8350/trunk/patches/Config.in#L1076" class="trac-rawlink" title="Download">​</a>.
 
-<a href="../FAQ.html" class="wiki">FAQ</a>
-------------------------------------------
+<a href="FAQ.html" class="wiki">FAQ</a>
+---------------------------------------
 
 AVM Onlinechanged konnte man auch manuell von der Konsole aus aufrufen
 via `onlinechanged online`. Wie geht das beim IP-Watchdog, der doch

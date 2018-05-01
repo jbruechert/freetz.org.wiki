@@ -60,7 +60,7 @@ These values are also used if the `Defaults` button is used to revert
 back to the initial parameters.\
 
 The usage of this file is also explained in
-<a href="../package_development_start#ConfigurationHandling" class="wiki">Configuration Handling</a>.\
+<a href="package_development_start#ConfigurationHandling" class="wiki">Configuration Handling</a>.\
 The Configuration Handling explains how a config file is generated and
 how it is saved in non-volatile memory, so it survives a reboot.\
 

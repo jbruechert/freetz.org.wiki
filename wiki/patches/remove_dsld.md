@@ -9,9 +9,9 @@ Interface gehen." (Fritzbox-Wiki). Wer seine Box also nicht für die
 DSL-Einwahl nutzt (sondern z.B. hinter einer anderen Fritzbox, die sich
 um DSL etc. kümmert), kann durch Entfernen des DSLd ein wenig Platz im
 Image schaffen.
-![&lt;!&gt;](../../chrome/wikiextras-icons-16/exclamation-red.png) Alle
+![&lt;!&gt;](chrome/wikiextras-icons-16/exclamation-red.png) Alle
 anderen sollten besser die Finger davon lassen
-![;)](../../chrome/wikiextras-icons-16/smiley-wink.png)
+![;)](chrome/wikiextras-icons-16/smiley-wink.png)
 
 Weiterführende Links
 --------------------

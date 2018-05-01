@@ -119,7 +119,7 @@ ausreichen (*ohne* DS-Mod/Freetz):
     <a href="nfs.html" class="wiki">NFS</a>.
 -   Es ist keine Filetransfer-Verbindung via FTP notwendig, alles läuft
     mittels HTTP, auch Up- und
-    <a href="../Download.html" class="wiki">Downloads</a>.
+    <a href="Download.html" class="wiki">Downloads</a>.
 -   Zum Datenaustausch wird auch kein externes Speichermedium
     (USB-Stick, Festplatte) und somit kein USB-Anschluß an der Box
     benötigt.
@@ -127,9 +127,8 @@ ausreichen (*ohne* DS-Mod/Freetz):
 ### Platzbedarf der Rudi-Shell
 
 -   Der Patch besteht aus drei CGI-Skripten im horrenden
-    ![;-)](../../chrome/wikiextras-icons-16/smiley-wink.png)
-    Gesamtumfang von 3,5 KB sowie ggf. einer Textzeile für das Menü von
-    Freetz.
+    ![;-)](chrome/wikiextras-icons-16/smiley-wink.png) Gesamtumfang von
+    3,5 KB sowie ggf. einer Textzeile für das Menü von Freetz.
 -   Hinzu kommt Haserl. Das Binary meiner Version 0.9.16 für Kernel 2.6
     ist knapp 24 KB groß. Im Vergleich dazu ist bereits
     <a href="bftpd.html" class="wiki">bftpd</a> 67 KB groß (und man kann

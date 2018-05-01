@@ -361,14 +361,14 @@ string):*
 Commenting
 ----------
 
-![/!\\](../../../../../chrome/wikiextras-icons-16/exclamation.png) As
-usual, comments are mainly intended for maintainers of the files, that
-means probably not you but someone else. Comments should describe why
-something is done the way it is done, or explain complicated statements
-that are not obvious. A summary for a whole block of code or the
-synopsis of a function are also useful. Comments should **not** explain
-what a simple line of code does, as it should be assumed that the reader
-is familiar with the language.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) As usual, comments
+are mainly intended for maintainers of the files, that means probably
+not you but someone else. Comments should describe why something is done
+the way it is done, or explain complicated statements that are not
+obvious. A summary for a whole block of code or the synopsis of a
+function are also useful. Comments should **not** explain what a simple
+line of code does, as it should be assumed that the reader is familiar
+with the language.
 
 Shell comments are preceded by the '\#' character. Both single and
 multi-line comments are to be placed at line begin. Use an extra '\#'

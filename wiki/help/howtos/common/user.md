@@ -28,9 +28,9 @@ eine Login-Shell zugewiesen werden. Dies geschieht durch den Parameter
 `-s /bin/sh`. Der Parameter -g (GECOS field) ist eine Beschreibung des
 Benutzers.
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) Dieses
-Feld darf nicht auf *box user* oder *ftp user* gesetzt werden, da der
-Benutzer sonst beim Neustart verloren geht.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Dieses Feld darf
+nicht auf *box user* oder *ftp user* gesetzt werden, da der Benutzer
+sonst beim Neustart verloren geht.
 
 ``` {.wiki}
 adduser freetzuser -G users -h "/var/media/ftp" -g "freetzuser" [-s /bin/sh]

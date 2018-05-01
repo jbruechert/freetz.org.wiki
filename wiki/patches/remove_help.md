@@ -8,6 +8,6 @@ mit diesem Punkt aus dem Image entfernen lassen - und gewinnt damit ein
 paar Kilobyte zusätzlichen Platz für andere Dinge. U.U. gibt es dann an
 der einen oder anderen Stelle einen "hässlichen toten Link" - aber damit
 lässt sich sicher leben
-![;)](../../chrome/wikiextras-icons-16/smiley-wink.png)
+![;)](chrome/wikiextras-icons-16/smiley-wink.png)
 
 </div>

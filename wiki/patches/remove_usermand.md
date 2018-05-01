@@ -15,6 +15,6 @@ Weiterführende Links
 -   <a href="http://www.avm.de/de/News/artikel/newsletter/tipp_kindersicherung.html" class="ext-link"><span class="icon">​</span>AVM: Kindersicherung</a>
 -   <a href="http://www.computerbild.de/artikel/cb-Ratgeber-Kurse-DSL-WLAN-Ratgeber-Fritz-Box-optimal-einstellen_468382.html" class="ext-link"><span class="icon">​</span>Computerbild zur Kindersicherung</a>(damit
     kann man die Kleinen auch vor dem Zugriff auf selbige Website
-    schützen ![;)](../../chrome/wikiextras-icons-16/smiley-wink.png))
+    schützen ![;)](chrome/wikiextras-icons-16/smiley-wink.png))
 
 </div>

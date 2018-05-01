@@ -36,7 +36,7 @@ Vorteile
 **Ein Beispiel aus der Praxis:**
 
 Annex A Box in Frankreich mit DAU als Besitzer
-![;-)](../../chrome/wikiextras-icons-16/smiley-wink.png) Bei einem nicht
+![;-)](chrome/wikiextras-icons-16/smiley-wink.png) Bei einem nicht
 funktionierenden System im Flash würde da gar nichts mehr gehen. Strom
 aus, USB-Stick ab und Strom wieder an, bekommt er aber hin um damit das
 Notfallsystem im Flash nutzen zu können.

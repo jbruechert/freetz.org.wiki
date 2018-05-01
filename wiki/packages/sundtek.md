@@ -9,11 +9,10 @@ DVB driver](/screenshots/256 "Sundtek DVB driver")]]] Dieses Package
 stellt den Treiber für USB-Sticks von Sundtek bereit, mit denen DVB
 (c/s/t) empfangen werden kann.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Die Fritzbox
-sollte mindestens USB 2.0 haben, 11 MBit/s reichen nicht aus.\
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Mit Kernel
-2.6.19.2 (Fritzbox 7270v1 und 7570) gibt es momentan ein Memoryleak,
-siehe
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Die Fritzbox sollte
+mindestens USB 2.0 haben, 11 MBit/s reichen nicht aus.\
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Mit Kernel 2.6.19.2
+(Fritzbox 7270v1 und 7570) gibt es momentan ein Memoryleak, siehe
 <a href="/ticket/472" class="closed ticket" title="defect: DigiTemp verbraucht RAM (closed: fixed)">#472</a>.\
 
 Parameter für 'mediaclient'

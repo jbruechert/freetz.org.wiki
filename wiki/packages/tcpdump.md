@@ -16,7 +16,7 @@ die über eine grafische Oberfläche verfügen, gewisse Nachteile hat. Der
 Vorteil insbesondere für die FritzBox liegt aber genau in diesem
 Nachteil, da auf der Box kein X installiert ist (oder war etwa jemand so
 wahnsinnig, und hat das gemacht?).
-![:o](../../chrome/wikiextras-icons-16/smiley-surprise.png)
+![:o](chrome/wikiextras-icons-16/smiley-surprise.png)
 
 Warning
 -------

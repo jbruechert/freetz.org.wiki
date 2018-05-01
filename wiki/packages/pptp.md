@@ -9,8 +9,8 @@ Viele Firmen setzen den PPTP-Server von Microsoft ein. Mit dem Client
 kann man ein Verbindung zu diesem VPN über das **Point-to-Point
 Tunneling Protocol** (**PPTP**) aufbauen
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Das
-PPTP-Package benötigt "replace kernel".
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Das PPTP-Package
+benötigt "replace kernel".
 
 PPTP Konfiguration
 ------------------

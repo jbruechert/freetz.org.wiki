@@ -157,7 +157,7 @@ insbes. Kommentare Nr.
     Problembehebung**
 
     > Ich versuche es einfach statt in Prosa mal schematisch:
-    > ![:-)](../../../../chrome/wikiextras-icons-16/smiley.png)
+    > ![:-)](chrome/wikiextras-icons-16/smiley.png)
     >
     > <div class="code">
     >

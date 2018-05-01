@@ -28,7 +28,7 @@ Inhaltsverzeichnis.
 Natürlich ist jeder, der gerade ein Problem erfolgreich lösen konnte,
 dazu eingeladen, selbiges inklusive der Lösung als Artikel hier
 hinzuzufügen! Wer so etwas noch nie gemacht hat, findet in den
-<a href="../wikiedit.html" class="wiki">WikiTips</a> Informationen, wie
-das zu bewerkstelligen ist.
+<a href="wikiedit.html" class="wiki">WikiTips</a> Informationen, wie das
+zu bewerkstelligen ist.
 
 </div>

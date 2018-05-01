@@ -35,7 +35,7 @@ dann allerdings bei den Listeners im Klartext angezeigt wird.
 `dreammessage` kennt ein Standard-Nachrichten-Template, was
 normalerweise verwendet wird. Wer die Nachricht lieber selbst
 formatieren will, findet
-<a href="../listeners#Ereignis-InformationenfürAktionen" class="wiki">hier</a>
+<a href="listeners#Ereignis-InformationenfürAktionen" class="wiki">hier</a>
 eine Liste mit verwendbaren Platzhaltern für Telefonnummer,
 Zeilenumbrüche, usw.
 

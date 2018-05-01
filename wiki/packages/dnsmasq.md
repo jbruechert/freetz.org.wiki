@@ -65,9 +65,9 @@ Zur Konfiguration gibt es im Web-Interface von Freetz die Seiten:
 -   *Einstellungen / Dnsmasq: extra*: Textfeld zur Eingabe zusätzlicher
     Optionen (dnsmasq long options ohne führende `--`)
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Wenn der
-DHCP-Server von dnsmasq genutzt werden soll, dann ist der
-FRITZBox-interne DHCP-Server aus der Original-Firmware unter *System* →
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Wenn der DHCP-Server
+von dnsmasq genutzt werden soll, dann ist der FRITZBox-interne
+DHCP-Server aus der Original-Firmware unter *System* →
 *Netzwerkeinstellungen* → *IP-Adressen* zu [deaktivieren]
 
 DNS Server
@@ -125,7 +125,7 @@ jetztigen DNS Server zu setzen.
 Dazu den Port von dnsmasq auf 50053 ändern und die Optionen 'vor multid
 starten' und 'multid restarten' deaktivieren.\
 Im menuconfig müssen diese Optionen von iptables ausgewählt sein
-(![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) je nach
+(![/!\\](chrome/wikiextras-icons-16/exclamation.png) je nach
 Kernelversion variieren die Namen etwas):\
 
 bei Kernel 2.6.28 (zb Fritzbox 7320):

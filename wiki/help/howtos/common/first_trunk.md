@@ -110,7 +110,7 @@ options](/screenshots/188?width=409&format=raw&height=325)](/screenshots/188?for
 : Advanced
 options]]][[[![](/screenshots/228?width=409&format=raw&height=325)](/screenshots/228?format=raw)[]]]
 Weitere Pakete und Patches incl. der Beschreibungen findet ihr auf der
-<a href="../../../packages.html" class="wiki">Paketseite</a>\
+<a href="packages.html" class="wiki">Paketseite</a>\
 \
 Nachdem alle Pakete und Patches ausgewählt sind, beendet man die
 Konfiguration und gibt auf der Kommandozeile der Shell Konsole **make**
@@ -285,9 +285,9 @@ In jedem Fall müssen die Änderungen mit dem Befehl **modsave all**
 wieder gespeichert werden.\
 Anzeigen kann man die Datei mit dem Befehl **cat /var/tmp/passwd**.\
 Anzeigen und Ändern ist auch möglich über die
-<a href="../../../packages/rudi-shell.html" class="wiki">Rudi-Shell</a>
-von Freetz. Diese ist nur verfügbar, wenn die
-<a href="../../../FAQ#KonfigurationinderaktuellenSicherheitsstufenichtverf%C3%BCgbar" class="wiki">Sicherheitsstufe</a>
+<a href="packages/rudi-shell.html" class="wiki">Rudi-Shell</a> von
+Freetz. Diese ist nur verfügbar, wenn die
+<a href="FAQ#KonfigurationinderaktuellenSicherheitsstufenichtverf%C3%BCgbar" class="wiki">Sicherheitsstufe</a>
 auf 0 gesetzt ist.\
 Wenn alles Richtig gelaufen ist, sollte folgendes in der passwd stehen:
 

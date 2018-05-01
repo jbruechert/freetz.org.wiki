@@ -20,7 +20,7 @@ Weiterführende Links
 
 -   <a href="http://sourceforge.net/projects/bridge/" class="ext-link"><span class="icon">​</span>Sourceforge Projekt-Seite</a>
 -   <a href="http://www.linuxfoundation.org/en/Net:Bridge" class="ext-link"><span class="icon">​</span>Project Homepage</a>
-    including <a href="../FAQ.html" class="wiki">FAQs</a> a.o.m.
+    including <a href="FAQ.html" class="wiki">FAQs</a> a.o.m.
 -   <a href="http://de.wikipedia.org/wiki/Bridge_(Netzwerk)" class="ext-link"><span class="icon">​</span>Wikipedia Artikel</a>
     zu Bridge (Netzwerk)
 

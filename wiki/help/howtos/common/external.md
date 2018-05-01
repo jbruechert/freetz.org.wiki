@@ -17,26 +17,25 @@ benutzerdefinierte Dateien aus dem Image "externalisiert" oder
 ausgelagert. Bei Boxen mit USB-Host bietet sich hierzu ein
 angeschlossener USB-Stick an. Bei älteren Boxen können unter
 Zuhilfenahme des
-<a href="../../../packages/downloader.html" class="wiki">Downloader-CGIs</a>
-die Dateien von einem FTP- oder HTTP-Server in den RAM nachgeladen
-werden. Alternativ können die Dateien auch per
-<a href="../../../packages/autofs.html" class="wiki">autofs</a>
-eingebunden werden.\
+<a href="packages/downloader.html" class="wiki">Downloader-CGIs</a> die
+Dateien von einem FTP- oder HTTP-Server in den RAM nachgeladen werden.
+Alternativ können die Dateien auch per
+<a href="packages/autofs.html" class="wiki">autofs</a> eingebunden
+werden.\
 Mit External kann man die Meldung
-<a href="../../../FAQ#Filesystemimagetoobig" class="wiki">Filesystem image too big</a>
+<a href="FAQ#Filesystemimagetoobig" class="wiki">Filesystem image too big</a>
 vermeiden.\
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) Der Pfad
-zu den external-Dateien kann im Webinterface unter Freetz →
-Einstellungen → external konfiguriert werden.\
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Der Pfad zu den
+external-Dateien kann im Webinterface unter Freetz → Einstellungen →
+external konfiguriert werden.\
 
 In diesem dürfen sich keine andere Dateien befinden, dies könnte zu
 <a href="http://www.ip-phone-forum.de/showthread.php?p=1469406#post1469406" class="ext-link"><span class="icon">​</span>Fehlern</a>
 führen.
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) Es
-können nur Pakete ausgelagert werden, die zur Installation ausgewählt
-wurden.\
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Es können nur Pakete
+ausgelagert werden, die zur Installation ausgewählt wurden.\
 \
 
 Konfiguration
@@ -49,9 +48,9 @@ zu finden im menuconfig unter "Advanced Options" → "External"
 Diese Option ist nur zu sehen, wenn das Downloader-CGI zur Installation
 ausgewählt wurde.\
 Es werden hiermit beim make-Prozess Pakete für den späteren
-<a href="../../../Download.html" class="wiki">Download</a> erstellt.\
+<a href="Download.html" class="wiki">Download</a> erstellt.\
 Näheres hierzu beim
-<a href="../../../packages/downloader.html" class="wiki">Downloader-CGI</a>.
+<a href="packages/downloader.html" class="wiki">Downloader-CGI</a>.
 
 ### Keep subdirectories
 
@@ -86,8 +85,8 @@ werden. Es sollten alle unproblematisch sein.
 Hier können verschiedene automatisch startende Packages zum auslagern
 ausgewählt werden.
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) Diese
-werden erst geladen wenn der USB-Stick verfügbar ist und die Option zum
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Diese werden erst
+geladen wenn der USB-Stick verfügbar ist und die Option zum
 automatischen Starten von ausgelagerten Diensten im Webinterface
 aktiviert ist.
 
@@ -95,10 +94,10 @@ aktiviert ist.
 
 Hier können verschieden Libraries zum auslagern ausgewählt werden.
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) Zu
-beachten ist, dass Programme, die gegen diese gelinkt sind, erst
-gestartet werden können, wenn die Datei auf der Box geladen ist. Also
-vorher bitte die Abhängigkeiten prüfen.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Zu beachten ist,
+dass Programme, die gegen diese gelinkt sind, erst gestartet werden
+können, wenn die Datei auf der Box geladen ist. Also vorher bitte die
+Abhängigkeiten prüfen.
 
 Installation
 ============

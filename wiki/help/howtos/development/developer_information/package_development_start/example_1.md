@@ -7,8 +7,7 @@ This first example if for the
 <a href="http://www.nocrew.org/software/httptunnel.html" class="ext-link"><span class="icon">​</span>HTTP tunnel server</a>
 package.\
 
-With
-*<a href="../../../../../packages/httptunnel.html" class="wiki">httptunnel</a>*
+With *<a href="packages/httptunnel.html" class="wiki">httptunnel</a>*
 you can tunnel TCP connections over the http protocol and thus get
 access to your box even through restrictive proxies, e.g. such proxies
 where only ports 80 (http) and 443 (https) are open. More details can be

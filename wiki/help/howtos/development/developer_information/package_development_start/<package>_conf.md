@@ -48,7 +48,7 @@ the following guideline.
 Lets look at an existing freetz package.\
 We can do this easily on the build environment.\
 For this lets select the package
-<a href="../../../../../packages/radvd.html" class="wiki">radvd</a>.\
+<a href="packages/radvd.html" class="wiki">radvd</a>.\
 
 On the build environment:
 

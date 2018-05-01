@@ -4,15 +4,14 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Rudi-Shell](../rudi-shell#Rudi-Shell)
-    1.  [Feature-Übersicht](../rudi-shell#Feature-Übersicht)
-    2.  [Systemvoraussetzungen](../rudi-shell#Systemvoraussetzungen)
-        1.  [Server](../rudi-shell#Server)
-        2.  [Client](../rudi-shell#Client)
-        3.  [Was NICHT gebraucht
-            wird](../rudi-shell#WasNICHTgebrauchtwird)
+1.  [Rudi-Shell](rudi-shell#Rudi-Shell)
+    1.  [Feature-Übersicht](rudi-shell#Feature-Übersicht)
+    2.  [Systemvoraussetzungen](rudi-shell#Systemvoraussetzungen)
+        1.  [Server](rudi-shell#Server)
+        2.  [Client](rudi-shell#Client)
+        3.  [Was NICHT gebraucht wird](rudi-shell#WasNICHTgebrauchtwird)
         4.  [Platzbedarf der
-            Rudi-Shell](../rudi-shell#PlatzbedarfderRudi-Shell)
+            Rudi-Shell](rudi-shell#PlatzbedarfderRudi-Shell)
 2.  [Installation](install#Installation)
 3.  [Funktionsweise](functions#Funktionsweise)
 4.  [Illustrierte Anwendungsfälle](usage#IllustrierteAnwendungsfälle)
@@ -37,16 +36,15 @@ Tips & Tricks
 Sicherer Zugriff via HTTPS
 --------------------------
 
-![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png) Achtung:
-Diese Anleitung wurde geschrieben bevor AVM eine eigene
-Fernzugrifffunktion integriert hat, weshalb die hier auch nicht erwähnt
-wird.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Achtung: Diese
+Anleitung wurde geschrieben bevor AVM eine eigene Fernzugrifffunktion
+integriert hat, weshalb die hier auch nicht erwähnt wird.
 
 Jetzt haben wir endlich eine Shell, die über ein reines Web-Interface
 läuft, sind also unabhängig von *Telnet,
-<a href="../dropbear.html" class="wiki">SSH</a>* & Co. Was jetzt noch
-schön wäre: sicherer Zugriff auf die Rudi-Shell oder am besten gleich
-die ganze Freetz-Konfiguration von außen über eine
+<a href="dropbear.html" class="wiki">SSH</a>* & Co. Was jetzt noch schön
+wäre: sicherer Zugriff auf die Rudi-Shell oder am besten gleich die
+ganze Freetz-Konfiguration von außen über eine
 <a href="http://de.wikipedia.org/wiki/Transport_Layer_Security" class="ext-link"><span class="icon">​</span>SSL</a>-gesicherte
 Verbindung. Wir könnten dann aus dem Büro oder von jedem Internet-Café
 der Welt aus unseren Router konfigurieren, ohne auf Proxies oder
@@ -58,8 +56,8 @@ Browser zum Router.
 
 Genau das konfigurieren wir uns jetzt! Zunächst brauchen wir eine
 Firmware mit dem Paket
-**<a href="../stunnel.html" class="wiki">stunnel</a>**. Das Paket
-aktiviert übrigens automatisch die beiden Shared Libraries für
+**<a href="stunnel.html" class="wiki">stunnel</a>**. Das Paket aktiviert
+übrigens automatisch die beiden Shared Libraries für
 <a href="http://de.wikipedia.org/wiki/OpenSSL" class="ext-link"><span class="icon">​</span>OpenSSL</a>,
 nämlich `libcrypto.so` und `libssl.so`. Außerdem wird die
 <a href="http://de.wikipedia.org/wiki/Zlib" class="ext-link"><span class="icon">​</span>zlib</a>
@@ -67,7 +65,7 @@ nämlich `libcrypto.so` und `libssl.so`. Außerdem wird die
 
 -   Der Platzbedarf dieser Pakete ist nicht zu unterschätzen, somit
     nichts für kleine Boxen: 90 KB für
-    <a href="../stunnel.html" class="wiki">stunnel</a>, 70 KB für die
+    <a href="stunnel.html" class="wiki">stunnel</a>, 70 KB für die
     *zlib* und sage und schreibe 1.150 KB für *OpenSSL*. Das sind fast
     1,3 MB und somit eine Menge. Aber wenn die Box es verkraftet (meine
     7170 tut es), werden wir gleich noch viel Spaß haben.
@@ -76,7 +74,7 @@ nämlich `libcrypto.so` und `libssl.so`. Außerdem wird die
     `/var/flash/tr069.cfg` - so vorhanden - die Option *enabled = no*
     setzt, bevor die Firmware mit den eigenen Bibliotheken installiert
     wird (oder aber beim Erstellen des Images gleich den ganzen
-    <a href="../../patches/remove_tr069.html" class="wiki">TR-069 Kram rauspatchen</a>
+    <a href="patches/remove_tr069.html" class="wiki">TR-069 Kram rauspatchen</a>
     lassen). Ansonsten würde es mit Boxen von 1&1 Probleme beim Aufrufen
     der durch Freetz ersetzten *OpenSSL*-Bibliotheken geben. *Einige
     Provider wie z.B. 1&1 verlangen bei Support-Anfragen, dass TR-069 in
@@ -225,7 +223,7 @@ connect = 81
 ```
 
 D.h. nichts anderes, als daß wir einen von uns
-<a href="../../WikiStart.html" class="wiki">Freetz</a> getauften Service
+<a href="WikiStart.html" class="wiki">Freetz</a> getauften Service
 verfügbar machen, welcher eingehende SSL-Verbindungen auf dem HTTPS-Port
 443 akzeptiert und diese nach dem Entschlüsseln an den Port 81 des
 Freetz-Webservers weiterleitet. Wichtig: Das Ganze läuft nicht im
@@ -240,10 +238,10 @@ Wenn wir jetzt noch Services für Port 80 (AVM-Oberfläche) und/oder Port
 82 ([WoL?]-Oberfläche) haben wollen, fügen wir einfach entsprechende
 Abschnitte in die Konfiguration ein nach obigem Muster.
 
-![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png)
-**Achtung:** Um den oder die HTTPS-Ports nach außen verfügbar zu machen,
-müssen entweder die üblichen Einstellungen in `/var/flash/ar7.cfg`
-vorgenommen werden, also z.B. folgender Abschnitt unter *forwardrules*
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Achtung:** Um den
+oder die HTTPS-Ports nach außen verfügbar zu machen, müssen entweder die
+üblichen Einstellungen in `/var/flash/ar7.cfg` vorgenommen werden, also
+z.B. folgender Abschnitt unter *forwardrules*
 
 ``` {.wiki}
         "tcp 0.0.0.0:443 0.0.0.0:443",
@@ -258,10 +256,9 @@ Ich schlage vor, der Freetz-Oberfläche diesen Port zu geben, denn
 dadurch gelangen wir an die Rudi-Shell und können somit alles mit der
 Box anstellen, was wir wollen.
 
-![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png)
-**Wichtig:** Es muß wohl nicht weiter erklärt werden, weshalb bei diesem
-Szenario einem sicheren Passwort für die Web-Oberfläche besondere
-Bedeutung zukommt…
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Wichtig:** Es muß
+wohl nicht weiter erklärt werden, weshalb bei diesem Szenario einem
+sicheren Passwort für die Web-Oberfläche besondere Bedeutung zukommt…
 
 HTTPS-Zugriff reloaded & improved
 ---------------------------------
@@ -283,9 +280,9 @@ Außerdem hat jemand für
 den kleinen Wrapper
 <a href="http://znerol.ch/svn/matrixtunnel/trunk" class="ext-link"><span class="icon">​</span>matrixtunnel</a>
 geschrieben, welcher unsere Alternative zu
-<a href="../stunnel.html" class="wiki">stunnel</a> sein wird. Und es
-gibt das Ganze auch bereits als
-<a href="../matrixtunnel.html" class="wiki">Paket für Freetz</a>. Es
+<a href="stunnel.html" class="wiki">stunnel</a> sein wird. Und es gibt
+das Ganze auch bereits als
+<a href="matrixtunnel.html" class="wiki">Paket für Freetz</a>. Es
 handelt sich um ein Paket und eine Bibliothek mit der Gesamtgröße von
 110 KB(!). Das entspricht einer Platzersparnis von ca. 92% gegenüber der
 ersten Lösung und funktioniert genauso gut nach meinen bisherigen
@@ -293,10 +290,10 @@ Erfahrungen. So schnell wie ohne Verschlüsselung ist das Browsen
 subjektiv mit beiden HTTPS-Varianten nicht, aber absolut in Ordnung zum
 Arbeiten.
 
-*Inzwischen wurde auch
-<a href="../xrelayd.html" class="wiki">xrelayd</a> der Nachfolger von
-<a href="../matrixtunnel.html" class="wiki">matrixtunnel</a> in Freetz
-aufgenommen. Hier wird <a href="../xyssl.html" class="wiki">xyssl</a>
+*Inzwischen wurde auch <a href="xrelayd.html" class="wiki">xrelayd</a>
+der Nachfolger von
+<a href="matrixtunnel.html" class="wiki">matrixtunnel</a> in Freetz
+aufgenommen. Hier wird <a href="xyssl.html" class="wiki">xyssl</a>
 (inzwischen polarssl) als Crypt-Lib eingesetzt.*
 
 Der Aufruf, den man am besten in einer der beim Start ausgeführten
@@ -315,8 +312,8 @@ dieselbe kombinierte Datei mit Serverschlüssel und Zertifikat wie für
 Server im Vordergrund und man kann die Ausgaben beobachten. Einen
 Debug-Schalter gibt es auch - einfach mal mit `-?` aufrufen und schauen.
 
-Übrigens: <a href="../matrixtunnel.html" class="wiki">matrixtunnel</a>
-kann auch für jede Schnitstelle (IP-Adresse) eine andere Regel nutzen.
+Übrigens: <a href="matrixtunnel.html" class="wiki">matrixtunnel</a> kann
+auch für jede Schnitstelle (IP-Adresse) eine andere Regel nutzen.
 Einfach die IP-Addresse vor dem Port (ip:port) angeben wie z.B.
 
 <div class="code">

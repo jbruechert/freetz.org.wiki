@@ -209,10 +209,10 @@ Disposition:
   Modus             Hier lässt sich einstellen, welcher Modus verwendet werden soll - was natürlich abhängig von den installierten Optionen ist. Von der Qualität sind **Webstream** und **installiert** gleich - wobei **installiert** logischerweise nur ausgewählt werden sollte, wenn eSpeak auch direkt auf der Box installiert ist. Bei **Beep** wird lediglich ein Piepton ausgegeben.
   Language          Was das wohl ist? Tipp: ISO-Kürzel für Deutsch ist "de"
   Typ               Sprecher-Auswahl. Hier stehen verschiedene männliche (m1..mx) und weibliche (w1..wx) Stimmen zur Verfügung.
-  Lautstärke        keine Ahnung ![;-)](../../chrome/wikiextras-icons-16/smiley-wink.png)
+  Lautstärke        keine Ahnung ![;-)](chrome/wikiextras-icons-16/smiley-wink.png)
   Geschwindigkeit   Von "nnaaaa jjaaaa" bis "kommstenochmit" (z.B. 170)
   Pitch             Tonhöhe - hier lassen sich aus männlichen Stimmen Soprane und aus weiblichen bärtige Ladies machen (z.B. 50)
-  Pfade             Bei der standalone Version finden sich espeak, madplay usw. unter /var/dtmfbox/extras, sodass dieser Pfad hier voreingestellt ist. Bei der in Freetz integrierten Version liegen die Dinge wo anders ![(\*)](../../chrome/wikiextras-icons-16/asterisk.png): **espeak:** `/usr/bin`, **madplay:** `/usr/bin`, **checkmaild:** `/mod/etc`
+  Pfade             Bei der standalone Version finden sich espeak, madplay usw. unter /var/dtmfbox/extras, sodass dieser Pfad hier voreingestellt ist. Bei der in Freetz integrierten Version liegen die Dinge wo anders ![(\*)](chrome/wikiextras-icons-16/asterisk.png): **espeak:** `/usr/bin`, **madplay:** `/usr/bin`, **checkmaild:** `/mod/etc`
                     \*Achtung, das espeak Binary heisst "speak" - falls jemand danach sucht und sich wundert, dass man es unter `/usr/bin` nicht als "espeak" findet.
   ----------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

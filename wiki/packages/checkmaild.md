@@ -22,8 +22,8 @@ neuen Mail wird ein Skript (maillog.cfg) aufgerufen. In diesem kann das
 Mail-Event z.B. durch eine LED an der FritzBox signalisiert werden. Oder
 über einen kurzen Telefonanruf auf ein Telefon bzw. Handy.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Es können
-keine Konten über SSL-Verbindungen abgerufen werden!
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Es können keine
+Konten über SSL-Verbindungen abgerufen werden!
 
 **Unterschied von IMAP- und POP3-Konten:** Wenn die Mails über ein
 IMAP-Konto abgerufen werden, dann werden die ungelesenen Mails (unread

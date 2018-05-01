@@ -35,7 +35,7 @@ vergebenen Passwort möglich.
 Zusätzliche Benutzer einrichten
 -------------------------------
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Achtung: Der
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Achtung: Der
 AVM-Dämon `ctlmgr` überschreibt die `/etc/passwd` bei Änderungen im
 Webinterface und löscht die angelegten User. Außerdem ist das
 Usermanagement von Freetz überarbeitet worden, so dass jetzt mit
@@ -95,7 +95,7 @@ vom 13.10.2007:
 
 Wie man im DS-Mod bis Version ds26-15.2 persistent Benutzer anlegt und
 löscht, erkläre ich in den
-<a href="../help/howtos/security/user_management.html" class="wiki">How-Tos</a>.
+<a href="help/howtos/security/user_management.html" class="wiki">How-Tos</a>.
 Damit hat man also schon einmal automatisch angelegte Benutzer und
 Passwörter nach dem Hochfahren der Box. Die Passworteingabe erfolgt
 direkt an der Konsole, man braucht keine externe Seite, die das

@@ -29,7 +29,7 @@ Server als
 
 Wer den *Mediaserver* in der Firmware seiner FritzBox hat, ihn aber gar
 nicht benötigt, kann ihn auch mit einem
-<a href="../patches/remove_mediasrv.html" class="wiki">Patch</a> aus
+<a href="patches/remove_mediasrv.html" class="wiki">Patch</a> aus
 selbiger entfernen lassen. Er macht ja z.B. keinerlei Sinn, wenn auf der
 Box gar keine Media-Dateien (MP3 etc.) vorhanden sind, und mangels
 angeschlossenem Storage auch gar kein Platz für selbige vorhanden wäre.

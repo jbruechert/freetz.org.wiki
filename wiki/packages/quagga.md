@@ -18,10 +18,10 @@ Dieses Paket enthält derzeit noch keine Konfigurationshilfe; die
 Konfigurationsdateien lassen sich jedoch über das Web-Interface
 bearbeiten.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) **Wer nicht
-weiß, wie die Routing-Daemons zu konfigurieren sind, sollte dieses Paket
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Wer nicht weiß,
+wie die Routing-Daemons zu konfigurieren sind, sollte dieses Paket
 *NICHT* installieren'''
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png)**
+![/!\\](chrome/wikiextras-icons-16/exclamation.png)**
 
 Ein sicheres Konfigurations-Interface ist allerdings in Arbeit…
 

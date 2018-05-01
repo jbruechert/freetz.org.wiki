@@ -102,9 +102,9 @@ korrekt: IPTables selbst läuft stabil. Die Probleme werden durch das
 allgemeine Funktion von IPTables jedoch nicht unbedingt benötigt wird,
 muss man es auch nicht installieren.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Bei der
-Auswahl von iptables-cgi in `make menuconfig` wird *conntrack* u.U.
-rekursiv mit ausgewählt. Man kann es jedoch manuell abwählen, sodass
-dessen Installation unterbleibt.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Bei der Auswahl von
+iptables-cgi in `make menuconfig` wird *conntrack* u.U. rekursiv mit
+ausgewählt. Man kann es jedoch manuell abwählen, sodass dessen
+Installation unterbleibt.
 
 </div>

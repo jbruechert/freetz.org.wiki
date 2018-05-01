@@ -280,12 +280,12 @@ Server verbinden könnte:
 
 Dass der Name des Servers (hinter **"remote"**) und die Pfade zu den
 Zertifikaten ggf. anzupassen sind, versteht sich hoffentlich von selbst
-![;-)](../../chrome/wikiextras-icons-16/smiley-wink.png). Man sieht,
-dass der Client keine eigene IP Konfiguration oder Routing Einträge hat,
-diese Parameter bekommt er mit dem *pull* vom Server. Wichtig ist
-hierbei auch die **"Schlüsselrichtung"** bei der TLS-Authentifizierung.
-Da freetz hierfür augenscheinlich den Wert "0" nutzt, muss im Client
-entsprechend der Wert "1" gesetzt werden.
+![;-)](chrome/wikiextras-icons-16/smiley-wink.png). Man sieht, dass der
+Client keine eigene IP Konfiguration oder Routing Einträge hat, diese
+Parameter bekommt er mit dem *pull* vom Server. Wichtig ist hierbei auch
+die **"Schlüsselrichtung"** bei der TLS-Authentifizierung. Da freetz
+hierfür augenscheinlich den Wert "0" nutzt, muss im Client entsprechend
+der Wert "1" gesetzt werden.
 
 Routing vs. Bridging
 --------------------
@@ -401,8 +401,7 @@ Fehlersuche: Ein paar Tips wenn es nicht gleich so klappt
 Meist versucht man gleich den schwierigsten Fall, über das Internet mit
 Zertifikaten und TLS-Authentifizierung zwei Netze zu verbinden und
 testet, indem man versucht eine Freigabe auf dem Fileserver im anderen
-Netz anzubinden
-![;-)](../../chrome/wikiextras-icons-16/smiley-wink.png).
+Netz anzubinden ![;-)](chrome/wikiextras-icons-16/smiley-wink.png).
 
 Schön, wenn es sofort klappt, dafür gibt es "unendlich" viele
 Fehlermöglichkeiten falls nicht…
@@ -439,7 +438,7 @@ Daher der Apell, tastet euch langsam an das ganze heran!
     die Startmeldungen Hinweise auf den Fehler bringen.:
 
     ``` {.wiki}
-      # die .../openvpn*.conf wird erst beim Starten des Dienstes erstellt und beim Stoppen gelöscht!
+      # die .openvpn*.conf wird erst beim Starten des Dienstes erstellt und beim Stoppen gelöscht!
     ```
 
     ``` {.wiki}
@@ -450,10 +449,10 @@ Daher der Apell, tastet euch langsam an das ganze heran!
     ```
 
 -   Ein typisches Fehlerbild (ich tippe mal auf mindestens 20% aller
-    Probleme ![;-)](../../chrome/wikiextras-icons-16/smiley-wink.png)):
-    Die Verbindung wird aufgebaut, aber der Client und Server können
-    sich nicht per Ping erreichen, es "geht nichts durch das VPN".
-    Häufigste Ursache ist ein nur auf einer Seite aktiviertes "comp-lzo"
+    Probleme ![;-)](chrome/wikiextras-icons-16/smiley-wink.png)): Die
+    Verbindung wird aufgebaut, aber der Client und Server können sich
+    nicht per Ping erreichen, es "geht nichts durch das VPN". Häufigste
+    Ursache ist ein nur auf einer Seite aktiviertes "comp-lzo"
 
 <!-- -->
 

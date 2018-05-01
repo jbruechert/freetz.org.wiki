@@ -4,15 +4,14 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Rudi-Shell](../rudi-shell#Rudi-Shell)
-    1.  [Feature-Übersicht](../rudi-shell#Feature-Übersicht)
-    2.  [Systemvoraussetzungen](../rudi-shell#Systemvoraussetzungen)
-        1.  [Server](../rudi-shell#Server)
-        2.  [Client](../rudi-shell#Client)
-        3.  [Was NICHT gebraucht
-            wird](../rudi-shell#WasNICHTgebrauchtwird)
+1.  [Rudi-Shell](rudi-shell#Rudi-Shell)
+    1.  [Feature-Übersicht](rudi-shell#Feature-Übersicht)
+    2.  [Systemvoraussetzungen](rudi-shell#Systemvoraussetzungen)
+        1.  [Server](rudi-shell#Server)
+        2.  [Client](rudi-shell#Client)
+        3.  [Was NICHT gebraucht wird](rudi-shell#WasNICHTgebrauchtwird)
         4.  [Platzbedarf der
-            Rudi-Shell](../rudi-shell#PlatzbedarfderRudi-Shell)
+            Rudi-Shell](rudi-shell#PlatzbedarfderRudi-Shell)
 2.  [Installation](install#Installation)
 3.  [Funktionsweise](functions#Funktionsweise)
 4.  [Illustrierte Anwendungsfälle](usage#IllustrierteAnwendungsfälle)
@@ -63,21 +62,20 @@ besteht aus folgenden Elementen:
     ist grundsätzlich unbegrenzt. Sollte der Browser irgendwann
     langsamer werden, weil er zu viele Informationen puffert, einfach
     auf den **Löschen-Knopf** drücken.
--   **<a href="../../Download.html" class="wiki">Download</a>-Schalter**,
-    um die Befehls-Ausgabe anstatt auf der Konsole als Datei zu
-    empfangen. Normalerweise hat der
-    <a href="../../Download.html" class="wiki">Download</a> den (im
+-   **<a href="Download.html" class="wiki">Download</a>-Schalter**, um
+    die Befehls-Ausgabe anstatt auf der Konsole als Datei zu empfangen.
+    Normalerweise hat der
+    <a href="Download.html" class="wiki">Download</a> den (im
     Speichern-Dialog des Browsers änderbaren) Namen *rudi\_download*.
 -   Kreuzt man zusätzlich einen der **Dateiendung-Schalter (.tar, .gz)**
     an, wird die entsprechende Endung (oder beide zusammen, also
     .tar.gz) an den Namensvorschlag angehängt. Das dient nur zur
     Bequemlichkeit, man kann es auch selbst beim Speichern machen. Für
     Benutzer mit
-    <a href="../../Download.html" class="wiki">Download</a>-Manager und
+    <a href="Download.html" class="wiki">Download</a>-Manager und
     ausgeschaltetem Speichern-Dialog ist es so ein bißchen einfacher.
-    ![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png)
-    Achtung: Die Schalter ändern *nicht* das Dateiformat, nur die
-    Dateiendung.
+    ![/!\\](chrome/wikiextras-icons-16/exclamation.png) Achtung: Die
+    Schalter ändern *nicht* das Dateiformat, nur die Dateiendung.
 -   **Datei-Uploads** werden über die beiden Textfelder "Quelldatei" und
     "Zieldatei" abgewickelt. Die Quelldatei kann mit "Durchsuchen"
     direkt über einen Datei-Browser ausgewählt werden, die Zieldatei hat
@@ -85,22 +83,20 @@ besteht aus folgenden Elementen:
     natürlich ein existierendes, beschreibbares Verzeichnis gewählt
     werden. Ein nicht existierendes kann ja vorher über die
     Befehlseingabe erzeugt werden.
-    ![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png)
-    **Achtung:** Bitte nicht versuchen, Dateien nach `/var/flash`
-    hochzuladen. Immer erst temporär woanders speichern und mittels
-    `cat` ins *tffs* schreiben!
-    ![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png)
+    ![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Achtung:**
+    Bitte nicht versuchen, Dateien nach `/var/flash` hochzuladen. Immer
+    erst temporär woanders speichern und mittels `cat` ins *tffs*
+    schreiben! ![/!\\](chrome/wikiextras-icons-16/exclamation.png)
 
-![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png) **Achtung,
-besonders wichtig: Die Rudi-Shell, insbesondere die Historie,
-funktioniert ohne Navigation auf der Hauptseite. D.h., Sie brauchen
-weder die Schaltflächen "Vor/Zurück" noch "Neu laden" des Browsers. Im
-Gegenteil, wenn Sie sie benutzen, werden erstens die Historie gelöscht
-und zweitens alle Schalter und Textfelder auf ihre Standardwerte
-zurückgesetzt.**
-![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png) *Für die
-Techniker unter uns: Alles, was an Rudi-Shell dynamisch ist, passiert in
-einem unsichtbaren IFrame bzw. auf der Hauptseite durch
-javascript-basierte Änderungen am DOM der Seite.*
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Achtung, besonders
+wichtig: Die Rudi-Shell, insbesondere die Historie, funktioniert ohne
+Navigation auf der Hauptseite. D.h., Sie brauchen weder die
+Schaltflächen "Vor/Zurück" noch "Neu laden" des Browsers. Im Gegenteil,
+wenn Sie sie benutzen, werden erstens die Historie gelöscht und zweitens
+alle Schalter und Textfelder auf ihre Standardwerte zurückgesetzt.**
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) *Für die Techniker
+unter uns: Alles, was an Rudi-Shell dynamisch ist, passiert in einem
+unsichtbaren IFrame bzw. auf der Hauptseite durch javascript-basierte
+Änderungen am DOM der Seite.*
 
 </div>

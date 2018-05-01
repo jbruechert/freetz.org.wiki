@@ -10,7 +10,7 @@ General
 
 It was quite an adventure to get this working, without any BlueZ
 documentation, but here we go
-![:-)](../../chrome/wikiextras-icons-16/smiley.png)
+![:-)](chrome/wikiextras-icons-16/smiley.png)
 
 PAN
 ---
@@ -55,7 +55,7 @@ Android PANU Client:
     ```
 
 Ignore any message from the Android browser that there is no connection
-![:-)](../../chrome/wikiextras-icons-16/smiley.png)
+![:-)](chrome/wikiextras-icons-16/smiley.png)
 
 Automation: use
 <a href="https://market.android.com/details?id=os.tools.scriptmanager" class="ext-link"><span class="icon">​</span>Script Manager</a> or
@@ -104,8 +104,7 @@ DUN
 -   Select 'Replace kernel'
 -   Select package pppd (Standard packages, Point-to-Point)
 -   I have no idea how DUN works, so maybe someone else can write the
-    rest of the guide
-    ![:-)](../../chrome/wikiextras-icons-16/smiley.png)
+    rest of the guide ![:-)](chrome/wikiextras-icons-16/smiley.png)
 
 DBUS
 ----

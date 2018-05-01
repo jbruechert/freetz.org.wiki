@@ -5,7 +5,7 @@ cpmaccfg
 
 Hier handelt es sich um ein Tool zur Konfiguration des eingebauten
 Switches. Eine genauere Anleitung findet sich
-<a href="../help/howtos/security/switch_config.html" class="wiki">in diesem Howto</a>.
+<a href="help/howtos/security/switch_config.html" class="wiki">in diesem Howto</a>.
 
 cpmaccfg-cgi
 ============

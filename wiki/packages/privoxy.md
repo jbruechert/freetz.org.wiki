@@ -146,7 +146,7 @@ Installation
 ------------
 
 Das Paket kann während der
-<a href="../help/howtos/common/install.html" class="wiki">Freetz-Installation</a>
+<a href="help/howtos/common/install.html" class="wiki">Freetz-Installation</a>
 einfach mit ausgewählt werden, und wird somit Bestandteil der
 selbstgebauten Firmware.
 

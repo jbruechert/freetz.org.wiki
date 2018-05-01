@@ -5,9 +5,9 @@
 #### Inhaltsverzeichnis
 
 1.  [Wiki Bearbeitung - Tipps und
-    Tricks](../wikiedit#WikiBearbeitung-TippsundTricks)
-    1.  [Erste Schritte](../wikiedit#ErsteSchritte)
-    2.  [Weitere Lektüre](../wikiedit#WeitereLektüre)
+    Tricks](wikiedit#WikiBearbeitung-TippsundTricks)
+    1.  [Erste Schritte](wikiedit#ErsteSchritte)
+    2.  [Weitere Lektüre](wikiedit#WeitereLektüre)
 2.  [Wiki Goodies](goodies#WikiGoodies)
     1.  [Smileys](goodies#Smileys)
     2.  [Symbols](goodies#Symbols)
@@ -135,14 +135,14 @@ Screenshots referenzieren
 -   Gibt man keine Ausrichtung an, wird "mittig" ausgerichtet - es
     "passt" also nur eine Zeile neben das Bild. Daher besser angeben, wo
     das Bild hin soll: `[[Screenshot(6,align=left)]]`\
-    ![&lt;!&gt;](../../../chrome/wikiextras-icons-16/exclamation-red.png)
-    Soll das Bild "alleine stehen", *ohne* dass der Text um selbiges
-    fließt, darf das Keyword `align` **nicht** verwendet werden.
+    ![&lt;!&gt;](chrome/wikiextras-icons-16/exclamation-red.png) Soll
+    das Bild "alleine stehen", *ohne* dass der Text um selbiges fließt,
+    darf das Keyword `align` **nicht** verwendet werden.
 -   Das Bild ist immer so verlinkt, das ein Klick darauf zum
-    <a href="../../Download.html" class="wiki">Download</a> führt. Um
-    die Anzeige des Bildes in Originalgröße zu ermöglichen, kann man
-    sich eines Tricks bedienen, und den passenden Link in die
-    Beschreibung packen:
+    <a href="Download.html" class="wiki">Download</a> führt. Um die
+    Anzeige des Bildes in Originalgröße zu ermöglichen, kann man sich
+    eines Tricks bedienen, und den passenden Link in die Beschreibung
+    packen:
 
     ``` {.wiki}
     [[Screenshot(6,width=200,height=145,align=right,description=[screenshot:6 $description])]]

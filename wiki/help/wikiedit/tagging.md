@@ -5,9 +5,9 @@
 #### Inhaltsverzeichnis
 
 1.  [Wiki Bearbeitung - Tipps und
-    Tricks](../wikiedit#WikiBearbeitung-TippsundTricks)
-    1.  [Erste Schritte](../wikiedit#ErsteSchritte)
-    2.  [Weitere Lektüre](../wikiedit#WeitereLektüre)
+    Tricks](wikiedit#WikiBearbeitung-TippsundTricks)
+    1.  [Erste Schritte](wikiedit#ErsteSchritte)
+    2.  [Weitere Lektüre](wikiedit#WeitereLektüre)
 2.  [Wiki Goodies](goodies#WikiGoodies)
     1.  [Smileys](goodies#Smileys)
     2.  [Symbols](goodies#Symbols)
@@ -76,7 +76,7 @@ Suche nach "[packages filesystem](/tags?q=packages+filesystem)" zum
 gewünschten Ziel.
 
 Desweiteren werden Tags auch benutzt, um vorhandene
-<a href="../../packages_tagged.html" class="wiki">Packages nach Anwendungsgebieten</a>
+<a href="packages_tagged.html" class="wiki">Packages nach Anwendungsgebieten</a>
 sortiert aufzulisten.
 
 Ich denke, allein diese beiden Beispiele zeigen schon, wie sinnvoll und
@@ -109,7 +109,7 @@ Das hängt sicher vom Einzelfall ab. Dennoch lassen sich ein paar
 
 Für Paketbeschreibungen findet man die passenden Tags am einfachsten,
 indem man die
-<a href="../../packages_tagged.html" class="wiki">nach Anwendungsgebieten sortierte Paketliste</a>
+<a href="packages_tagged.html" class="wiki">nach Anwendungsgebieten sortierte Paketliste</a>
 aufruft, und sich dort die Tags zu Paketen in der treffenden
 Anwendungsgruppe anschaut. Es gibt auch eine [Liste aller Tags](/tags) -
 aus dieser sollte man sich jedoch in der Regel auf solche Tags

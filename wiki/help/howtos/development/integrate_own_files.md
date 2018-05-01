@@ -504,18 +504,17 @@ via FTP vom internen FTP Server auf die Box geladen.
 WebDAV Share mounten
 --------------------
 
-Für <a href="../../../WikiStart.html" class="wiki">Freetz</a> gibt es
-das Paket
-<a href="../../../packages/davfs2.html" class="wiki">WebDAV</a>, über
-das man einen WebDAV-Share direkt mounten kann. Als Konsequenz werden
-alle Remote-Dateien so behandelt, als wären sie lokal vorhanden, und
-zwar ohne gesondertes Nachladen.
+Für <a href="WikiStart.html" class="wiki">Freetz</a> gibt es das Paket
+<a href="packages/davfs2.html" class="wiki">WebDAV</a>, über das man
+einen WebDAV-Share direkt mounten kann. Als Konsequenz werden alle
+Remote-Dateien so behandelt, als wären sie lokal vorhanden, und zwar
+ohne gesondertes Nachladen.
 
 NFS-Share mounten
 -----------------
 
-Mit dem <a href="../../../packages/nfs.html" class="wiki">NFS Paket</a>
-lässt sich gleiches erreichen wie mit WebDAV (s.o.), nur etwas stabiler
-![:)](../../../../chrome/wikiextras-icons-16/smiley.png)
+Mit dem <a href="packages/nfs.html" class="wiki">NFS Paket</a> lässt
+sich gleiches erreichen wie mit WebDAV (s.o.), nur etwas stabiler
+![:)](chrome/wikiextras-icons-16/smiley.png)
 
 </div>

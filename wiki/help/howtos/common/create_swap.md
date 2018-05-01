@@ -23,12 +23,12 @@ Wie lege ich es an?
 -------------------
 
 Jetzt kommt der interessantere Teil
-![:)](../../../../chrome/wikiextras-icons-16/smiley.png) Im
-Entwickler-Repository (`trunk`) gibt es dafür bereits im WebIF eine
-einfache Möglichkeit. Wer lieber auf "Nummer sicher" geht, und daher die
-Release (`freetz-1.0`) oder `stable` Branch verwendet, dem hilft ein
-anderer Linux-PC weiter, auf dem man die benötigte Swap-Datei erstellt,
-um sie dann auf die Box zu kopieren. Das sieht z.B. so aus:
+![:)](chrome/wikiextras-icons-16/smiley.png) Im Entwickler-Repository
+(`trunk`) gibt es dafür bereits im WebIF eine einfache Möglichkeit. Wer
+lieber auf "Nummer sicher" geht, und daher die Release (`freetz-1.0`)
+oder `stable` Branch verwendet, dem hilft ein anderer Linux-PC weiter,
+auf dem man die benötigte Swap-Datei erstellt, um sie dann auf die Box
+zu kopieren. Das sieht z.B. so aus:
 
 ``` {.wiki}
 dd if=/dev/zero of=swapfile bs=1k count=64000

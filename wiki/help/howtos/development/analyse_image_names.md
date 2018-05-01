@@ -616,7 +616,7 @@ Language:       de
 ```
 
 Viel Spaß beim Herumspielen.
-![:-)](../../../../chrome/wikiextras-icons-16/smiley.png)
+![:-)](chrome/wikiextras-icons-16/smiley.png)
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>
 

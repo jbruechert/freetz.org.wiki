@@ -91,9 +91,9 @@ lazy") verringert die CPU-Last.
 Vefügbare Netzwerkintrafaces auf der Box kann man so ermitteln:
 `ifconfig |grep -v "^ "`
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Das
-Unterdrücken der 85°C Fehlerwerte wirkt sich nur auf die .rrd Dateien
-aus, nicht auf die .cvs.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Das Unterdrücken der
+85°C Fehlerwerte wirkt sich nur auf die .rrd Dateien aus, nicht auf die
+.cvs.
 
 *Die anderen Einstellungen dürften selbsterklärend sein. Falls nicht,
 bitte im Forum nachfragen und bei neuen Erkenntnissen hier ergänzen.*
@@ -195,7 +195,7 @@ Dazu:
     `rrdtool restore dump.xml epc_60.rrd -f`
 
 Viel Spass und Erfolg beim nachmachen
-![:)](../../chrome/wikiextras-icons-16/smiley.png)
+![:)](chrome/wikiextras-icons-16/smiley.png)
 
 []
 

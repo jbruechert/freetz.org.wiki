@@ -271,9 +271,9 @@
 Patches in Freetz einspielen
 ============================
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) Hinweis:
-Wenn ihr Freetz aus dem svn (trunk oder stable branch) ausgecheckt habt,
-dann erhaltet ihr die neuesten Patches durch `svn up`.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Hinweis: Wenn ihr
+Freetz aus dem svn (trunk oder stable branch) ausgecheckt habt, dann
+erhaltet ihr die neuesten Patches durch `svn up`.
 
 Bei dringenden oder kleinen Änderungen / Neuerungen werden passend zum
 letzten Release so genannte Patches angeboten. Diese Patches haben einen

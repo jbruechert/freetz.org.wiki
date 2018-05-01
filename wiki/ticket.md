@@ -3,9 +3,9 @@
 Was sollte ich bei der Erstellung eines neuen Tickets beachten?
 ---------------------------------------------------------------
 
-![/!\\](../chrome/wikiextras-icons-16/exclamation.png)
-**Grundsätzlich**: Das Bug-Tracking-System (BTS) ist primär für
-**Bug-Reports** und **Erweiterungen** vorgesehen. **Support** gibt es im
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Grundsätzlich**:
+Das Bug-Tracking-System (BTS) ist primär für **Bug-Reports** und
+**Erweiterungen** vorgesehen. **Support** gibt es im
 <a href="http://www.ip-phone-forum.de/forumdisplay.php?f=525" class="ext-link"><span class="icon">​</span>IP-Phone-Forum (IPPF)</a>
 oder <a href="help/irc.html" class="wiki">IRC</a>.
 
@@ -18,7 +18,7 @@ oder <a href="help/irc.html" class="wiki">IRC</a>.
 
 -   Vorsicht: Tickets können **nicht gelöscht** werden, daher bitte erst
     unten aufgelistete Punkte abklären, dann Ticket erstellen
-    ![:-)](../chrome/wikiextras-icons-16/smiley.png).
+    ![:-)](chrome/wikiextras-icons-16/smiley.png).
 
 <!-- -->
 

@@ -9,8 +9,8 @@ heiß geworden ist. Wozu oft mehrere Dinge beitragen, sodass es sich
 nicht unbedingt als Grund aufdrängt: Werden die Reboots z.B. nach der
 De-Installation eines Paketes seltener, kann der Grund sein, dass die
 CPU weniger beansprucht wird (ja, es gibt einige Pakete, die recht viel
-tun - <a href="../../../packages/tor.html" class="wiki">Tor</a> ist ein
-Beispiel dafür, siehe
+tun - <a href="packages/tor.html" class="wiki">Tor</a> ist ein Beispiel
+dafür, siehe
 <a href="http://www.ip-phone-forum.de/showpost.php?p=1171014&amp;postcount=2" class="ext-link"><span class="icon">​</span>IPPF Thread</a>)
 - und der "Peak" von daher erst später auftritt.
 

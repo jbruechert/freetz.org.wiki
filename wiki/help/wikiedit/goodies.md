@@ -5,9 +5,9 @@
 #### Inhaltsverzeichnis
 
 1.  [Wiki Bearbeitung - Tipps und
-    Tricks](../wikiedit#WikiBearbeitung-TippsundTricks)
-    1.  [Erste Schritte](../wikiedit#ErsteSchritte)
-    2.  [Weitere Lektüre](../wikiedit#WeitereLektüre)
+    Tricks](wikiedit#WikiBearbeitung-TippsundTricks)
+    1.  [Erste Schritte](wikiedit#ErsteSchritte)
+    2.  [Weitere Lektüre](wikiedit#WeitereLektüre)
 2.  [Wiki Goodies](goodies#WikiGoodies)
     1.  [Smileys](goodies#Smileys)
     2.  [Symbols](goodies#Symbols)
@@ -67,14 +67,14 @@ Formatierhilfen:
 Smileys
 -------
 
-  -------------------------------------------------------------- ------------ -- --------------------------------------------------------------- ----------- -- ----------------------------------------------------------------- ---------- -- ------------------------------------------------------------------------ ----------- -- ---------------------------------------------------------- ------
-  ![(!)](../../../chrome/wikiextras-icons-16/exclamation.png)    (!) /!\\        ![(OK)](../../../chrome/wikiextras-icons-16/thumb-up.png)       (OK) (Y)       ![:))](../../../chrome/wikiextras-icons-16/smiley-grin.png)       :)) :-))      ![:-o](../../../chrome/wikiextras-icons-16/smiley-surprise.png)          :-o :o         ![{\*}](../../../chrome/wikiextras-icons-16/stable.png)    {\*}
-  ![(\*)](../../../chrome/wikiextras-icons-16/asterisk.png)      (\*)            ![(X)](../../../chrome/wikiextras-icons-16/cross-circle.png)    (X)            ![:-?](../../../chrome/wikiextras-icons-16/smiley-confuse.png)    :-? :?        ![:-|](../../../chrome/wikiextras-icons-16/smiley-neutral.png)           :-| :|         ![{o}](../../../chrome/wikiextras-icons-16/testing.png)    {o}
-  ![(./)](../../../chrome/wikiextras-icons-16/tick.png)          (./)            ![8-)](../../../chrome/wikiextras-icons-16/smiley-nerd.png)     8-)            ![:-D](../../../chrome/wikiextras-icons-16/smiley-lol.png)        :-D :D        ![;)](../../../chrome/wikiextras-icons-16/smiley-wink.png)               ;) ;-)                                                                    
-  ![(?)](../../../chrome/wikiextras-icons-16/question.png)       (?)             ![8-O](../../../chrome/wikiextras-icons-16/smiley-eek.png)      8-O B-O        ![:-O](../../../chrome/wikiextras-icons-16/smiley-red.png)        :-O :O        ![&lt;!&gt;](../../../chrome/wikiextras-icons-16/exclamation-red.png)                                                                              
-  ![(I)](../../../chrome/wikiextras-icons-16/light-bulb.png)     (I)             ![:(](../../../chrome/wikiextras-icons-16/smiley-sad.png)       :( :-(         ![:-P](../../../chrome/wikiextras-icons-16/smiley-razz.png)       :-P :P        ![&gt;:&gt;](../../../chrome/wikiextras-icons-16/smiley-evil.png)        &gt;:&gt;                                                                 
-  ![(N)](../../../chrome/wikiextras-icons-16/thumb.png)          \(N) (NOK)      ![:)](../../../chrome/wikiextras-icons-16/smiley.png)           :) :-) =)      ![:-X](../../../chrome/wikiextras-icons-16/smiley-zipper.png)     :-X :X        ![B-)](../../../chrome/wikiextras-icons-16/smiley-cool.png)              B-)                                                                       
-  -------------------------------------------------------------- ------------ -- --------------------------------------------------------------- ----------- -- ----------------------------------------------------------------- ---------- -- ------------------------------------------------------------------------ ----------- -- ---------------------------------------------------------- ------
+  ----------------------------------------------------- ------------ -- ------------------------------------------------------ ----------- -- -------------------------------------------------------- ---------- -- --------------------------------------------------------------- ----------- -- ------------------------------------------------- ------
+  ![(!)](chrome/wikiextras-icons-16/exclamation.png)    (!) /!\\        ![(OK)](chrome/wikiextras-icons-16/thumb-up.png)       (OK) (Y)       ![:))](chrome/wikiextras-icons-16/smiley-grin.png)       :)) :-))      ![:-o](chrome/wikiextras-icons-16/smiley-surprise.png)          :-o :o         ![{\*}](chrome/wikiextras-icons-16/stable.png)    {\*}
+  ![(\*)](chrome/wikiextras-icons-16/asterisk.png)      (\*)            ![(X)](chrome/wikiextras-icons-16/cross-circle.png)    (X)            ![:-?](chrome/wikiextras-icons-16/smiley-confuse.png)    :-? :?        ![:-|](chrome/wikiextras-icons-16/smiley-neutral.png)           :-| :|         ![{o}](chrome/wikiextras-icons-16/testing.png)    {o}
+  ![(./)](chrome/wikiextras-icons-16/tick.png)          (./)            ![8-)](chrome/wikiextras-icons-16/smiley-nerd.png)     8-)            ![:-D](chrome/wikiextras-icons-16/smiley-lol.png)        :-D :D        ![;)](chrome/wikiextras-icons-16/smiley-wink.png)               ;) ;-)                                                           
+  ![(?)](chrome/wikiextras-icons-16/question.png)       (?)             ![8-O](chrome/wikiextras-icons-16/smiley-eek.png)      8-O B-O        ![:-O](chrome/wikiextras-icons-16/smiley-red.png)        :-O :O        ![&lt;!&gt;](chrome/wikiextras-icons-16/exclamation-red.png)                                                                     
+  ![(I)](chrome/wikiextras-icons-16/light-bulb.png)     (I)             ![:(](chrome/wikiextras-icons-16/smiley-sad.png)       :( :-(         ![:-P](chrome/wikiextras-icons-16/smiley-razz.png)       :-P :P        ![&gt;:&gt;](chrome/wikiextras-icons-16/smiley-evil.png)        &gt;:&gt;                                                        
+  ![(N)](chrome/wikiextras-icons-16/thumb.png)          \(N) (NOK)      ![:)](chrome/wikiextras-icons-16/smiley.png)           :) :-) =)      ![:-X](chrome/wikiextras-icons-16/smiley-zipper.png)     :-X :X        ![B-)](chrome/wikiextras-icons-16/smiley-cool.png)              B-)                                                              
+  ----------------------------------------------------- ------------ -- ------------------------------------------------------ ----------- -- -------------------------------------------------------- ---------- -- --------------------------------------------------------------- ----------- -- ------------------------------------------------- ------
 
 Symbols
 -------

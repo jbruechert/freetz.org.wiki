@@ -12,7 +12,7 @@ z.B. DS1820.
 
 ### Wichtiger Hinweis
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Egal was in
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Egal was in
 irgendeiner Anleitung im Internet steht, es MÜSSEN alle 3 Beinchen der
 Sensoren verbunden werden!\
 Ob es nun eine eigene Stromversorgung oder Masse ist, bleibt euch

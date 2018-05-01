@@ -24,7 +24,7 @@ Patch:\
 
 I used Freetz-1.2 for a FritzBox 7170.
 
-Follow the directions from the [Wiki](../WikiStart.en#)\
+Follow the directions from the [Wiki](WikiStart.en#)\
 After the following step you can configure the packages you want to have
 included in your image.
 

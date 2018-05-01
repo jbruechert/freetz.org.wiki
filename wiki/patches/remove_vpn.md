@@ -9,8 +9,8 @@ aber die Einstellungen im WebIF.
 
 Ein Entfernen macht hier sicherlich dann Sinn, wenn man entweder gar
 kein VPN nutzt - oder aber lieber auf
-<a href="../packages/openvpn.html" class="wiki">OpenVPN</a> setzen
-möchte - welches ja als Paket angeboten wird.
+<a href="packages/openvpn.html" class="wiki">OpenVPN</a> setzen möchte -
+welches ja als Paket angeboten wird.
 
 Was ist VPN?
 ------------

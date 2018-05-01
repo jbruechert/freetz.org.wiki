@@ -134,7 +134,7 @@ freetz.
 
 </div>
 
--   <a href="../../wikiedit.html" class="wiki">Writing Wiki Articles</a>
+-   <a href="wikiedit.html" class="wiki">Writing Wiki Articles</a>
 
 <!-- -->
 

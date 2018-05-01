@@ -27,21 +27,20 @@ ihre Befehls- bzw. Fehlerausgaben anzuzeigen, falls vorhanden.
 Sicherheitshinweis
 ------------------
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) **ACHTUNG!**
-Die Nano-Shell sollte nur für Debugging-Zwecke (Entwicklung,
-Fehlersuche) verwendet werden, z.B. wenn *telnetd, sshd (Dropbear)* oder
-*Rudi-Shell* aus irgendeinem Grund nicht verfügbar bzw. nicht zugreifbar
-sind. Sie ist eine Art Reservefallschirm oder letzter Ausweg, um
-Kommandos auf der Router-Box auszuführen, wenn alles andere scheitert,
-aber zumindest eine der beiden Weboberflächen (AVM oder Freetz) noch
-zugreifbar sind.
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png)
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **ACHTUNG!** Die
+Nano-Shell sollte nur für Debugging-Zwecke (Entwicklung, Fehlersuche)
+verwendet werden, z.B. wenn *telnetd, sshd (Dropbear)* oder *Rudi-Shell*
+aus irgendeinem Grund nicht verfügbar bzw. nicht zugreifbar sind. Sie
+ist eine Art Reservefallschirm oder letzter Ausweg, um Kommandos auf der
+Router-Box auszuführen, wenn alles andere scheitert, aber zumindest eine
+der beiden Weboberflächen (AVM oder Freetz) noch zugreifbar sind.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png)
 
 Da die Nano-Shell in der AVM-Oberfläche die Paßwortabfrage umgeht,
 handelt es sich hierbei um ein
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png)
-***potentielles Sicherheitsrisiko***
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png), sofern Ihre
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) ***potentielles
+Sicherheitsrisiko***
+![/!\\](chrome/wikiextras-icons-16/exclamation.png), sofern Ihre
 Router-Box aus dem LAN/WAN für Fremde zugreifbar ist. Das Freetz-Paßwort
 wird allerdings abgefragt, da es bereits auf Webserver-Ebene greift und
 nicht wie bei AVM in der Web-Applikationslogik implementiert ist.

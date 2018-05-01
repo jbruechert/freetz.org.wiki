@@ -43,14 +43,14 @@
 Installation
 ============
 
-<a href="../../../freetz.html" class="wiki">Freetz</a> provides some
-scripts for modifying an original firmware. Because of license issues
-the distribution of original or modified firmware images is forbidden.
+<a href="freetz.html" class="wiki">Freetz</a> provides some scripts for
+modifying an original firmware. Because of license issues the
+distribution of original or modified firmware images is forbidden.
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) the
-installation of a modified firmware invalidates the manufacturer's
-warranty! In case of problems, do NOT contact AVM support.
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png)
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) the installation of
+a modified firmware invalidates the manufacturer's warranty! In case of
+problems, do NOT contact AVM support.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png)
 
 **Speedports**: (see
 <a href="http://wiki.ip-phone-forum.de/skript:speedport2fritz#was_mach_ich_mit_dem_fertigen_kernel.image" class="ext-link"><span class="icon">​</span>sp2fritz</a>).
@@ -103,11 +103,11 @@ See also:
     -   <a href="http://www.ip-phone-forum.de/showthread.php?t=194433" class="ext-link"><span class="icon">​</span>Freetz-Linux</a>:
         Image for VMWare Player or StinkyLinux: Image for VMWare Player
         (StinkyLinux-v1.06.7z),
-        (<a href="../../../Download.html" class="wiki">Download</a>-Source:
+        (<a href="Download.html" class="wiki">Download</a>-Source:
         <a href="http://www.ip-phone-forum.de/showthread.php?p=1019861" class="ext-link"><span class="icon">​</span>Mirrors</a>)
     -   Freetz,
-        (<a href="../../../Download.html" class="wiki">Download</a>-Source:
-        <a href="../../../Download.html" class="wiki">Downloadseite</a>)
+        (<a href="Download.html" class="wiki">Download</a>-Source:
+        <a href="Download.html" class="wiki">Downloadseite</a>)
     -   optional patches for freetz, (Quelle:
         <a href="http://www.ip-phone-forum.de/showthread.php?t=135258" class="ext-link"><span class="icon">​</span>Freetz Forum</a>)
 2.  Unpack
@@ -169,7 +169,7 @@ You can replace `freetz-1.1.x` with any other valid tag, or use the
 development `/trunk` if you wish.
 
 1.  *Optional*: Apply patch(es) (see
-    <a href="../development/integrate_patches.html" class="wiki">Howto</a>)
+    <a href="development/integrate_patches.html" class="wiki">Howto</a>)
 2.  Change into the freetz directory you just checked out (or unpacked
     into):
 
@@ -212,7 +212,7 @@ development `/trunk` if you wish.
     minutes ago - especially if, in **regular intervals**, all LEDs
     light up), you can recover your box' original firmware on most Box
     types. For details, see
-    <a href="../troubleshoot/recover_firmware.html" class="wiki">this Howto</a>.
+    <a href="troubleshoot/recover_firmware.html" class="wiki">this Howto</a>.
 
 Linux
 -----
@@ -235,7 +235,7 @@ wird. Die folgende Anleitung benötigt für
     plattformspezifischen Build vorzubereiten
 -   **automake** ab Version 1.10 - Makefile-Generator nach GNU-Standard;
     wird nicht für alle DS-Mod-Pakete benötigt, aber z.B. für
-    <a href="../../../packages/privoxy.html" class="wiki">privoxy</a>;
+    <a href="packages/privoxy.html" class="wiki">privoxy</a>;
     Paketmanager installiert normalerweise *autoconf* als abhängiges
     Paket gleich mit
 -   **automake-1.9** - Version, die zusätzlich speziell von `tar-1.15.1`
@@ -258,7 +258,7 @@ wird. Die folgende Anleitung benötigt für
 -   **gettext** - Texte in Programmen internationalisieren
 -   **pkg-config** - Hilfstool welche zum Bauen von Binaries und
     Libraries nötig ist; notwendig für Packages [ntfs?] und
-    <a href="../../../packages/transmission.html" class="wiki">transmission</a>
+    <a href="packages/transmission.html" class="wiki">transmission</a>
 -   **ecj-bootstrap** - Eclipse Java Compiler (evtl. auch libecj-java
     und ecj in neueren Distributionen); nur notwendig für Package
     *classpath* ab 0.95 bzw. ds26-14.5
@@ -351,7 +351,7 @@ darin, diesen Code in der Konsole auszuführen:
 1.  Shell öffnen, ins Verzeichnis von `freetz-//xxx//.tar.bz2` wechseln
     und diesen mit `tar -xvjf ds-x.y.z.tar.bz2` entpacken
 2.  *Optional*: Patch einspielen (siehe
-    <a href="../development/integrate_patches.html" class="wiki">Howto</a>)
+    <a href="development/integrate_patches.html" class="wiki">Howto</a>)
 3.  Mit `cd freetz-xxx/` in das Verzeichnis des entpackten Freetz
     wechseln
 4.  Konfiguration wählen. Dies ist über ein ncurses Interface möglich,
@@ -372,7 +372,7 @@ darin, diesen Code in der Konsole auszuführen:
     sein (typischerweise leuchten **periodisch** immer wieder alle LEDs
     auf), so kann die originale Firmware bei den meisten Box-Typen, wie
     in diesem
-    <a href="../troubleshoot/recover_firmware.html" class="wiki">Howto</a>
+    <a href="troubleshoot/recover_firmware.html" class="wiki">Howto</a>
     beschrieben, wiederhergestellt werden.
 
 coLinux / andLinux / speedLinux
@@ -396,15 +396,14 @@ die man wahlweise als Dienst oder als Anwendung starten kann und mit
 einem einfachen Installer ausgeliefert wird. Scheint etwas langsamer zu
 sein als ein reines Linux, aber es ist schon cool, Linux-Fenster nativ
 neben Windows-Fenstern zu haben.
-*![:-)](../../../../chrome/wikiextras-icons-16/smiley.png)* Der
-mitgelieferte X-Server Xming (für Windows) macht's möglich. Ich verwende
-übrigens nicht mal ein X-Terminal, sondern logge mich sozusagen
-"headless" über SSH ein (Putty). Ab und zu lasse ich mal Synaptic oder
-als X-Editor SciTE laufen, den ich nachinstalliert habe. Ich baue gerade
-sämtliche Freetz-Pakete "from scratch" inkl.
-<a href="../../../Download.html" class="wiki">Download</a>, es geht
-genauso wie in VMware oder nativem Linux, also Linux-Paketliste siehe
-oben.
+*![:-)](chrome/wikiextras-icons-16/smiley.png)* Der mitgelieferte
+X-Server Xming (für Windows) macht's möglich. Ich verwende übrigens
+nicht mal ein X-Terminal, sondern logge mich sozusagen "headless" über
+SSH ein (Putty). Ab und zu lasse ich mal Synaptic oder als X-Editor
+SciTE laufen, den ich nachinstalliert habe. Ich baue gerade sämtliche
+Freetz-Pakete "from scratch" inkl.
+<a href="Download.html" class="wiki">Download</a>, es geht genauso wie
+in VMware oder nativem Linux, also Linux-Paketliste siehe oben.
 
 Nachteile von coLinux/andLinux/speedLinux:
 
@@ -421,12 +420,12 @@ Vorteile von coLinux/andLinux/speedLinux:
 Cygwin
 ------
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) **Unter
-Cygwin funktioniert Freetz definitiv *nicht*, und auch für ds-0.2.9
-(Kernel 2.4) wird Linux empfohlen, weil es mit Cygwin Probleme geben
-kann und es außerdem einen *riesigen* Geschwindigkeitsverlust beim Bauen
-(mehrfache Build-Dauer) bedeutet, Cygwin zu verwenden.**
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png)
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Unter Cygwin
+funktioniert Freetz definitiv *nicht*, und auch für ds-0.2.9 (Kernel
+2.4) wird Linux empfohlen, weil es mit Cygwin Probleme geben kann und es
+außerdem einen *riesigen* Geschwindigkeitsverlust beim Bauen (mehrfache
+Build-Dauer) bedeutet, Cygwin zu verwenden.**
+![/!\\](chrome/wikiextras-icons-16/exclamation.png)
 
 Da Freetz sich unter Cygwin ohnehin nicht bauen lässt, folgt hier
 lediglich die Beschreibung für ds-mod:
@@ -449,7 +448,7 @@ das Cygwin-tar — wie in der Anleitung beschrieben — verwenden:
 4.  Cygwin Shell öffnen und den ds-mod entpacken
     `tar -xvjf ds-x.y.z.tar.bz2`
 5.  *Optional*: Patch einspielen (siehe
-    <a href="../development/integrate_patches.html" class="wiki">Howto</a>)
+    <a href="development/integrate_patches.html" class="wiki">Howto</a>)
 6.  In das Verzeichnis des entpackten ds-mod wechseln `cd ds-*/`
 7.  Konfiguration wählen. Dies ist über ein
     <a href="http://de.wikipedia.org/wiki/Ncurses" class="ext-link"><span class="icon">​</span>ncurses</a>
@@ -608,33 +607,33 @@ Troubleshooting
 AVM Firmware wird nicht gefunden
 --------------------------------
 
-19. <a href="../../../FAQ#NosuchfileFRITZ.Box_xxxxxxxxx.aa.bb.cc.image" class="wiki">FAQ</a>\
+19. <a href="FAQ#NosuchfileFRITZ.Box_xxxxxxxxx.aa.bb.cc.image" class="wiki">FAQ</a>\
 
-**Achtung:** Die <a href="../../../FAQ.html" class="wiki">FAQ</a>'s
-sollten in Deutsch angezeigt werden. Sollte das nicht der Fall sein,
-dann Bitte diesen
+**Achtung:** Die <a href="FAQ.html" class="wiki">FAQ</a>'s sollten in
+Deutsch angezeigt werden. Sollte das nicht der Fall sein, dann Bitte
+diesen
 <a href="http://www.ip-phone-forum.de/showpost.php?p=1415087&amp;postcount=11" class="ext-link"><span class="icon">​</span>Tip</a>
 beachten.
 
 Image too big
 -------------
 
-19. <a href="../../../FAQ#Filesystemimagetoobig" class="wiki">FAQ</a>\
+19. <a href="FAQ#Filesystemimagetoobig" class="wiki">FAQ</a>\
 
-**Achtung:** Die <a href="../../../FAQ.html" class="wiki">FAQ</a>'s
-sollten in Deutsch angezeigt werden. Sollte das nicht der Fall sein,
-dann Bitte diesen
+**Achtung:** Die <a href="FAQ.html" class="wiki">FAQ</a>'s sollten in
+Deutsch angezeigt werden. Sollte das nicht der Fall sein, dann Bitte
+diesen
 <a href="http://www.ip-phone-forum.de/showpost.php?p=1415087&amp;postcount=11" class="ext-link"><span class="icon">​</span>Tip</a>
 beachten.
 
 Sonstige Probleme oder Fehlermeldungen
 --------------------------------------
 
-19. <a href="../../../FAQ.html" class="wiki">FAQ</a>\
+19. <a href="FAQ.html" class="wiki">FAQ</a>\
 
-**Achtung:** Die <a href="../../../FAQ.html" class="wiki">FAQ</a>'s
-sollten in Deutsch angezeigt werden. Sollte das nicht der Fall sein,
-dann Bitte diesen
+**Achtung:** Die <a href="FAQ.html" class="wiki">FAQ</a>'s sollten in
+Deutsch angezeigt werden. Sollte das nicht der Fall sein, dann Bitte
+diesen
 <a href="http://www.ip-phone-forum.de/showpost.php?p=1415087&amp;postcount=11" class="ext-link"><span class="icon">​</span>Tip</a>
 beachten.
 

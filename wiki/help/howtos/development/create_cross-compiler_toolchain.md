@@ -279,10 +279,10 @@ Das Erstellen eines Cross-Compilers ist mit Freetz denkbar einfach:
     in der Regel nichts zu ändern. Soll der Compiler hingegen für eine
     originale Firmware kompilieren können, so solltest du bei "uClibc
     config" die entsprechende Konfiguration auswählen.\
-    ![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png)
-    **ACHTUNG:** Im zweiten Fall sollte diese entpackte Instanz von
-    Freetz nicht mehr zum Erstellen von Images verwendet werden, sondern
-    nur noch der Cross-Compiler selbst.
+    ![/!\\](chrome/wikiextras-icons-16/exclamation.png) **ACHTUNG:** Im
+    zweiten Fall sollte diese entpackte Instanz von Freetz nicht mehr
+    zum Erstellen von Images verwendet werden, sondern nur noch der
+    Cross-Compiler selbst.
 2.  Benötigt wird
     <a href="http://de.wikipedia.org/wiki/GNU_Compiler_Collection" class="ext-link"><span class="icon">​</span>gcc</a>,
     <a href="http://de.wikipedia.org/wiki/GNU_Binutils" class="ext-link"><span class="icon">​</span>binutils</a>,
@@ -395,10 +395,9 @@ Using the dev-tools package to install compiler and tools
     `for f in $(svn --dry-run patch dev-tools_v4.patch  | grep target | tr -d "'" | cut -d' ' -f4); do mkdir -p $(dirname $f); touch $f; svn add $(dirname $f) 2> /dev/null; rm $f; done`\
     `svn patch dev-tools_v4.patch`\
     `svn patch toolchain.patch`
--   use your <a href="../../../Download.html" class="wiki">Download</a>
-    toolchain and select Dev-Tools package and choose Amount of tools →
-    compiler (fully functional ..), select External processing →
-    Dev-Tools
+-   use your <a href="Download.html" class="wiki">Download</a> toolchain
+    and select Dev-Tools package and choose Amount of tools → compiler
+    (fully functional ..), select External processing → Dev-Tools
 -   create image and external file, the external file can be uploaded
     via the Freetz web interface\
     (only if the external file becomes too big, you have to split it

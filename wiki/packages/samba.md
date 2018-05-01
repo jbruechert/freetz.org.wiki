@@ -38,20 +38,20 @@ Device.
 Die Dateifreigabe ist zwar auch Bestandteil neuerer AVM Firmware, aber
 das Freetz-Paket erweitert die Möglichkeiten:
 
-  --------------------------------------------- ---------------------------------------------------- ---------------------------------------------------- ----------------------------------------------------
-                                                AVM^1^                                               freetz^2^                                            Samba^3^
-  Automatische Freigabe von USB-Speicher        ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  \* mit / ohne Passwort                        ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  \* nur lesen / lesen und schreiben            ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  \* für FAT, FAT32                             ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  \* für EXT2, EXT3, NTFS                       -^4^                                                 ![(./)](../../chrome/wikiextras-icons-16/tick.png)   ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  Arbeitsgruppe und Servername konfigurierbar   -                                                    -                                                    ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  Dateigröße über 2GB                           -                                                    -                                                    ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  In der Netzwerkumgebung sichtbar              -                                                    -                                                    ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  Manuell konfigurierte Freigaben               -                                                    -                                                    ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  Master Browser                                -                                                    -                                                    ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  Detailierte Konfiguration des Servers         -                                                    -                                                    ![(./)](../../chrome/wikiextras-icons-16/tick.png)
-  --------------------------------------------- ---------------------------------------------------- ---------------------------------------------------- ----------------------------------------------------
+  --------------------------------------------- ---------------------------------------------- ---------------------------------------------- ----------------------------------------------
+                                                AVM^1^                                         freetz^2^                                      Samba^3^
+  Automatische Freigabe von USB-Speicher        ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)
+  \* mit / ohne Passwort                        ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)
+  \* nur lesen / lesen und schreiben            ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)
+  \* für FAT, FAT32                             ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)
+  \* für EXT2, EXT3, NTFS                       -^4^                                           ![(./)](chrome/wikiextras-icons-16/tick.png)   ![(./)](chrome/wikiextras-icons-16/tick.png)
+  Arbeitsgruppe und Servername konfigurierbar   -                                              -                                              ![(./)](chrome/wikiextras-icons-16/tick.png)
+  Dateigröße über 2GB                           -                                              -                                              ![(./)](chrome/wikiextras-icons-16/tick.png)
+  In der Netzwerkumgebung sichtbar              -                                              -                                              ![(./)](chrome/wikiextras-icons-16/tick.png)
+  Manuell konfigurierte Freigaben               -                                              -                                              ![(./)](chrome/wikiextras-icons-16/tick.png)
+  Master Browser                                -                                              -                                              ![(./)](chrome/wikiextras-icons-16/tick.png)
+  Detailierte Konfiguration des Servers         -                                              -                                              ![(./)](chrome/wikiextras-icons-16/tick.png)
+  --------------------------------------------- ---------------------------------------------- ---------------------------------------------- ----------------------------------------------
 
 ^1^ wenn Dateifreigabe für das Modell vorgesehen ist\
 ^2^ Freetz mit AVM-Samba\
@@ -78,9 +78,8 @@ Unter `Patches` befindet sich
 
 -   *Patch USB storage names* … mit zusätzlichen Unterpunkten.\
     Diese beeinflussen ebenfalls Details der Dateifreigabe.
--   *Remove smbd*
-    ![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Diese
-    Option sollte deselektiert sein und wird bei der Auswahl des
+-   *Remove smbd* ![/!\\](chrome/wikiextras-icons-16/exclamation.png)
+    Diese Option sollte deselektiert sein und wird bei der Auswahl des
     Samba-Packages aus menuconfig entfernt.
 
 Konfigurieren des Pakets
@@ -128,11 +127,10 @@ konfiguriert.
     Dateifreigabe bereit stellt. Es kann leer gelassen werden. Dann gilt
     die Dateifreigabe für alle Netzwerksegment, in der sich die Box
     befindet.\
-    ![/!\\](../../chrome/wikiextras-icons-16/exclamation.png)
-    **Achtung:** Wenn die Box direkt mit dem Internet verbunden ist,
-    sollte man sicher sein der der interne Firewall in Ordnung ist.
-    Sonst könnte das eine Angriffsmöglichkeit aus dem gesamten Internet
-    eröffnen.
+    ![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Achtung:**
+    Wenn die Box direkt mit dem Internet verbunden ist, sollte man
+    sicher sein der der interne Firewall in Ordnung ist. Sonst könnte
+    das eine Angriffsmöglichkeit aus dem gesamten Internet eröffnen.
 -   Startmodus\
     Hier kann entweder **automatisch** oder **manuell** ausgewählt
     werden. (*TODO: Wird smbd auch von den Hotplug-Skripten gestartet*?)

@@ -5,9 +5,9 @@
 #### Inhaltsverzeichnis
 
 1.  [Wiki Bearbeitung - Tipps und
-    Tricks](../wikiedit#WikiBearbeitung-TippsundTricks)
-    1.  [Erste Schritte](../wikiedit#ErsteSchritte)
-    2.  [Weitere Lektüre](../wikiedit#WeitereLektüre)
+    Tricks](wikiedit#WikiBearbeitung-TippsundTricks)
+    1.  [Erste Schritte](wikiedit#ErsteSchritte)
+    2.  [Weitere Lektüre](wikiedit#WeitereLektüre)
 2.  [Wiki Goodies](goodies#WikiGoodies)
     1.  [Smileys](goodies#Smileys)
     2.  [Symbols](goodies#Symbols)
@@ -80,7 +80,7 @@ verbinden. Normalerweise ist dieses Format jedoch die erste Wahl.
 <a href="http://de.wikipedia.org/wiki/ReStructuredText" class="ext-link"><span class="icon">​</span>Re-Structured Text</a>
 bietet bei relativ einfacher Syntax zahlreiche zusätzliche
 Formatierungsmöglichkeiten (siehe auch
-<a href="../../WikiRestructuredText#BiggerReSTExample" class="wiki">hier</a>.
+<a href="WikiRestructuredText#BiggerReSTExample" class="wiki">hier</a>.
 Dafür sind innerhalb eines solchen Blocks keinerlei Wiki-Markups möglich
 - womit RST für viele Dinge nicht in Frage kommt.
 
@@ -98,7 +98,7 @@ Anwendung: Wie erstelle ich eine Tabelle?
 ### Standard
 
 Mit dem Trac-Wiki Standard (in gepatchter Form
-![;)](../../../chrome/wikiextras-icons-16/smiley-wink.png)) ist dies am
+![;)](chrome/wikiextras-icons-16/smiley-wink.png)) ist dies am
 einfachsten möglich:
 
 ``` {.wiki}

@@ -76,17 +76,17 @@ Bibliotheken, die als "ex" (external) markiert sind, lassen sich
 wahlweise direkt in das Firmware-Image einbauen - oder aber "nach extern
 auslagern" (z.B. auf einen USB-Stick). "St" beschreibt den aktuellen
 Stand (Status) der Einbindung in Freetz
-(![{\*}](../chrome/wikiextras-icons-16/stable.png) stable,
-![{o}](../chrome/wikiextras-icons-16/testing.png) testing,
-![&lt;!&gt;](../chrome/wikiextras-icons-16/exclamation-red.png)
-unstable), und ist nicht unbedingt immer aktuell (den aktuelleren Status
-erkennt man daran, wo das Paket letztendlich in
+(![{\*}](chrome/wikiextras-icons-16/stable.png) stable,
+![{o}](chrome/wikiextras-icons-16/testing.png) testing,
+![&lt;!&gt;](chrome/wikiextras-icons-16/exclamation-red.png) unstable),
+und ist nicht unbedingt immer aktuell (den aktuelleren Status erkennt
+man daran, wo das Paket letztendlich in
 <a href="help/howtos/common/install/menuconfig.html" class="wiki">menuconfig</a>
 auftaucht.
 
-  ------------------------------------------------ -------------------------------------- -------- --------------------------------------------------- -----------
-  **Paketname**                                    **Beschreibung**                       **ex**   **St**                                              **Größe**
-  <a href="libs/ftdi.html" class="wiki">ftdi</a>   ftdi drivers for RS-232-USB adapters            ![{o}](../chrome/wikiextras-icons-16/testing.png)   
-  ------------------------------------------------ -------------------------------------- -------- --------------------------------------------------- -----------
+  ------------------------------------------------ -------------------------------------- -------- ------------------------------------------------ -----------
+  **Paketname**                                    **Beschreibung**                       **ex**   **St**                                           **Größe**
+  <a href="libs/ftdi.html" class="wiki">ftdi</a>   ftdi drivers for RS-232-USB adapters            ![{o}](chrome/wikiextras-icons-16/testing.png)   
+  ------------------------------------------------ -------------------------------------- -------- ------------------------------------------------ -----------
 
 </div>

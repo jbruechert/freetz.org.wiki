@@ -8,7 +8,7 @@ ist eine Software die automatisiert Dateien von bzw. zu Sharehostern
 herunter- und hochladen kann und diese auf einem gemounteten Medium
 (z.B. USB-Stick) ablegt.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Es ist kein
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Es ist kein
 Bestandteil von Freetz und wird nicht von Freetz supportet!\
 \
 Bei Fragen oder Problemen bitte auf der
@@ -29,8 +29,8 @@ Es hat sich gezeigt, dass FritzLoad
     Datenträgern verhindert
     (<a href="/ticket/910" class="closed ticket" title="defect: [7270v3_aktuelles preview_REV_5262]alle externen dienste Beenden bei ... (closed: duplicate)">#910</a>)
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Deshalb: Vor
-einer Ticketerstellung bitte ohne FritzLoad testen.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Deshalb: Vor einer
+Ticketerstellung bitte ohne FritzLoad testen.
 
 Gründe und mögliche Lösungen
 ----------------------------

@@ -64,12 +64,12 @@ Installation
 WebInterface](/screenshots/6?width=200&format=raw&height=145)](/screenshots/6?format=raw "Callmonitor WebInterface")[[Callmonitor
 WebInterface](/screenshots/6 "Callmonitor WebInterface")]]] Der
 Callmonitor ist als Paket im Rahmen von
-<a href="../WikiStart.html" class="wiki">Freetz</a>
+<a href="WikiStart.html" class="wiki">Freetz</a>
 (<a href="http://www.ip-phone-forum.de/showthread.php?t=85371" class="ext-link"><span class="icon">​</span>Forum</a>)
 realisiert, und kann bei dessen Installation einfach ausgewählt werden.
 
 Das Callmonitor-Paket kann nicht als
-<a href="../help/howtos/development/install_addon.html" class="wiki">Addon-Paket installiert</a>
+<a href="help/howtos/development/install_addon.html" class="wiki">Addon-Paket installiert</a>
 werden.
 
 ### Installation neuer Versionen

@@ -6,7 +6,7 @@ Remove aura USB
 Entfernt die Unterstützung für den USB-Fernanschluss (wiederum nur die
 Dateien - nicht die Konfigurationspunkte im AVM WebIF).\
 Als Ersatz für den AVM USB-Fernanschluss bietet sich das Freetz-Paket
-<a href="../packages/usbip.html" class="wiki">USB-IP</a> an.
+<a href="packages/usbip.html" class="wiki">USB-IP</a> an.
 
 Was ist ein USB-Fernanschluss?
 ------------------------------
@@ -20,7 +20,7 @@ anschließen, und diesen bei allen angeschlossenen Computern wie einen
 lokalen Drucker benutzen. Gleiches gilt für USB Speichermedien,
 USB-Scanner, usw.
 
-![(!)](../../chrome/wikiextras-icons-16/exclamation.png) Laut diversen
+![(!)](chrome/wikiextras-icons-16/exclamation.png) Laut diversen
 Foren-Einträgen gibt es den passenden Treiber nur für Windows - sodass
 Anwender mit einem Mac oder Linux im Dunkeln stehen bleiben. Hat man
 also keinen Windows-PC, kann man auf "aura USB" offensichtlich gut

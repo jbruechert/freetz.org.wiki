@@ -212,7 +212,7 @@ wiki:WikiFormatting, WikiFormatting
 `{{{-}}}` triple curly brackets
 <a href="WikiFormatting#Images" class="wiki">Images</a>
 `[[Image(`*link*`)]]`
-[![trac\_logo\_mini.png](../chrome/common/trac_logo_mini.png "trac_logo_mini.png")](../chrome/common/trac_logo_mini.png)
+[![trac\_logo\_mini.png](chrome/common/trac_logo_mini.png "trac_logo_mini.png")](chrome/common/trac_logo_mini.png)
 <a href="WikiFormatting#Macros" class="wiki">Macros</a>
 
 `[[MacroList(*)]]`
@@ -829,10 +829,10 @@ resources:
 +-----------------------------------+-----------------------------------+
 | Wiki Markup                       | Display                           |
 +===================================+===================================+
-| ``` {.wiki}                       | [![trac\_logo\_mini.png](../chrom |
-| [[Image(htdocs:../common/trac_log | e/common/trac_logo_mini.png "trac |
-| o_mini.png)]]                     | _logo_mini.png")](../chrome/commo |
-| ```                               | n/trac_logo_mini.png)             |
+| ``` {.wiki}                       | [![trac\_logo\_mini.png](chrome/c |
+| [[Image(htdocs:common/trac_logo_m | ommon/trac_logo_mini.png "trac_lo |
+| ini.png)]]                        | go_mini.png")](chrome/common/trac |
+| ```                               | _logo_mini.png)                   |
 +-----------------------------------+-----------------------------------+
 
 See <a href="WikiMacros.html" class="wiki">WikiMacros</a> for further
@@ -1013,8 +1013,8 @@ will not display in any other format than plain text.
 | ``` {.wiki}                       | > Nothing to                      |
 | Nothing to                        | >                                 |
 | {{{                               | > see                             |
-| #!comment                         | > ![;-)](../chrome/wikiextras-ico |
-| Your comment for editors here     | ns-16/smiley-wink.png)            |
+| #!comment                         | > ![;-)](chrome/wikiextras-icons- |
+| Your comment for editors here     | 16/smiley-wink.png)               |
 | }}}                               |                                   |
 | see ;-)                           |                                   |
 | ```                               |                                   |

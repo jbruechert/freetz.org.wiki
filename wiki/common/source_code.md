@@ -10,10 +10,10 @@ repository. Subversion is generally abbreviated by SVN.
 Developer version (trunk)
 -------------------------
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) This version
-is only for experienced users and developers who know how to help
-themselves! The trunk changes continuously and might temporarily contain
-bugs or not work at all.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) This version is only
+for experienced users and developers who know how to help themselves!
+The trunk changes continuously and might temporarily contain bugs or not
+work at all.
 
 Check out from SVN:
 
@@ -23,10 +23,9 @@ $ svn co http://svn.freetz.org/trunk trunk_7843 -r 7843  <--- check out specific
                                                               "trunk_7843", so as not to overwrite the current trunk directory
 ```
 
-Check out from Git
-(![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Git is not
-the leading system and is officially unsupported presently. We provide
-it "as is" for test purposes.):
+Check out from Git (![/!\\](chrome/wikiextras-icons-16/exclamation.png)
+Git is not the leading system and is officially unsupported presently.
+We provide it "as is" for test purposes.):
 
 ``` {.wiki}
 $ git clone https://github.com/Freetz/freetz.git freetz-devel  <--- freetz-devel: local copy of Git repository
@@ -55,13 +54,13 @@ $ git pull
 Stable version
 --------------
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) **The "stable"
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **The "stable"
 version is not maintained anymore. Newer boxes as well as firmwares are
 not available there. Please use whenever possible the trunk as mentioned
-above.** ![/!\\](../../chrome/wikiextras-icons-16/exclamation.png)
+above.** ![/!\\](chrome/wikiextras-icons-16/exclamation.png)
 
 For some box types no firmware is available on AVM servers. Help
-yourself using this [info](../FAQ#Couldnotdownloadfirmwareimage).
+yourself using this [info](FAQ#Couldnotdownloadfirmwareimage).
 
 Depending on your hardware type you need one of the following Freetz
 versions:

@@ -148,13 +148,13 @@ Wie baut man iptables?
 ----------------------
 
 -   iptables und alle gewünschten Module müssen mit
-    **<a href="../help/howtos/common/install/menuconfig.html" class="wiki">make menuconfig</a>**
+    **<a href="help/howtos/common/install/menuconfig.html" class="wiki">make menuconfig</a>**
     beim Bauen der Firmware ausgewählt werden (unter packages→unstable,
     die Option ist nur sichtbar wenn "Show Advanced Options" aktiviert
     ist)\
 -   wenn benötigte Module nicht angeboten werden (z.B. ULOG Ziel etc.),
     kann man diese mit
-    **<a href="../help/howtos/development/make_kernel.html" class="wiki">replace kernel</a>**
+    **<a href="help/howtos/development/make_kernel.html" class="wiki">replace kernel</a>**
     / **make kernelconfig** im Kernel hinzufügen und durch geeignete
     Patches dazubauen (Nur für erfahrene Entwickler!)\
 -   Die Verfügbarkeit der einzelnen Module hängt von den Fähigkeiten der
@@ -346,14 +346,14 @@ Weiterführende Links
 -   <a href="nhipt.html" class="wiki">NHIPT - iptables CGI</a> -
     Weboberfläche für iptables (unterstützt IPv4 & IPv6; Als freetz
     Paket oder direkt von USB nutzbar)\
--   <a href="../help/howtos/security/switch_config.html" class="wiki">cpmaccfg</a> -
+-   <a href="help/howtos/security/switch_config.html" class="wiki">cpmaccfg</a> -
     Trennen der LAN Interface Bridge und Konfiguration einer DMZ\
 -   <a href="openvpn.html" class="wiki">OpenVPN</a> - VPN Tunnel mit der
     FritzBox\
 -   <a href="avm-firewall.html" class="wiki">AVM Firewall</a> - Der
     kleine Bruder von iptables\
--   <a href="../help/howtos/security/router_and_firewall.html" class="wiki">Freetz als interner Router mit Firewall</a>\
--   <a href="../help/howtos/security/split_wlan_lan.html" class="wiki">WLAN und LAN trennen mit iptables</a>\
+-   <a href="help/howtos/security/router_and_firewall.html" class="wiki">Freetz als interner Router mit Firewall</a>\
+-   <a href="help/howtos/security/split_wlan_lan.html" class="wiki">WLAN und LAN trennen mit iptables</a>\
 -   Die Suchfunktion im
     <a href="http://www.ip-phone-forum.de/forumdisplay.php?f=525" class="ext-link"><span class="icon">​</span>Freetz - Forum</a>
     bietet auch weitere Hilfe zu speziellen Fragen\
@@ -370,20 +370,20 @@ aktivieren, auch wenn es dann nicht benutzt wird. Die wichtigsten
 iptables-Module werden dann automatisch einkompiliert.
 
 ``` {.wiki}
-host# scp ../ds-0.2.5/kernel/root/usr/lib/iptables/libipt_limit.so root@fritz:/mod/lib
+host# scp ds-0.2.5/kernel/root/usr/lib/iptables/libipt_limit.so root@fritz:/mod/lib
 fritz# iptables -m limit -h
 host# scp
-../ds-0.2.5/kernel/modules-4mb/lib/modules/2.4.17_mvl21-malta-mips_fp_le/kernel/net/ipv4/netfilter/iptable_nat.o root@fritz:/mod/lib
+ds-0.2.5/kernel/modules-4mb/lib/modules/2.4.17_mvl21-malta-mips_fp_le/kernel/net/ipv4/netfilter/iptable_nat.o root@fritz:/mod/lib
 fritz# insmod insmod  /mod/lib/iptable_nat.o
 ```
 
 Siehe auch Howto:
-<a href="../help/howtos/security/split_wlan_lan.html" class="wiki">WLAN und LAN trennen mit iptables</a>
+<a href="help/howtos/security/split_wlan_lan.html" class="wiki">WLAN und LAN trennen mit iptables</a>
 
 Known Bug (FritzBox vor 7270)
 -----------------------------
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Nach Laden des
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Nach Laden des
 Conntack-Moduls weist der Kernel immer wieder Pakete mit
 `...ip_conntrack_tcp: INVALID: invalid TCP flag combinat` o.ä. ab. Das
 ist ja gut so. Aber warum kommen die nicht an den iptables-Chains
@@ -402,12 +402,12 @@ danisahne schreibt dazu:
 > werden dann als INVALID erkannt. Der Workaround in 0.2.7 läd diese
 > Module im Skript modload, falls sie mitinstalliert wurden. — danisahne
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) ds26: Die
-Module werden nicht automatisch geladen. Mit geladenem ip\_conntrack
-stürzt meine Box nach ca. 3h ab. Ich hab den dsld im Verdacht. Aber hier
-müsste mal jemand weiterforschen… — olistudent
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) ds26: Die Module
+werden nicht automatisch geladen. Mit geladenem ip\_conntrack stürzt
+meine Box nach ca. 3h ab. Ich hab den dsld im Verdacht. Aber hier müsste
+mal jemand weiterforschen… — olistudent
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Ich habe
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Ich habe
 festgestellt, dass es sich erheblich bessert, wenn man folgendes macht:
 
 ``` {.wiki}

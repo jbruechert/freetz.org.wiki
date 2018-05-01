@@ -18,9 +18,8 @@ Release Management
 
 </div>
 
-**![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) Work
-In Progress
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png)**
+**![/!\\](chrome/wikiextras-icons-16/exclamation.png) Work In Progress
+![/!\\](chrome/wikiextras-icons-16/exclamation.png)**
 
 Subversion Repository
 ---------------------

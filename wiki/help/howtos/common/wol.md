@@ -14,8 +14,8 @@
 
 </div>
 
-![&lt;!&gt;](../../../../chrome/wikiextras-icons-16/exclamation-red.png)
-***In Überarbeitung***
+![&lt;!&gt;](chrome/wikiextras-icons-16/exclamation-red.png) ***In
+Überarbeitung***
 
 Wake on Lan (WoL) mit der Fritzbox
 ==================================
@@ -25,15 +25,13 @@ Möglichkeiten der Nutzung von WoL
 
 Freetz bietet hier mehrere Möglichkeiten der Nutzung:
 
--   Weboberfläche
-    (<a href="../../../packages/wol.html" class="wiki">wol-cgi</a>)
+-   Weboberfläche (<a href="packages/wol.html" class="wiki">wol-cgi</a>)
 -   Callmonitor
 -   Shellscripte
 
 Standardmäßig wird hierzu das ether-wake Applet der busybox verwendet.
 Bei Problemen kann mit dem optional auswählbaren
-<a href="../../../packages/wol.html" class="wiki">wol</a> Binary
-getestet werden.
+<a href="packages/wol.html" class="wiki">wol</a> Binary getestet werden.
 
 Callmonitor
 -----------
@@ -76,13 +74,13 @@ Um per Doppelklick oder durch einfaches Ausführen eines Skriptes einen
 PC aufzuwecken, kann das unter
 <a href="wol#WakeonLAN-Skript%7C" class="wiki">Wake on LAN-Skript</a>
 erwähnte Skript über eine
-<a href="../../../packages/dropbear.html" class="wiki">SSH</a>-Verbindung
+<a href="packages/dropbear.html" class="wiki">SSH</a>-Verbindung
 ausgeführt werden. Hier eine kurze Anleitung zur "vollständigen
 Automation" für Wake-On-Lan:
 
 -   <a href="wol#WakeonLAN-Skript" class="wiki">Wake on LAN-Skript einrichten</a>
--   <a href="../../../packages/dropbear#SSH-ZugangohnePasswortHost-basedAuthentication" class="wiki">SSH-Zugang ohne Passwort einrichten</a>
--   <a href="../../../packages/dropbear#möglicheAnwendungvonssh" class="wiki">Wake on LAN-Skript ausführen</a>:
+-   <a href="packages/dropbear#SSH-ZugangohnePasswortHost-basedAuthentication" class="wiki">SSH-Zugang ohne Passwort einrichten</a>
+-   <a href="packages/dropbear#möglicheAnwendungvonssh" class="wiki">Wake on LAN-Skript ausführen</a>:
     `ssh -i <identityfile> root@fritz.box './wakeup <hostname>'`
 
 Kommentar: Sollte dieses Wake on LAN-Skript nicht in eines der Packages?

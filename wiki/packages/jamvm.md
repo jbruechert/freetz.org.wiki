@@ -22,7 +22,7 @@ Java Class Library. Eine Reihe von Klassen sind Referenz-Klassen, die
 für eine spezielle VM angepasst werden müssen. Diese werden zusammen mit
 *JamVM* gebündelt.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) **Anmerkung:**
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Anmerkung:**
 *JamVM* wird nicht mit der Class Library von Suns oder IBMs JVMs
 funktionieren.
 

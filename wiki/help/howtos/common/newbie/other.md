@@ -54,8 +54,8 @@ Freetz-Image inkl. AVM-Firewall CGI, SAMBA und VSFTP
 
 ### VirtualBox starten
 
-[Wie starte ich VirtualBox](../newbie#StartenvonFreetz). Dieser Pkt.
-kann aber übersprungen werden, wenn VirtualBox und Putty noch gestartet
+[Wie starte ich VirtualBox](newbie#StartenvonFreetz). Dieser Pkt. kann
+aber übersprungen werden, wenn VirtualBox und Putty noch gestartet
 sind.\
 
 ### Einstellen des menuconfig
@@ -116,8 +116,7 @@ suite]]]
 
 [[[![vsftp](/screenshots/164?width=409&format=raw&height=325)](/screenshots/164?format=raw "vsftp")[vsftp]]]
 Weitere Pakete und Patches incl. der Beschreibungen findet ihr auf der
-Website :
-<a href="../../../../packages.html" class="wiki">wiki:packages</a>\
+Website : <a href="packages.html" class="wiki">wiki:packages</a>\
 Nachdem alle Pakete und Patches ausgewählt sind, beendet man Freetz und
 gibt auf der Kommandozeile der Shell Konsole **make** ein.\
 Der Rest des Buildprozesses läuft wieder wie gewohnt ab. Die
@@ -140,7 +139,7 @@ now** sauber herunter fahren. Diese Eingabe muß jedoch noch mit einem
 ### Der Flashvorgang
 
 Info's zum Flashforgang sind
-<a href="../newbie#DerFlashvorgang" class="wiki">HIER</a> zu finden.\
+<a href="newbie#DerFlashvorgang" class="wiki">HIER</a> zu finden.\
 
 #### Konfiguration der neuen Plugins
 
@@ -293,7 +292,7 @@ verbinden.\
 \
 Hier eine kurze Beschreibung der Parameter anhand der ersten Freigabe:
 (Diese Einträge sind jedoch nur möglich, wenn die aktuelle
-<a href="../../../../FAQ#KonfigurationinderaktuellenSicherheitsstufenichtverf%C3%BCgbar" class="wiki">Sicherheitsstufe</a>
+<a href="FAQ#KonfigurationinderaktuellenSicherheitsstufenichtverf%C3%BCgbar" class="wiki">Sicherheitsstufe</a>
 auf 0 gesetzt ist bzw. wird.)\
 \
 **Beispiel:**
@@ -455,8 +454,8 @@ cmds_allowed=ABOR,ACCT,ALLO,APPE,AUTH,CDUP,CWD,EPRT,EPSV,FEAT,HELP,LIST,MDTM,MKD
 ### FTP-User erzeugen
 
 1.) **Telnet-Dienst** unter Freetz ⇒ Dienste starten.\
-2.) [Putty starten](../newbie#PuTTYstarten) und sich per telnet mit der
-Box verbinden (nicht per ssh)\
+2.) [Putty starten](newbie#PuTTYstarten) und sich per telnet mit der Box
+verbinden (nicht per ssh)\
 
 > Putty wird wie folgt eingestellt:
 
@@ -566,8 +565,8 @@ Sonstige Fragen
 
 #### Linux
 
-Bei Fragen zu Linux bitte
-<a href="../install.html" class="wiki">hier</a> nachsehen
+Bei Fragen zu Linux bitte <a href="install.html" class="wiki">hier</a>
+nachsehen
 
 #### Windows
 
@@ -662,7 +661,7 @@ freetz/freetz\
 ### Wie kann man eine gefreetzte Fritzbox updaten
 
 Eine genaue Beschreibung und alles was ihr wissen müßt zu diesem Thema
-steht in den <a href="../../../../FAQ.html" class="wiki">FAQ</a>'s
+steht in den <a href="FAQ.html" class="wiki">FAQ</a>'s
 
 ### Einige Programme haben ähnliche Funktionen, welche sind performanter?
 

@@ -78,7 +78,7 @@ Installation
 ------------
 
 Einfach beim Erstellen in
-<a href="../help/howtos/common/install/menuconfig.html" class="wiki">menuconfig</a>
+<a href="help/howtos/common/install/menuconfig.html" class="wiki">menuconfig</a>
 Tor mit auswählen.
 
 Geschwindigkeit optimieren
@@ -117,7 +117,7 @@ nur Flatrate-Nutzer einen Tor-Server einrichten.
 
 Damit der Tor-Server stabil läuft, muss für die FritzBox ein
 Swap-Speicher eingerichtet werden (siehe
-<a href="../help/howtos/common/create_swap.html" class="wiki">Howto Swap-File einrichten</a>).
+<a href="help/howtos/common/create_swap.html" class="wiki">Howto Swap-File einrichten</a>).
 Die wichtigsten Optionen für den Server-Betrieb sind über das
 Web-Interface konfigurierbar:
 

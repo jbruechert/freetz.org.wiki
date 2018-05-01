@@ -4,12 +4,12 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Callmonitor](../callmonitor#Callmonitor)
-    1.  [Installation](../callmonitor#Installation)
+1.  [Callmonitor](callmonitor#Callmonitor)
+    1.  [Installation](callmonitor#Installation)
         1.  [Installation neuer
-            Versionen](../callmonitor#InstallationneuerVersionen)
-    2.  [Konfiguration](../callmonitor#Konfiguration)
-    3.  [Weiterführende Links](../callmonitor#WeiterführendeLinks)
+            Versionen](callmonitor#InstallationneuerVersionen)
+    2.  [Konfiguration](callmonitor#Konfiguration)
+    3.  [Weiterführende Links](callmonitor#WeiterführendeLinks)
 2.  [Konfiguration](config#Konfiguration)
     1.  [Basiskonfiguration](config#Basiskonfiguration)
     2.  [Listeners definieren](config#Listenersdefinieren)

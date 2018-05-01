@@ -6,12 +6,12 @@
 "mod" ist das sogenannte Base-Package. Es wird immer automatisch
 installiert.\
 Hiermit können grundlegende Dienste von Freetz wie Swap,
-<a href="../patches/freetzmount.html" class="wiki">FREETZ-MOUNT</a>,
-<a href="../help/howtos/common/external.html" class="wiki">external</a>
-und das Freetz-Webinterface konfiguriert werden.\
+<a href="patches/freetzmount.html" class="wiki">FREETZ-MOUNT</a>,
+<a href="help/howtos/common/external.html" class="wiki">external</a> und
+das Freetz-Webinterface konfiguriert werden.\
 \
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Abhängig von
-der Konfiguration sind nur bestimmte zu sehen.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Abhängig von der
+Konfiguration sind nur bestimmte zu sehen.
 
 ### swap
 
@@ -84,9 +84,9 @@ Beispiel:
 * 6,18  * * *  logger "Es ist 6 Uhr"
 ```
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Im Gegensatz
-zu "normalen" Linux Systemen fehlt die "Besitzer"-Spalte und alle
-Befehle werden als root ausgeführt. []
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Im Gegensatz zu
+"normalen" Linux Systemen fehlt die "Besitzer"-Spalte und alle Befehle
+werden als root ausgeführt. []
 
 []
 
@@ -106,8 +106,8 @@ else
 fi
 ```
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Nur sichtbar
-wenn der replace-dtrace Patch ausgewählt wurde!
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Nur sichtbar wenn
+der replace-dtrace Patch ausgewählt wurde!
 
 ### hosts
 
@@ -142,8 +142,8 @@ pl2303
 ftdi_sio
 ```
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Die Namen der
-Module sind ohne Pfad und die Endung `.ko` anzugeben.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Die Namen der Module
+sind ohne Pfad und die Endung `.ko` anzugeben.
 
 []
 
@@ -151,16 +151,16 @@ Module sind ohne Pfad und die Endung `.ko` anzugeben.
 
 Die Befehle in dieser Datei werden nach dem Bootvorgang ausgeführt.\
 \
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Es dürfen
-keine Befehle eingetragen sein, die im Vordergrund bleiben oder sehr
-lange brauchen. Dies könnte Probleme beim Starten der FritzBox
-verursachen. Bei Befehlen in Verbindung mit einen USB-Stick, bitte die
-Erweiterung rc.external verwenden. []
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Es dürfen keine
+Befehle eingetragen sein, die im Vordergrund bleiben oder sehr lange
+brauchen. Dies könnte Probleme beim Starten der FritzBox verursachen.
+Bei Befehlen in Verbindung mit einen USB-Stick, bitte die Erweiterung
+rc.external verwenden. []
 
 ### rc.external
 
 Diese Datei wird ausgeführt nachdem der Datenträger auf dem sich die
-<a href="../help/howtos/common/external.html" class="wiki">external</a>-Dateien
+<a href="help/howtos/common/external.html" class="wiki">external</a>-Dateien
 befinden eingehängt wurde und bevor er ausgehängt wird.\
 \
 Beispiel:
@@ -178,7 +178,7 @@ esac
 ```
 
 \
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Bitte
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Bitte
 `Advanced Options` → `External` → `Enable external processing` für diese
 Erweiterung aktivieren.
 
@@ -194,6 +194,6 @@ ausgeführt.\
 ### udev\_first / udev\_final
 
 Regeln die von UDEV ausgeführt werden. Siehe
-<a href="../patches/custom_udev_rules.html" class="wiki">Custom UDEV rules</a>.
+<a href="patches/custom_udev_rules.html" class="wiki">Custom UDEV rules</a>.
 
 </div>

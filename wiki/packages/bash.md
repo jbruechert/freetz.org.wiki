@@ -24,7 +24,7 @@ Linux,
 und sogar die
 <a href="http://de.wikipedia.org/wiki/Microsoft_Windows_Services_for_UNIX" class="ext-link"><span class="icon">​</span>Microsoft Windows Services for UNIX</a>
 gehören dazu. Und hiermit natürlich auch die Freetz Box
-![:-?](../../chrome/wikiextras-icons-16/smiley-confuse.png)
+![:-?](chrome/wikiextras-icons-16/smiley-confuse.png)
 
 Hinweis: Die im Folgenden beschriebene manuelle Anpassung des Prompts
 ist seit

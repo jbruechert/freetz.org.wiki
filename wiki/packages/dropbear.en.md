@@ -10,7 +10,7 @@ More information about dropbear can be found at
 
 ### Creating a Feetz Image with Dropbrear
 
-Follow the directions from the [Wiki](../WikiStart.en#)\
+Follow the directions from the [Wiki](WikiStart.en#)\
 After the following step you can configure the packages you want to have
 included in your image.
 

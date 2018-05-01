@@ -7,7 +7,7 @@ iodine
 erlaubt es, IPv4 Daten über DNS zu tunneln. Eine hilfreiche Sache, wenn
 man z.B. hinter einer restriktiven Firewall sitzt - da DNS Traffic in
 den seltensten Fällen geblockt wird
-![;)](../../chrome/wikiextras-icons-16/smiley-wink.png)
+![;)](chrome/wikiextras-icons-16/smiley-wink.png)
 
 Weiterführende Links
 --------------------

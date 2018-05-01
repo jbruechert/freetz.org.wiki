@@ -472,7 +472,7 @@ man jetzt
 <a href="http://fritz.box" class="ext-link"><span class="icon">​</span>http://fritz.box</a>
 aufruft, ist auf der Übersichtsseite die Meldung verschwunden - das
 Führungszeugnis ist sozusagen wieder sauber.
-![:-)](../../../../chrome/wikiextras-icons-16/smiley.png)
+![:-)](chrome/wikiextras-icons-16/smiley.png)
 
 Aber freuen wir uns nicht zu früh, denn nach dem nächsten
 unautorisierten FW-Update bzw. dem folgenden Telnet-Login ist die
@@ -486,8 +486,8 @@ Telnet anmeldet, ist die Meldung damit weg, auch wenn man zuvor gerade
 ein FW-Update eingespielt hat. Tip: Mit SSH zu arbeiten, stört die
 FritzBox nicht, denn damit rechnet sie nicht und kreidet es uns somit
 auch nicht als Manipulation an. Wer also ein Freetz mit
-<a href="../../../packages/dropbear.html" class="wiki">Dropbear</a> hat,
-ist fein heraus.
+<a href="packages/dropbear.html" class="wiki">Dropbear</a> hat, ist fein
+heraus.
 
 ### Regelmäßiges Aufräumen mit cron
 
@@ -541,12 +541,10 @@ einen Proxy-Ansatz an: Wir benennen `/sbin/ar7login` um in z.B.
 
 Wir reichen also einfach alle Parameter durch an `ar7login` und löschen
 danach umgehend wieder dessen Spuren im Klassenbuch.
-![;-)](../../../../chrome/wikiextras-icons-16/smiley-wink.png)
-Anschließend gilt analog zu Variante 1: Firmware bauen, flashen,
-glücklich sein.
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png)
-***Achtung: Das Flag wird erst gelöscht, nachdem die Telnet-Sitzung
-wieder beendet wird.***
+![;-)](chrome/wikiextras-icons-16/smiley-wink.png) Anschließend gilt
+analog zu Variante 1: Firmware bauen, flashen, glücklich sein.
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) ***Achtung: Das Flag
+wird erst gelöscht, nachdem die Telnet-Sitzung wieder beendet wird.***
 
 ### Nachgelagertes Aufräumen per Proxy-Skript (transiente Variante)
 
@@ -630,11 +628,11 @@ nicht zu verrenken mit der Namensgebung der Shell-Profile.
 
 ### Freetz Patch
 
-Mit einem <a href="../../../patches/signed.html" class="wiki">Patch</a>
-für <a href="../../../freetz.html" class="wiki">Freetz</a> lässt sich
-der ganze obige Stress vermeiden, und die vermaledeite Meldung ist weg.
-Da unterstreicht das "Free" in "Freetz" doch gleich, was es heißt
-![:-)](../../../../chrome/wikiextras-icons-16/smiley.png)
+Mit einem <a href="patches/signed.html" class="wiki">Patch</a> für
+<a href="freetz.html" class="wiki">Freetz</a> lässt sich der ganze obige
+Stress vermeiden, und die vermaledeite Meldung ist weg. Da unterstreicht
+das "Free" in "Freetz" doch gleich, was es heißt
+![:-)](chrome/wikiextras-icons-16/smiley.png)
 
 ### einfacheres Löschen
 

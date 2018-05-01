@@ -193,8 +193,8 @@ esac
 
 ### Änderungen speichern
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Damit diese
-Änderung beim Neustart erhalten bleibt müssen diese gespeichert werden:
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Damit diese Änderung
+beim Neustart erhalten bleibt müssen diese gespeichert werden:
 
 ``` {.wiki}
 modsave all

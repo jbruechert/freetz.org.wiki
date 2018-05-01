@@ -4,15 +4,14 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Rudi-Shell](../rudi-shell#Rudi-Shell)
-    1.  [Feature-Übersicht](../rudi-shell#Feature-Übersicht)
-    2.  [Systemvoraussetzungen](../rudi-shell#Systemvoraussetzungen)
-        1.  [Server](../rudi-shell#Server)
-        2.  [Client](../rudi-shell#Client)
-        3.  [Was NICHT gebraucht
-            wird](../rudi-shell#WasNICHTgebrauchtwird)
+1.  [Rudi-Shell](rudi-shell#Rudi-Shell)
+    1.  [Feature-Übersicht](rudi-shell#Feature-Übersicht)
+    2.  [Systemvoraussetzungen](rudi-shell#Systemvoraussetzungen)
+        1.  [Server](rudi-shell#Server)
+        2.  [Client](rudi-shell#Client)
+        3.  [Was NICHT gebraucht wird](rudi-shell#WasNICHTgebrauchtwird)
         4.  [Platzbedarf der
-            Rudi-Shell](../rudi-shell#PlatzbedarfderRudi-Shell)
+            Rudi-Shell](rudi-shell#PlatzbedarfderRudi-Shell)
 2.  [Installation](install#Installation)
 3.  [Funktionsweise](functions#Funktionsweise)
 4.  [Illustrierte Anwendungsfälle](usage#IllustrierteAnwendungsfälle)
@@ -43,8 +42,8 @@ ausgeführte Skript B und nicht nur innerhalb von A. auch würden in A
 geänderte oder gesetzte Umgebungsvariablen noch in B gelten etc. Das zu
 erreichen, wäre nicht besonders schwierig. Alles, was man dazu bräuchte,
 wäre ein virtuelles Terminal. Ich habe beispielsweise
-<a href="../screen.html" class="wiki">Screen</a> installiert. Das Schöne
-an diesem Werkzeug ist, daß man es nicht nur interaktiv an der Konsole
+<a href="screen.html" class="wiki">Screen</a> installiert. Das Schöne an
+diesem Werkzeug ist, daß man es nicht nur interaktiv an der Konsole
 benutzen kann, sondern auch einer *Detached Session*, also einer vom
 Terminal abgetrennten Benutzersitzung, per Fernsteuerung Befehle
 schicken kann, die innerhalb der Sitzung ausgeführt werden. In
@@ -65,7 +64,7 @@ bereits, sie funktioniert gut.
 
 Was geht noch alles nicht? Na ja, es macht kaum Sinn, Programme
 aufzurufen, die ohne Benutzerinteraktion keinen Sinn ergeben, also z.B.
-den <a href="../mc.html" class="wiki">Midnight Commander (mc)</a>,
+den <a href="mc.html" class="wiki">Midnight Commander (mc)</a>,
 `tail -f`, seitenweise Ausgaben mit `more` oder `top` in der nicht
 automatisch terminierenden Variante. Von interaktiven Editoren wie `vi`
 rede ich jetzt mal gar nicht - es gibt ja `sed` und `awk` für

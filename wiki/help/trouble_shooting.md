@@ -30,8 +30,8 @@ $ make menuconfig          <--- Ggf. .config Datei neu erstellen
 
 ### Troubleshooting Build-Abbruch
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Sollte während
-des Build-Prozesses ein Abbruch auftreten, so kann man versuchen diese
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Sollte während des
+Build-Prozesses ein Abbruch auftreten, so kann man versuchen diese
 Strategien anzuwenden:
 
 Einzelnes Paketes erneut erstellen:
@@ -51,7 +51,7 @@ $ make                   <--- Versuchen problematische Software von Anfang neu z
 ```
 
 Bei Nichterfolg können
-<a href="../WikiStart#WikiForumundIRC" class="wiki">Wiki, Forum und IRC</a>
+<a href="WikiStart#WikiForumundIRC" class="wiki">Wiki, Forum und IRC</a>
 genutzt werden, um das Problem weiter zu behandeln.
 
 </div>

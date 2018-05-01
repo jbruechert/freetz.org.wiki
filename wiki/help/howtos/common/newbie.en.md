@@ -40,7 +40,7 @@ Some questions
 ### What is Freetz?
 
 A short description and a brief historical overview of Freetz can be
-found <a href="../../../FAQ#WasistFreetz" class="wiki">here</a>.\
+found <a href="FAQ#WasistFreetz" class="wiki">here</a>.\
 \
 
 ### What do I need to create a Freetz image?
@@ -102,9 +102,8 @@ This way you can decide to a certain degree which functions your
 FritzBox will have.\
 \
 First of all you should find out which packages are useful for you:
-<a href="../../../packages.html" class="wiki">List of available packages</a>
-and
-<a href="../../../packages#CGI-Erweiterungen" class="wiki">add-ons</a>\
+<a href="packages.html" class="wiki">List of available packages</a> and
+<a href="packages#CGI-Erweiterungen" class="wiki">add-ons</a>\
 \
 
 ### Why should I start with a minimal image?
@@ -131,7 +130,7 @@ But first we need to check a few things.
 
 -   Which model do I have (7141, 7270, etc.)?
 -   How much RAM does my model have (16, 32 oder 64 MB)?
--   <a href="../../fritz_faq#WievielFlashhatmeineFritzBox7270" class="wiki">How big is the flash memory inside my box? (4, 8 or 16 MB)</a>?
+-   <a href="fritz_faq#WievielFlashhatmeineFritzBox7270" class="wiki">How big is the flash memory inside my box? (4, 8 or 16 MB)</a>?
 -   Do I have a working LAN-cable? If the flashing process fails the
     only way to recover your box is via LAN-cable (not WLAN).
 -   Do I have a backup of my current settings? (Settings → System →
@@ -149,7 +148,7 @@ But first we need to check a few things.
     <a href="install#NotwendigePakete" class="wiki">needed packages for Freetz</a>
     are installed?
 -   Is my current firmware supported by Freetz?
-    <a href="../../../FAQ#WelcheBoxenundwelcheFirmwareswerdendurchFreetzunterst%C3%BCtzt:" class="wiki">'Supported devices and firmwares'</a>\
+    <a href="FAQ#WelcheBoxenundwelcheFirmwareswerdendurchFreetzunterst%C3%BCtzt:" class="wiki">'Supported devices and firmwares'</a>\
 
 Now we will create the minimal image:\
 
@@ -279,8 +278,8 @@ sure to be prepared for the most unusual things to happen, e.g. that the
 box does not function correctly after flashing. Therefore we urge you to
 take precautions:\
 
-> 1.) <a href="../../../Download.html" class="wiki">Download</a> the
-> recover image for your box: You can find the **Recover.exe** on AVM's
+> 1.) <a href="Download.html" class="wiki">Download</a> the recover
+> image for your box: You can find the **Recover.exe** on AVM's
 > <a href="ftp://ftp.avm.de/fritz.box" class="ext-link"><span class="icon">​</span>FTP site</a>\
 > 2.) Upgrade your router to the newest firmware.\
 > 3.) Have your access data at hand\

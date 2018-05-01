@@ -7,9 +7,9 @@ Konfiguration
 
 #### Inhaltsverzeichnis
 
-1.  [PoPTop - PPTP-VPN-Server](../pptpd#PoPTop-PPTP-VPN-Server)
-    1.  [What is PPTP?](../pptpd#WhatisPPTP)
-    2.  [What is Poptop?](../pptpd#WhatisPoptop)
+1.  [PoPTop - PPTP-VPN-Server](pptpd#PoPTop-PPTP-VPN-Server)
+    1.  [What is PPTP?](pptpd#WhatisPPTP)
+    2.  [What is Poptop?](pptpd#WhatisPoptop)
 2.  [Installation](install#Installation)
     1.  [Kernel 2.6 (Freetz)](install#Kernel2.6Freetz)
     2.  [Kernel 2.4 (ds-mod)](install#Kernel2.4ds-mod)

@@ -34,7 +34,7 @@ Allgemeines
 -   <a href="howtos/common/shutdown.html" class="wiki">Rechner im Netzwerk herunterfahren</a>
 -   <a href="howtos/common/user.html" class="wiki">Benutzer dauerhaft speichern in der passwd bei Freetz-1.1</a>
 -   <a href="http://www.ip-phone-forum.de/showthread.php?t=194261" class="ext-link"><span class="icon">​</span>IPv6 inkl. Subnet für das LAN mit SixXS</a>
--   <a href="../costumscript_dublesyslog.html" class="wiki">Tutorial WIP: CustomScript zur Umgehung der Beschränkung von BusyBox Syslogd entweder in den ram oder auf das fs zu loggen</a>
+-   <a href="costumscript_dublesyslog.html" class="wiki">Tutorial WIP: CustomScript zur Umgehung der Beschränkung von BusyBox Syslogd entweder in den ram oder auf das fs zu loggen</a>
 
 Development
 -----------
@@ -71,7 +71,7 @@ Security
 -   <a href="howtos/security/router_and_firewall.html" class="wiki">Freetz als interner Router mit Firewall</a>
 -   <a href="howtos/security/split_wlan_lan.html" class="wiki">WLAN von LAN trennen mit iptables</a>
 -   <a href="howtos/security/switch_config.html" class="wiki">Konfiguration des eingebauten Switches</a>
--   <a href="../packages/iptables.html" class="wiki">Leistungsfähige Firewall mit iptables</a>
+-   <a href="packages/iptables.html" class="wiki">Leistungsfähige Firewall mit iptables</a>
 
 Troubleshooting
 ---------------

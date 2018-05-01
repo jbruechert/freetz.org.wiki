@@ -63,7 +63,7 @@ eine
 <a href="http://www.ip-phone-forum.de/showpost.php?p=1553804&amp;postcount=39" class="ext-link"><span class="icon">​</span>inetd-Variante</a>.\
 Sobald alle rechnerseitigen Anwendungen vollständig implementiert und
 ausreichend getestet sind, werden hier die
-<a href="../Download.html" class="wiki">Download</a>-Informationen dafür
+<a href="Download.html" class="wiki">Download</a>-Informationen dafür
 überarbeitet.
 
 </div>

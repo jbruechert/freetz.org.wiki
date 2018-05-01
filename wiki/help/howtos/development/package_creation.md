@@ -318,17 +318,17 @@ Folgende Umgebung habe ich zum Bau des Pakets verwendet:
 -   StinkyLinux 1.06 in einer VM auf einem Macbook
 
 Es gibt aber auch noch andere Umgebungen, um FW bzw. Freetz-Pakete zu
-bauen, welche <a href="../common/install.html" class="wiki">hier</a>
+bauen, welche <a href="common/install.html" class="wiki">hier</a>
 nachzulesen sind.
 
-In den <a href="../../howtos.html" class="wiki">HowTos</a> gibt es
-einige wichtige Informationen darüber, was man mit *Make*-Targets wie
-<a href="../common/install/menuconfig.html" class="wiki">menuconfig</a>,
+In den <a href="howtos.html" class="wiki">HowTos</a> gibt es einige
+wichtige Informationen darüber, was man mit *Make*-Targets wie
+<a href="common/install/menuconfig.html" class="wiki">menuconfig</a>,
 *toolchain*, *precompiled*, *recover* usw. erreichen kann beim Bau einer
-<a href="../../../freetz.html" class="wiki">Freetz</a>-Firmware. Die
-Infos dort sind durchaus lesenswert, wenn man besser verstehen will, was
-genau beim Bau einer FW bzw. eines neuen Pakets für Freetz abläuft,
-wenngleich ich diese Infos auch erst hinterher gelesen habe (mea culpa).
+<a href="freetz.html" class="wiki">Freetz</a>-Firmware. Die Infos dort
+sind durchaus lesenswert, wenn man besser verstehen will, was genau beim
+Bau einer FW bzw. eines neuen Pakets für Freetz abläuft, wenngleich ich
+diese Infos auch erst hinterher gelesen habe (mea culpa).
 
 Eine sehr gute Anleitung ist
 <a href="developer_information/package_development_start.html" class="wiki">hier</a>
@@ -336,8 +336,8 @@ zu finden.
 
 Es gibt ein kleines [Demo Package (demopackagea)]. Weiteres dazu hier:
 
-<a href="../../../packages/DemoPackageA.html" class="wiki">DemoPackageA</a>
-Ein Demo-Package "Hello World" —-
+<a href="packages/DemoPackageA.html" class="wiki">DemoPackageA</a> Ein
+Demo-Package "Hello World" —-
 <a href="http://www.ip-phone-forum.de/showthread.php?t=177052" class="ext-link"><span class="icon">​</span>Forum-Beitrag incl. Download</a>
 
 [Kurz-Anleitung um ein bestehendes Package anzupassen]
@@ -360,9 +360,8 @@ Ein Demo-Package "Hello World" —-
     der Datei sollte kein "empty" (CASE-LESS) mehr stehen). Die Version
     sollte man auf "0.0.01" ändern. Der SITE-Eintrag ist nicht relevant,
     solange sich die Datei im Verzeichnis /dl befindet. Wenn man später
-    die Datei zum
-    <a href="../../../Download.html" class="wiki">Download</a> anbietet,
-    muß hier der entsprechende Wert eingetragen werden.
+    die Datei zum <a href="Download.html" class="wiki">Download</a>
+    anbietet, muß hier der entsprechende Wert eingetragen werden.
 -   Die Dateien "Config.in" und "Makefile.in" anpassen, aber nicht
     umbenennen.
 -   Damit das Package über "make menuconfig" gefunden werden kann muss

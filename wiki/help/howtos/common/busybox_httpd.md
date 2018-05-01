@@ -142,7 +142,7 @@ cat << EOF
         # Datumsformat 2 zum Separieren eines führenden Leerzeichens bei der
         # Tageszahl (muß durch festes HTML-Leerzeichen &nbsp; ersetzt werden)
         date_format2="([A-Z][a-z]{2} [A-Z][a-z]{2} ) ([0-9] [0-9]{2}:[0-9]{2}:[0-9]{2} [0-9]{4})"
-        busybox ls -lLep ../${QUERY_STRING} |
+        busybox ls -lLep ${QUERY_STRING} |
           # im Wurzelverzeichnis "cgi-bin" herausfiltern
           ([ "$QUERY_STRING" == "/" ] && grep -v 'cgi-bin' || cat) |
           # Zeilen numerieren, damit Reihenfolge innerhalb der beiden Gruppen
@@ -169,9 +169,8 @@ EOF
 ```
 
 Der BusyBox-httpd kann auch PHP-Skripte ausführen, wenn man das
-<a href="../../../packages/php.html" class="wiki">PHP-Package</a>
-installiert hat. Dazu muss man in /mod/etc/webcfg.conf eine neue Zeile
-einfügen:
+<a href="packages/php.html" class="wiki">PHP-Package</a> installiert
+hat. Dazu muss man in /mod/etc/webcfg.conf eine neue Zeile einfügen:
 
 ``` {.wiki}
 *.php:/usr/bin/php-cgi
@@ -181,7 +180,7 @@ Damit index.php-Dateien verarbeitet werden, kann man beim
 index.cgi-Skript nach der ersten Zeile folgende Zeilen einfügen:
 
 ``` {.wiki}
-if test -s "../${QUERY_STRING}/index.php" ; then
+if test -s "${QUERY_STRING}/index.php" ; then
   echo -e "Status: 302 Found\r"
   echo -e "Location: index.php\r"
   exit 0

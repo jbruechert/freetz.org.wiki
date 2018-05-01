@@ -11,7 +11,7 @@ Konfigurations-Framework bereitstellt. Ein kompatibles `inetd` Binary
 wird zusätzlich benötigt - wobei derzeit nur der Busybox-*inetd*
 unterstützt wird (der aktuelle Stand kann in der Hilfe zu diesem Paket
 in
-<a href="../help/howtos/common/install/menuconfig.html" class="wiki">menuconfig</a>
+<a href="help/howtos/common/install/menuconfig.html" class="wiki">menuconfig</a>
 eingesehen werden).
 
 Aus dem Hilfetext des Paketes (siehe "make menuconfig"):
@@ -27,7 +27,7 @@ verwendet wird/verwendet werden kann (z.B. 3170), dann bleibt *inetd*
 trotzdem ausgewählt. Man kann es manuell abwählen (Advanced options ⇒
 BusyBox options ⇒ inetd) oder nach dem Beenden von "make menuconfig" und
 Speichern der Einstellungen mittels "make config-clean-deps" (Details
-<a href="../help/fritz_faq.html" class="wiki">hier</a>) abwählen. Dabei
+<a href="help/fritz_faq.html" class="wiki">hier</a>) abwählen. Dabei
 werden aber alle Sachen deaktiviert, zu denen es keine abhängigen,
 angewählten Patches, Pakete etc. gibt. Danach müsste man ggf. also noch
 einmal "make menuconfig" aufrufen, und das noch einmal überprüfen.

@@ -330,7 +330,7 @@ Analyse-Werkzeug zur Verfügung, mit dem die Möglichkeiten der
 "Platzspar-Jünger" sich hoffentlich etwas erweitern werden. Viel Spaß
 beim Ausprobieren. Geduld, Ihr kommt dahinter, bei mir hat es auch
 gedauert - leider hatte ich diese Doku aus naheliegenden Gründen nicht.
-![;-)](../../chrome/wikiextras-icons-16/smiley-wink.png)
+![;-)](chrome/wikiextras-icons-16/smiley-wink.png)
 
 Im Forum war der Ursprung dieses Pakets meine Idee und Anfrage
 <a href="http://www.ip-phone-forum.de/showthread.php?t=134151" class="ext-link"><span class="icon">​</span>dort</a>,

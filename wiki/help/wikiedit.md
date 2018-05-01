@@ -53,17 +53,16 @@ Wiki Bearbeitung - Tipps und Tricks
 ===================================
 
 "Erste Hilfe" zu Formatierungsfragen findet sich zwar bereits in den
-zugehörigen
-<a href="../WikiFormatting.html" class="wiki">Hilfe-Seiten</a> der
-genutzten Software. Doch dort kann freilich nicht auf alles eingegangen
-werden: Zum Einen hinken Hilfe-Seiten bekanntlich der
+zugehörigen <a href="WikiFormatting.html" class="wiki">Hilfe-Seiten</a>
+der genutzten Software. Doch dort kann freilich nicht auf alles
+eingegangen werden: Zum Einen hinken Hilfe-Seiten bekanntlich der
 Software-Entwicklung hinterher - und zum Anderen können die Entwickler
 ja nicht wissen, welche Addons/Plugins letztendlich noch zusätzlich
 installiert werden.
 
 Also bitte einfach alle Links auf dieser Seite ausprobieren, bis das
 passende gefunden wurde
-![:))](../../chrome/wikiextras-icons-16/smiley-grin.png)
+![:))](chrome/wikiextras-icons-16/smiley-grin.png)
 
 Erste Schritte
 --------------

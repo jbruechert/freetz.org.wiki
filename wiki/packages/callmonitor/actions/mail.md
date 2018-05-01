@@ -46,7 +46,7 @@ mailmessage -s "Oh, oh ... ($SOURCE)"
 -   Zur Anpassung der Mails: siehe `mail_subject` und `mail_body` in
     `mail.sh` (zum Überschreiben am besten
     `/tmp/flash/callmonitor/actions.local.d/` verwenden, siehe
-    <a href="../adapt_messages.html" class="wiki">Anpassen der Benachrichtigungstexte</a>).
+    <a href="adapt_messages.html" class="wiki">Anpassen der Benachrichtigungstexte</a>).
 
 mail
 ----

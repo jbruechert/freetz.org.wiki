@@ -24,16 +24,14 @@ there is a reference that a new account can be created via
 <a href="https://account.dyn.com/entrance/" class="ext-link"><span class="icon">​</span>https://account.dyn.com/entrance/</a>
 Just give it a try.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) From
-7-May-2014
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) From 7-May-2014
 
 > From 7-May the free Dyn account will stop. See
 > <a href="http://dyn.com/blog/why-we-decided-to-stop-offering-free-accounts/" class="ext-link"><span class="icon">​</span>Dyn blog</a>.\
 
 \
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) Since
-14-May-2013
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Since 14-May-2013
 
 > Starting now, if you would like to maintain your free Dyn account, you
 > must log into your account once a month. Failure to do so will result
@@ -49,7 +47,7 @@ and <a href="opendd.html" class="wiki">OpenDD</a>
 ### Creating a Feetz Image with Inadyn
 
 Follow the directions from the [/wiki/WikiStart.en\#
-Wiki](../WikiStart.en#%20Wiki)\
+Wiki](WikiStart.en#%20Wiki)\
 After the following step you can configure the packages you want to have
 included in your image.
 

@@ -11,8 +11,8 @@ IP auf der Box anzulegen. Das Paket ist über das Freetz Webinterface
 konfigurierbar. Anfangs wurde diese virtuelle IP genutzt um
 Portfreigaben auf die Box im AVM Webinterface anlegen zu können.
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) VORSICHT ![/!\\](../../chrome/wikiextras-icons-16/exclamation.png)
-----------------------------------------------------------------------------------------------------------------------------
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) VORSICHT ![/!\\](chrome/wikiextras-icons-16/exclamation.png)
+----------------------------------------------------------------------------------------------------------------
 
 Dieses Package wird nicht mehr supported und es sollte stattdessen
 "<a href="avm-firewall.html" class="wiki">AVM-Firewall</a>" verwendet

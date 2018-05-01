@@ -4,35 +4,33 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Installation](../install#Installation)
+1.  [Installation](install#Installation)
     1.  [Virtuelles Linux: Freetz-Linux für
-        VMware-Player](../install#VirtuellesLinux:Freetz-LinuxfürVMware-Player)
-    2.  [Vorbereitung](../install#Vorbereitung)
-    3.  [Durchführung mit Windows
-        OS](../install#DurchführungmitWindowsOS)
-    4.  [Durchführung mit Linux OS](../install#DurchführungmitLinuxOS)
-        1.  [Notwendige Pakete](../install#NotwendigePakete)
+        VMware-Player](install#VirtuellesLinux:Freetz-LinuxfürVMware-Player)
+    2.  [Vorbereitung](install#Vorbereitung)
+    3.  [Durchführung mit Windows OS](install#DurchführungmitWindowsOS)
+    4.  [Durchführung mit Linux OS](install#DurchführungmitLinuxOS)
+        1.  [Notwendige Pakete](install#NotwendigePakete)
             1.  [freetz-2.x (stabile
-                Version)](../install#freetz-2.xstabileVersion)
+                Version)](install#freetz-2.xstabileVersion)
             2.  [aktuelle Entwicklerversion und spezielle
-                Pakete](../install#aktuelleEntwicklerversionundspeziellePakete)
+                Pakete](install#aktuelleEntwicklerversionundspeziellePakete)
             3.  [alte
-                Entwicklerversionen](../install#alteEntwicklerversionen)
+                Entwicklerversionen](install#alteEntwicklerversionen)
         2.  [Installation der benötigten Pakete
-            (Ubuntu)](../install#InstallationderbenötigtenPaketeUbuntu)
+            (Ubuntu)](install#InstallationderbenötigtenPaketeUbuntu)
         3.  [Installation der benötigten Pakete
-            (Fedora)](../install#InstallationderbenötigtenPaketeFedora)
-        4.  [Erstellung &
-            Installation](../install#ErstellungInstallation)
+            (Fedora)](install#InstallationderbenötigtenPaketeFedora)
+        4.  [Erstellung & Installation](install#ErstellungInstallation)
     5.  [coLinux / andLinux /
-        speedLinux](../install#coLinuxandLinuxspeedLinux)
-    6.  [Cygwin](../install#Cygwin)
-    7.  [Mac OS X](../install#MacOSX)
-2.  [Aktualisierung](../install#Aktualisierung)
-3.  [Fehlerbehebung](../install#Fehlerbehebung)
+        speedLinux](install#coLinuxandLinuxspeedLinux)
+    6.  [Cygwin](install#Cygwin)
+    7.  [Mac OS X](install#MacOSX)
+2.  [Aktualisierung](install#Aktualisierung)
+3.  [Fehlerbehebung](install#Fehlerbehebung)
 4.  [Manuelles einspielen des
-    Images](../install#ManuelleseinspielendesImages)
-5.  [Weiterführende Links](../install#WeiterführendeLinks)
+    Images](install#ManuelleseinspielendesImages)
+5.  [Weiterführende Links](install#WeiterführendeLinks)
 6.  [Konfiguration](menuconfig#Konfiguration)
     1.  [General](menuconfig#General)
     2.  [Brandings](menuconfig#Brandings)
@@ -63,9 +61,8 @@ General
 -   **Hardware Type**: Hier muss der Typ deiner Box gewählt werden.
     Standard ist "Fon WLAN 7170". Mit diesem Typ erstellte Images können
     nur auf die jeweilige Fritzbox hochgeladen werden. Abhängig vom Typ
-    werden die
-    <a href="../../../../Download.html" class="wiki">Download</a> URL
-    der originalen Firmware auf dem
+    werden die <a href="Download.html" class="wiki">Download</a> URL der
+    originalen Firmware auf dem
     <a href="ftp://ftp.avm.de/" class="ext-link"><span class="icon">​</span>AVM FTP Server</a>
     und Parameter zum Erstellen des modifizierten Images, wie größe des
     Flash etc., automatisch gesetzt. Der Typ "Custom" macht diese
@@ -84,7 +81,7 @@ General
 -   **Compile image for "alien" hardware** : Zur Erstellung eines Images
     für andere Hardware, als oben ausgewählt. Wer damit nichts anfangen
     kann, wählt es einfach nicht aus
-    ![:-)](../../../../../chrome/wikiextras-icons-16/smiley.png)
+    ![:-)](chrome/wikiextras-icons-16/smiley.png)
 -   **Firmware language**: AVM stellt die Original-Firmware meist in
     mehreren Sprachen zur Verfügung - einfach die gewünschte auswählen.
     *Hat keinen Einfluss auf die von Freetz modifizierten Dinge (dazu
@@ -92,7 +89,7 @@ General
     auf die Original-Firmware.*
 -   **Replace kernel**: Den AVM-Kernel durch einen "selbstgebauten"
     ersetzen. Wiederum eine Sache für Profis
-    ![:-)](../../../../../chrome/wikiextras-icons-16/smiley.png)
+    ![:-)](chrome/wikiextras-icons-16/smiley.png)
 -   **Show advanced options**: Ob die "erweiterten Optionen" (siehe
     unter <a href="menuconfig#Mod" class="wiki">Mod</a>) angezeigt
     werden sollen.
@@ -125,13 +122,12 @@ Branding werden aber von der Box nicht akzeptiert.
 -   **freenet**: Gibt an, ob das freenet Branding in der modifizierten
     Firmware erhalten bleiben soll.
 
-![/!\\](../../../../../chrome/wikiextras-icons-16/exclamation.png) In
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) In
 <a href="/changeset/2700" class="changeset" title=" * Brandings:
   * move menu to patches
   * rename to &quot;remove brandings&quot; ...">r2700</a> wurde die
 Logik der Brandingauswahl umgekehrt. Ausgewählte Brandings werden ab
-jetzt entfernt.
-![/!\\](../../../../../chrome/wikiextras-icons-16/exclamation.png)
+jetzt entfernt. ![/!\\](chrome/wikiextras-icons-16/exclamation.png)
 
 Mod
 ---
@@ -140,19 +136,17 @@ Mod
     Konfigurations-Webseiten von Freetz, nicht auf die der originalen
     Firmware. Es sind noch nicht alle Pakete in Englischer Sprache
     verfügbar. Standard ist Deutsch.
--   **Patches**: Siehe
-    <a href="../../../../patches.html" class="wiki">patches</a> für eine
-    aktuelle Übersicht.
+-   **Patches**: Siehe <a href="patches.html" class="wiki">patches</a>
+    für eine aktuelle Übersicht.
 -   **Package selection**: Auswahl der für Freetz verfügbaren Pakete /
     CGI Erweiterungen. Siehe
-    <a href="../../../../packages.html" class="wiki">Pakete</a> für
-    Details.
+    <a href="packages.html" class="wiki">Pakete</a> für Details.
 -   **Advanced options**
     -   **Override firmware source**: Falls die in der Konfiguration von
         Freetz hinterlegte Firmware Version des gewählten Typs nicht
         mehr auf dem FTP Server existiert, kann die
-        <a href="../../../../Download.html" class="wiki">Download</a>
-        URL mit dieser Option angepasst werden:
+        <a href="Download.html" class="wiki">Download</a> URL mit dieser
+        Option angepasst werden:
         -   **Firmware site**: z.B.:
             `ftp://ftp.avm.de/fritz.box/fritzbox.fon_wlan_7050/firmware`
         -   **Firmware source**: z.B.:

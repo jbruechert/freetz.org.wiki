@@ -4,9 +4,9 @@
 
 #### Inhaltsverzeichnis
 
-1.  [PoPTop - PPTP-VPN-Server](../pptpd#PoPTop-PPTP-VPN-Server)
-    1.  [What is PPTP?](../pptpd#WhatisPPTP)
-    2.  [What is Poptop?](../pptpd#WhatisPoptop)
+1.  [PoPTop - PPTP-VPN-Server](pptpd#PoPTop-PPTP-VPN-Server)
+    1.  [What is PPTP?](pptpd#WhatisPPTP)
+    2.  [What is Poptop?](pptpd#WhatisPoptop)
 2.  [Installation](install#Installation)
     1.  [Kernel 2.6 (Freetz)](install#Kernel2.6Freetz)
     2.  [Kernel 2.4 (ds-mod)](install#Kernel2.4ds-mod)
@@ -36,15 +36,15 @@ Kernel 2.6 (Freetz)
 -------------------
 
 pptpd ist mittlerweile als Paket in
-<a href="../../WikiStart.html" class="wiki">Freetz</a> integriert,
-sodass es hier nur noch bei `make menuconfig` entsprechend ausgewählt
-werden muss. Nach speichern der Konfiguration sowie erfolgreichem `make`
-ist pptp dann im erstellten Image enthalten.
+<a href="WikiStart.html" class="wiki">Freetz</a> integriert, sodass es
+hier nur noch bei `make menuconfig` entsprechend ausgewählt werden muss.
+Nach speichern der Konfiguration sowie erfolgreichem `make` ist pptp
+dann im erstellten Image enthalten.
 
-![/!\\](../../../chrome/wikiextras-icons-16/exclamation.png) Wichtig ist
-hier: Aufgrund der Crypt-Module wird ein "replaced kernel" benötigt
-(kann entsprechend in `make menuconfig` ausgewählt werden). Nur dann ist
-pptpd sichtbar und selektierbar!
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) Wichtig ist hier:
+Aufgrund der Crypt-Module wird ein "replaced kernel" benötigt (kann
+entsprechend in `make menuconfig` ausgewählt werden). Nur dann ist pptpd
+sichtbar und selektierbar!
 
 Kernel 2.4 (ds-mod)
 -------------------

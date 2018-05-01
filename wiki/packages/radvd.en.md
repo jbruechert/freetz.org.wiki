@@ -24,7 +24,7 @@ which you should select
 ### Creating a Feetz Image with Radvd
 
 Follow the directions from the [/wiki/WikiStart.en\#
-Wiki](../WikiStart.en#%20Wiki)\
+Wiki](WikiStart.en#%20Wiki)\
 After the following step you can configure the packages you want to have
 included in your image.
 

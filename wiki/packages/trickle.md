@@ -7,7 +7,7 @@ trickle
 mit trickled oder im stand alone mode verwendet werden kann. Mit trickle
 kann man festlegen, welche Bandbreite eine Anwendung benutzen darf.
 Somit kann die Internetverbindung auch während großer
-<a href="../Download.html" class="wiki">Downloads</a>, noch für andere
+<a href="Download.html" class="wiki">Downloads</a>, noch für andere
 Programme (z. B. Telefonie) benutzbar bleiben. Der Datenverkehr wird
 über eine eigene dynamische Bibliothek (trickle-overload.so), die von
 trickle beim Start geladen wird, geregelt. trickle kann nur

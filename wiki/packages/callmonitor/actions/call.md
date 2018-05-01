@@ -26,9 +26,9 @@ Die Standard-Nachricht wird generell von einer Funktion mit der
 Namenskonvention `default_foomessage` erzeugt und kann so einfach
 überschrieben wird.
 
-![&lt;!&gt;](../../../../chrome/wikiextras-icons-16/exclamation-red.png)
-Bei den Funktionen können eventuell Umgebungsvariablen verwendet werden.
-Diese werden vor dem Funktionsaufruf gesetzt. Der Callmonitor sorgt
+![&lt;!&gt;](chrome/wikiextras-icons-16/exclamation-red.png) Bei den
+Funktionen können eventuell Umgebungsvariablen verwendet werden. Diese
+werden vor dem Funktionsaufruf gesetzt. Der Callmonitor sorgt
 automatisch für die Kodierung der Umgebungsvariablen, die Text enthalten
 (z.B. `XBOX_CAPTION` und `DREAM_CAPTION`). Man kann also einfach
 

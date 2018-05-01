@@ -374,9 +374,9 @@ solange man nicht mit `mkfs.ext2` ein Dateisystem anlegen möchte. Ein
 bisschen sparen kann man also, indem man es weglässt, vielleicht die
 entscheidenden KB, damit eine andere Erweiterung auf die Box passt. Für
 andere Kandidaten wie die
-<a href="../../../patches/remove_tr069.html" class="wiki">libtr069</a>
-gibt es bei den kleinen Boxen sogar schon Schalter in der
-<a href="../common/install/menuconfig.html" class="wiki">Menükonfiguration</a>
+<a href="patches/remove_tr069.html" class="wiki">libtr069</a> gibt es
+bei den kleinen Boxen sogar schon Schalter in der
+<a href="common/install/menuconfig.html" class="wiki">Menükonfiguration</a>
 von Freetz, um sie wegzulassen. Im Allgemeinen untersucht man die
 Startdateien unter `/etc/init.d`, um herauszufinden, ob und wann eine
 bestimmte Datei geladen wird. Bei benötigten Bibliotheken ist die

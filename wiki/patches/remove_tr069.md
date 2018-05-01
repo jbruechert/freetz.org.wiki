@@ -20,8 +20,8 @@ einmal das Helferscript */bin/supportdata* ansieht braucht sich nicht zu
 wundern warum Modifikationen sofort vom Provider im Supportfall entdeckt
 werden, genauso wie Dienste dritter (z.B. VoIP).
 
-Viele der im <a href="../FAQ.html" class="wiki">FAQ</a> beschriebenen
-**<a href="../FAQ#NachdemFlashenistdasAVM-Webinterfacenichtmehrerreichbar" class="wiki">Gefahren beim Ersetzen der SSL libraries</a>**
+Viele der im <a href="FAQ.html" class="wiki">FAQ</a> beschriebenen
+**<a href="FAQ#NachdemFlashenistdasAVM-Webinterfacenichtmehrerreichbar" class="wiki">Gefahren beim Ersetzen der SSL libraries</a>**
 stehen auch in direktem Zusammenhang mit dem TR069 Dienst der scheinbar
 zur HTTPS gesicherten Verbindung zum ACS Server die "originalen" AVM SSL
 libraries braucht. Bei früheren Firmware Versionen reichte hier das

@@ -276,7 +276,7 @@ Dieser Artikel baut auf dem Artikel
 vorher zu lesen, schadet also nicht. Mein herzlicher Dank für einige der
 Informationen zu diesem Artikel gebührt Enrik Berkhan, der sich hier
 immer vornehm zurückhält, aber sooo viel weiß.
-![:-)](../../../../chrome/wikiextras-icons-16/smiley.png)
+![:-)](chrome/wikiextras-icons-16/smiley.png)
 
 Motivation
 ----------
@@ -388,24 +388,23 @@ unterschiedliche Kommandozeilen-Clients verwendet werden. Man kann das
 Ganze auch manuell im Dialog im FTP-Client durchführen, und außer den
 genannten Clients funktionieren vermutlich noch einige andere. Passiven
 Datentransfer sollten sie aber beherrschen, und Garantien gebe ich
-sowieso nicht.
-![;-)](../../../../chrome/wikiextras-icons-16/smiley-wink.png) Die von
-mir getesteten Programme sollten ein Gelingen aber wesentlich
+sowieso nicht. ![;-)](chrome/wikiextras-icons-16/smiley-wink.png) Die
+von mir getesteten Programme sollten ein Gelingen aber wesentlich
 wahrscheinlicher machen.
 
 Eine Seltsamkeit gibt es, auf die ich gleich hinweisen möchte: Immer
-nach dem <a href="../../../Download.html" class="wiki">Download</a>
-einer `mtd`-Partition muß man manuell einmal Strg-C (engl. Ctrl-C) an
-der Kommandozeile des FTP-Clients eingeben, damit der Client weiter
-läuft bzw. terminiert. Aus irgendeinem Grund wird das Ende eines
-GET-Downloads nicht erkannt, was wohl dem Urlader zuzuschreiben ist. Am
-besten kontrolliert man in einer zweiten Konsole am Client, ob die Größe
-der <a href="../../../Download.html" class="wiki">Download</a>-Datei
-noch wächst. Nach ein paar Sekunden sollte das nicht mehr der Fall sein.
-Die Urlader- und TFFS-Partitionen sind sowieso fast augenblicklich
-heruntergeladen, nur bei `mtd1`, der Partition für Kernel + Dateisystem
-der Box, dauert es ein bißchen länger, geht aber auch sehr schnell.
-Dabei gelten folgende Dateigrößen:
+nach dem <a href="Download.html" class="wiki">Download</a> einer
+`mtd`-Partition muß man manuell einmal Strg-C (engl. Ctrl-C) an der
+Kommandozeile des FTP-Clients eingeben, damit der Client weiter läuft
+bzw. terminiert. Aus irgendeinem Grund wird das Ende eines GET-Downloads
+nicht erkannt, was wohl dem Urlader zuzuschreiben ist. Am besten
+kontrolliert man in einer zweiten Konsole am Client, ob die Größe der
+<a href="Download.html" class="wiki">Download</a>-Datei noch wächst.
+Nach ein paar Sekunden sollte das nicht mehr der Fall sein. Die Urlader-
+und TFFS-Partitionen sind sowieso fast augenblicklich heruntergeladen,
+nur bei `mtd1`, der Partition für Kernel + Dateisystem der Box, dauert
+es ein bißchen länger, geht aber auch sehr schnell. Dabei gelten
+folgende Dateigrößen:
 
 -   Dateisystem + Kernel (`mtd1`):
     -   7.616 KB = 7.798.784 Bytes bei 8-MB-Boxen
@@ -425,9 +424,9 @@ Sicherung mit Linux-Standard-FTP (ftp)
 Folgenden Code am besten in eine Skript-Datei eintragen und von dort
 ausführen wegen der Mehrzeiligkeit. Dabei die passende IP-Adresse
 eintragen und nach dem vollständigen
-<a href="../../../Download.html" class="wiki">Download</a> jeder
-Partition jeweils einmal Strg-C drücken, damit die folgende
-heruntergeladen wird bzw. am Ende die FTP-Sitzung beendet wird.
+<a href="Download.html" class="wiki">Download</a> jeder Partition
+jeweils einmal Strg-C drücken, damit die folgende heruntergeladen wird
+bzw. am Ende die FTP-Sitzung beendet wird.
 
 <div class="code">
 
@@ -457,8 +456,8 @@ Sicherung mit Linux-NcFTP (ncftpget)
 Auch hier wieder die IP-Adresse ersetzen. Das Skript jeweils einmal für
 jede der vier Partitionen von `mtd1` bis `mtd4` aufrufen, alles auf
 einmal geht hier nicht. Aber Strg-C am Ende des
-<a href="../../../Download.html" class="wiki">Downloads</a> ist auch
-hier zum Beenden erforderlich.
+<a href="Download.html" class="wiki">Downloads</a> ist auch hier zum
+Beenden erforderlich.
 
 ``` {.wiki}
 ncftpget \
@@ -508,10 +507,10 @@ tunlichst bereits drin sein oder man sollte sich die Update-Prozedur aus
 den Original-Firmwares (z.B. 06.04.33, darin steckt ein Bootloader samt
 Update-Programm) anschauen und sich o.g. Artikel von Enrik durchlesen.
 
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) **Ich
-kann nur dringendst davon abraten, den Urlader zu überschreiben, das
-sollte auch nie notwendig sein!!!**
-![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png)
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Ich kann nur
+dringendst davon abraten, den Urlader zu überschreiben, das sollte auch
+nie notwendig sein!!!**
+![/!\\](chrome/wikiextras-icons-16/exclamation.png)
 
 <a href="http://www.ip-phone-forum.de/member.php?u=117253" class="ext-link"><span class="icon">​</span>Alexander Kriegisch (kriegaex)</a>
 

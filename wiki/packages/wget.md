@@ -13,7 +13,7 @@ Protokollen gehören
 und
 <a href="http://de.wikipedia.org/wiki/Https" class="ext-link"><span class="icon">​</span>https</a>.
 Wget kann einen abgebrochenen
-<a href="../Download.html" class="wiki">Download</a> wieder aufnehmen,
+<a href="Download.html" class="wiki">Download</a> wieder aufnehmen,
 komplette Webseiten mit Bildern sowie vollständige Websites
 herunterladen, z. B. zum Offline-Lesen oder zur Archivierung.
 

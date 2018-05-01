@@ -5,9 +5,9 @@
 #### Inhaltsverzeichnis
 
 1.  [Wiki Bearbeitung - Tipps und
-    Tricks](../wikiedit#WikiBearbeitung-TippsundTricks)
-    1.  [Erste Schritte](../wikiedit#ErsteSchritte)
-    2.  [Weitere Lektüre](../wikiedit#WeitereLektüre)
+    Tricks](wikiedit#WikiBearbeitung-TippsundTricks)
+    1.  [Erste Schritte](wikiedit#ErsteSchritte)
+    2.  [Weitere Lektüre](wikiedit#WeitereLektüre)
 2.  [Wiki Goodies](goodies#WikiGoodies)
     1.  [Smileys](goodies#Smileys)
     2.  [Symbols](goodies#Symbols)
@@ -62,7 +62,7 @@ Inhaltsverzeichnis erstellen (lassen)
 
 Am rechten Rand ist ja ein Inhaltsverzeichnis zu sehen, welches sich
 sogar über mehrere Artikel erstreckt. Dafür wurde ein
-<a href="../../TracWikiMacros#AvailableMacros" class="wiki">Makro</a>
+<a href="TracWikiMacros#AvailableMacros" class="wiki">Makro</a>
 verwendet, dessen genaue Syntax sich auf der soeben angegebenen Seite
 findet. Damit die Überschrift hier auch auf Deutsch ist, verwenden wir
 auf deutschsprachigen Seiten das Argument `heading=Inhaltsverzeichnis` -
@@ -142,7 +142,6 @@ Weitere Möglichkeiten
 
 Es gibt noch weitere Parameter, und somit weitere Möglichkeiten, das
 TOC-Makro zu manipulieren. Diese werden auf der
-<a href="../../WikiMacros.html" class="wiki">WikiMakros</a> Seite
-erläutert.
+<a href="WikiMacros.html" class="wiki">WikiMakros</a> Seite erläutert.
 
 </div>

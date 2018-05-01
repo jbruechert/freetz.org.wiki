@@ -5,9 +5,8 @@ Wake on LAN
 
 Zum Aufwecken eines Rechners im LAN — sofern der Rechner dies generell
 unterstützt — dient das in
-<a href="../../../WikiStart.html" class="wiki">Freetz</a> vorhandene
-Programm `ether-wake`. Zur Benutzung sei auf dessen Online-Hilfe
-verwiesen:
+<a href="WikiStart.html" class="wiki">Freetz</a> vorhandene Programm
+`ether-wake`. Zur Benutzung sei auf dessen Online-Hilfe verwiesen:
 
 ``` {.wiki}
 Usage: ether-wake [-b] [-i iface] [-p aa:bb:cc:dd[:ee:ff]] MAC

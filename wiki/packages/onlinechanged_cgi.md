@@ -29,7 +29,7 @@ konfiguriert sind, daß sie die Internet-Verbindung selbst herstellen
 (also i.d.R. via DSL oder via PPPoE), nicht auf Boxen hinter einem NAT
 (z.B. bei "Internetverbindung mitbenutzen"). Falls auf solchen Geräten
 auch Onlinechanged ausgeführt werden soll, geht das über den
-<a href="../patches/replace_onlinechanged.html" class="wiki">Patch &quot;replace onlinechanged&quot;</a>,
+<a href="patches/replace_onlinechanged.html" class="wiki">Patch &quot;replace onlinechanged&quot;</a>,
 der auch zur Anwendung kommt in Problemfällen bei Geräten, wo AVM
 Onlinechanged nicht zuverlässig funktioniert (siehe entsprechendes
 <a href="http://www.ip-phone-forum.de/showthread.php?t=231873" class="ext-link"><span class="icon">​</span>IPPF-Thema</a>).

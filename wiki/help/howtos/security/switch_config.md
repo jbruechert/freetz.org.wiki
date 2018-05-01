@@ -80,7 +80,7 @@ individuell zu konfigurieren. Da dies in bestimmten Fällen aber sehr
 hilfreich wäre, entstand das kleine Tool
 <a href="http://www.heimpold.de/dsmod/" class="ext-link"><span class="icon">​</span>cpmaccfg</a>.
 Es kann via Telnet/SSH-Zugang auf der FritzBox ausgeführt - oder aber
-mit <a href="../../../freetz.html" class="wiki">Freetz</a> direkt in das
+mit <a href="freetz.html" class="wiki">Freetz</a> direkt in das
 Firmware-Image eingebunden werden.
 
 AVM hat die Schnittstelle für die Switchkonfiguration in den
@@ -93,7 +93,7 @@ verschiedenen vordefinierten Konfigurationen auswählen kann. Wer vollen
 Zugriff braucht, kann aber die alte Schnittstelle durch Hinzufügen von 2
 Zeilen Kernelquellcode wieder aktivieren. In Freetz passiert dies beim
 Einbinden von `cpmaccfg` automatisch, wenn in
-<a href="../common/install/menuconfig.html" class="wiki">menuconfig</a>
+<a href="common/install/menuconfig.html" class="wiki">menuconfig</a>
 `replace kernel` ausgewählt wird.
 
 Das Tool cpmaccfg funktioniert auch beim Speedport W900V.

@@ -4,9 +4,9 @@
 
 #### Inhaltsverzeichnis
 
-1.  [PoPTop - PPTP-VPN-Server](../pptpd#PoPTop-PPTP-VPN-Server)
-    1.  [What is PPTP?](../pptpd#WhatisPPTP)
-    2.  [What is Poptop?](../pptpd#WhatisPoptop)
+1.  [PoPTop - PPTP-VPN-Server](pptpd#PoPTop-PPTP-VPN-Server)
+    1.  [What is PPTP?](pptpd#WhatisPPTP)
+    2.  [What is Poptop?](pptpd#WhatisPoptop)
 2.  [Installation](install#Installation)
     1.  [Kernel 2.6 (Freetz)](install#Kernel2.6Freetz)
     2.  [Kernel 2.4 (ds-mod)](install#Kernel2.4ds-mod)
@@ -33,7 +33,7 @@ Das Web-Frontend zum Paket
 ==========================
 
 Das Interface an sich ist leicht überschaubar
-![;-)](../../../chrome/wikiextras-icons-16/smiley-wink.png).
+![;-)](chrome/wikiextras-icons-16/smiley-wink.png).
 
 Unter **Einstellungen** sind die Links zu den einzelnen
 Konfigurationsdateien zu finden.
@@ -79,7 +79,7 @@ Protokoll: GRE  (keine Portangabe nötig)
 
 Siehe dazu auch folgende Paketen:
 
--   <a href="../virtualip.html" class="wiki">Virtual IP</a>
--   <a href="../avm-firewall.html" class="wiki">AVM Firewall CGI</a>
+-   <a href="virtualip.html" class="wiki">Virtual IP</a>
+-   <a href="avm-firewall.html" class="wiki">AVM Firewall CGI</a>
 
 </div>

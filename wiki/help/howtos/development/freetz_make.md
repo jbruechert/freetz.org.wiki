@@ -274,9 +274,9 @@ Freetz Build-Prozeß
 Vorwort und Motivation
 ----------------------
 
-In den <a href="../../howtos.html" class="wiki">HowTos</a> gibt es
-einige wichtige Informationen darüber, was man mit *Make*-Targets wie
-<a href="../common/install/menuconfig.html" class="wiki">menuconfig</a>,
+In den <a href="howtos.html" class="wiki">HowTos</a> gibt es einige
+wichtige Informationen darüber, was man mit *Make*-Targets wie
+<a href="common/install/menuconfig.html" class="wiki">menuconfig</a>,
 *toolchain*, *precompiled*, *recover* usw. erreichen kann beim Bau einer
 *Freetz*-Firmware. Trotzdem gibt es im Forum regelmäßig eine Menge
 Fragen zum Build-Prozess - meistens, wenn der Prozess nicht durchläuft
@@ -392,8 +392,7 @@ Unterverzeichnisse `build`, `packages`, `source` werden erst beim ersten
         (ab Freetz-1.2 unter
         packages/target-mips(el)\_uClbic-\$(uClibc-Version)/busybox zu
         finden)
-    -   ***dl***:
-        <a href="../../../Download.html" class="wiki">Downloads</a> von
+    -   ***dl***: <a href="Download.html" class="wiki">Downloads</a> von
         Quell- und Binärpaketen für Toolchain und Mod. Die Webinterfaces
         zu den Paketen sind bis auf wenige Ausnahmen direkt im Mod
         enthalten, andere Dateien werden während des Builds aus dem
@@ -455,10 +454,9 @@ Unterverzeichnisse `build`, `packages`, `source` werden erst beim ersten
         anderen (`gcc-4.2.1-uClibc-0.9.28/0.9.29`). In entsprechende
         Unterverzeichnisse werden die Toolchains dann auch übersetzt.
         Das Bauen der Toolchains ist optional, da es vorkompilierte
-        Versionen zum
-        <a href="../../../Download.html" class="wiki">Download</a> gibt.
-        Abhängig von der Geschwindigkeit des Hosts kann der Toolchain
-        Bau zwischen 20 - 60 Minuten dauern.
+        Versionen zum <a href="Download.html" class="wiki">Download</a>
+        gibt. Abhängig von der Geschwindigkeit des Hosts kann der
+        Toolchain Bau zwischen 20 - 60 Minuten dauern.
         -   Freetz-1.2: Die GCC-Versionen wurden auf einen aktuellen
             Stand gebracht (gcc-4.4.6, gcc-4.5.3 und gcc-4.6.0).
     -   ***tools***: Hier liegen weitere Werkzeuge bzw. deren
@@ -486,15 +484,15 @@ Es dürfte allgemein bekannt sein, daß die drei wichtigsten Make-Targets
     Packages bauen, abschließen Firmware bauen.
 
 Daneben gibt es eine beträchtliche Anzahl weiterer
-<a href="../../../FAQ#Wasbedeutendieeinzelnenmake-targetsz.B.dircleandistcleanconfig-clean-depsetc." class="wiki">Make-Targets</a>,
+<a href="FAQ#Wasbedeutendieeinzelnenmake-targetsz.B.dircleandistcleanconfig-clean-depsetc." class="wiki">Make-Targets</a>,
 die teilweise nicht direkt im Makefile sichtbar sind, sondern durch
 automatisierte Ersetzungsvorgänge erzeugt werden. Das hat den Vorteil,
 daß es z.B. pro Package jeweils die gleichen Sub-Targets gibt und man
 somit immer die Möglichkeit hat, durch einen *Make*-Aufruf direkt
 Einfluß auf einzelne Pakete zu nehmen (z.B. aufräumen, nochmal neu
 übersetzen). Wenn also `make precompiled` beispielsweise im Paket
-<a href="../../../packages/mc.html" class="wiki">mc</a> hängen geblieben
-ist, weil ein zum Bauen notwendiges Linux-Paket in unserer Distribution
+<a href="packages/mc.html" class="wiki">mc</a> hängen geblieben ist,
+weil ein zum Bauen notwendiges Linux-Paket in unserer Distribution
 gefehlt hat, das wir erst noch per Paketmanager installieren mussten,
 kann es sein, dass ein erneuter Aufruf des globalen *precompiled*
 anschließend trotzdem nicht durchläuft, weil es Inkonsistenzen im

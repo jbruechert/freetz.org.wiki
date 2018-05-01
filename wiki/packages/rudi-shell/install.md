@@ -4,15 +4,14 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Rudi-Shell](../rudi-shell#Rudi-Shell)
-    1.  [Feature-Übersicht](../rudi-shell#Feature-Übersicht)
-    2.  [Systemvoraussetzungen](../rudi-shell#Systemvoraussetzungen)
-        1.  [Server](../rudi-shell#Server)
-        2.  [Client](../rudi-shell#Client)
-        3.  [Was NICHT gebraucht
-            wird](../rudi-shell#WasNICHTgebrauchtwird)
+1.  [Rudi-Shell](rudi-shell#Rudi-Shell)
+    1.  [Feature-Übersicht](rudi-shell#Feature-Übersicht)
+    2.  [Systemvoraussetzungen](rudi-shell#Systemvoraussetzungen)
+        1.  [Server](rudi-shell#Server)
+        2.  [Client](rudi-shell#Client)
+        3.  [Was NICHT gebraucht wird](rudi-shell#WasNICHTgebrauchtwird)
         4.  [Platzbedarf der
-            Rudi-Shell](../rudi-shell#PlatzbedarfderRudi-Shell)
+            Rudi-Shell](rudi-shell#PlatzbedarfderRudi-Shell)
 2.  [Installation](install#Installation)
 3.  [Funktionsweise](functions#Funktionsweise)
 4.  [Illustrierte Anwendungsfälle](usage#IllustrierteAnwendungsfälle)

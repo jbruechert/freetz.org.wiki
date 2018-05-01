@@ -43,8 +43,8 @@ Wozu kann NcFTP benutzt werden?
 -------------------------------
 
 1.) Upload von Dateien ohne, dass der PC gestartet sein muß.\
-2.) <a href="../Download.html" class="wiki">Download</a> von Datein
-ohne, dass der PC gestartet sein muß.\
+2.) <a href="Download.html" class="wiki">Download</a> von Datein ohne,
+dass der PC gestartet sein muß.\
 
 Wie installiere ich NcFTP?
 --------------------------

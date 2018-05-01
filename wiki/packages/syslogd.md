@@ -65,6 +65,6 @@ Options:
 Siehe auch
 ----------
 
--   <a href="../costumscript_dublesyslog.html" class="wiki">costumscript_dublesyslog</a>
+-   <a href="costumscript_dublesyslog.html" class="wiki">costumscript_dublesyslog</a>
 
 </div>

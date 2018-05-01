@@ -30,7 +30,7 @@ Momentan ist die Version 3.0.2 enthalten. Es kann im menuconfig
 
 -   Komprimierung per LZO2 oder Deflate (zlib)
 -   Verschlüsselung per SSL (Achtung,
-    <a href="../FAQ#NachdemFlashenistdieBoxnichtmehrerreichbarundoderrebootetständig" class="wiki">Hinweise zur SSL Bibliothek beachten</a>)\
+    <a href="FAQ#NachdemFlashenistdieBoxnichtmehrerreichbarundoderrebootetständig" class="wiki">Hinweise zur SSL Bibliothek beachten</a>)\
     ^Es\ besteht\ die\ Möglichkeit,\ VTUN\ statisch\ zu\ bauen,\ um\ mögliche\ Probleme\ damit\ zu\ vermeiden^
 -   Flusssteuerung ("Traffic-Shaping")
 

@@ -19,7 +19,7 @@ Das *Ruby* Paket enthält:
 -   alle zugehörigen `*.so` Erweiterungs-Bibliotheken (ca. 1MB)\
     *Diese können auch statisch gelinkt oder weggelassen werden, aber
     dafür gibt es (noch?) keinen Eintrag in
-    <a href="../help/howtos/common/install/menuconfig.html" class="wiki">menuconfig</a>.
+    <a href="help/howtos/common/install/menuconfig.html" class="wiki">menuconfig</a>.
     Wer dies also machen möchte, muss es "zu Fuß" nach den Angaben in
     der `README` Datei tun.*
 
@@ -31,11 +31,11 @@ fett, aber: *Ruby* Module lassen sich wunderbar packen, so dass die
 Wer also eine Box mit "mehr Speicher" (ab 8MB aufwärts) benutzt, kann
 *Ruby* also durchaus auch in der Firmware selbst unterbringen. Naja,
 u.U. muss dafür so einiges anderes weggelassen werden
-![:-)](../../chrome/wikiextras-icons-16/smiley.png)
+![:-)](chrome/wikiextras-icons-16/smiley.png)
 
-![/!\\](../../chrome/wikiextras-icons-16/exclamation.png) **Achtung:**
-Auf dem "Build-Host" muss die gleiche *Ruby* Version installiert sein,
-die man für die Box bauen möchte!
+![/!\\](chrome/wikiextras-icons-16/exclamation.png) **Achtung:** Auf dem
+"Build-Host" muss die gleiche *Ruby* Version installiert sein, die man
+für die Box bauen möchte!
 
 Weiterführende Links
 --------------------

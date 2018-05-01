@@ -4,7 +4,7 @@ Web-interface HTTPTunnel
 ------------------------
 
 This example explains how to create a web-page for the package
-<a href="../../../../../packages/httptunnel.html" class="wiki">httptunnel</a>.\
+<a href="packages/httptunnel.html" class="wiki">httptunnel</a>.\
 
 Usages information:
 
@@ -365,7 +365,7 @@ To help with Bash Shell scripts:
 
 -   <a href="http://steve-parker.org/sh/test.shtml" class="ext-link"><span class="icon">​</span>http://steve-parker.org/sh/test.shtml</a>
 -   <a href="http://www.linuxjournal.com/content/bash-preserving-whitespace-using-set-and-eval" class="ext-link"><span class="icon">​</span>http://www.linuxjournal.com/content/bash-preserving-whitespace-using-set-and-eval</a>
--   [/wiki/help/howtos/development/developer\_information/shell\_coding\_conventions\#ShellCodingConventions](../shell_coding_conventions#ShellCodingConventions)
+-   [/wiki/help/howtos/development/developer\_information/shell\_coding\_conventions\#ShellCodingConventions](shell_coding_conventions#ShellCodingConventions)
 -   <a href="http://www.ooblick.com/text/sh/" class="ext-link"><span class="icon">​</span>http://www.ooblick.com/text/sh/</a>
 
 </div>

@@ -281,7 +281,7 @@ in this Wiki. I just checked the documentation, and unfortunately
 neither OCFS2 noe GFS drivers for windows exist. So in short, there is
 no way to simultanously mount any filesystem in r/w mode on both Linux
 and Windows machines. This is so sad.
-![:-(](../../chrome/wikiextras-icons-16/smiley-sad.png)
+![:-(](chrome/wikiextras-icons-16/smiley-sad.png)
 
 -   How to share the NDAS hard disk with GFS
 -   How to share the NDAS hard disk with FAT32 file system

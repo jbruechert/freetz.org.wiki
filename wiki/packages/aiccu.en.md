@@ -21,7 +21,7 @@ probably need to request is an
 
 ### Creating a Feetz Image with AICCU
 
-Follow the directions from the [Wiki](../WikiStart.en#)\
+Follow the directions from the [Wiki](WikiStart.en#)\
 After the following step you can configure the packages you want to have
 included in your image.
 

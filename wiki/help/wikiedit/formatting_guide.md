@@ -5,9 +5,9 @@
 #### Inhaltsverzeichnis
 
 1.  [Wiki Bearbeitung - Tipps und
-    Tricks](../wikiedit#WikiBearbeitung-TippsundTricks)
-    1.  [Erste Schritte](../wikiedit#ErsteSchritte)
-    2.  [Weitere Lektüre](../wikiedit#WeitereLektüre)
+    Tricks](wikiedit#WikiBearbeitung-TippsundTricks)
+    1.  [Erste Schritte](wikiedit#ErsteSchritte)
+    2.  [Weitere Lektüre](wikiedit#WeitereLektüre)
 2.  [Wiki Goodies](goodies#WikiGoodies)
     1.  [Smileys](goodies#Smileys)
     2.  [Symbols](goodies#Symbols)
@@ -118,7 +118,7 @@ Inhaltsverzeichnis
 
 `[[TOC(heading=Inhaltsverzeichnis)]]`\
 Die erste Zeile unseres Beispiel-Artikels enthält den Aufruf eines
-<a href="../../TracWikiMacros.html" class="wiki">Makros</a>, das ein
+<a href="TracWikiMacros.html" class="wiki">Makros</a>, das ein
 automatisches Inhaltsverzeichnis erstellt. Das macht natürlich nur dann
 Sinn, wenn der Artikel auch mehrere (mindestens 3) Überschriften
 enthält. In userem Beispiel haben wir dem Makro genau einen Parameter
@@ -177,8 +177,8 @@ Gesondert hervorgehoben werden sollten:
 -   mehrzeilige Skript-Fragmente (oder auch vollständige Skripte) in
     Code-Blöcken (siehe Beispiel). Für das Syntax-Highlighting gibt es
     verschiedene
-    <a href="../../WikiProcessors.html" class="wiki">WikiProcessors</a> -
-    das Beispiel benutzt den für Shell-Skript zuständigen.
+    <a href="WikiProcessors.html" class="wiki">WikiProcessors</a> - das
+    Beispiel benutzt den für Shell-Skript zuständigen.
 
 Weiterführende Links
 --------------------
@@ -186,7 +186,7 @@ Weiterführende Links
 Eine gute Sache ist es auch, interessante Links zum Artikel am Ende
 (nochmals) zusammenfassend aufzuzählen - auch wenn sie bereits im
 Artikeltext selbst benutzt (verlinkt) wurden. Dann muss man nicht ewig
-nach ihnen suchen ![:)](../../../chrome/wikiextras-icons-16/smiley.png)
+nach ihnen suchen ![:)](chrome/wikiextras-icons-16/smiley.png)
 
 Tags
 ----
