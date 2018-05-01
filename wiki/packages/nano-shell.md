@@ -8,8 +8,8 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Sicherheitshinweis](nano-shell.html#Sicherheitshinweis)
-2.  [Benutzung](nano-shell.html#Benutzung)
+1.  [Sicherheitshinweis](nano-shell#Sicherheitshinweis)
+2.  [Benutzung](nano-shell#Benutzung)
 
 </div>
 
@@ -82,7 +82,7 @@ Einige Beispiel-Kommandos samt zugehöriger kodierter URLs:
   ------------------------------------------------------------ -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Es gibt **Online-Kodierer/-Dekodierer** für URLs im WWW, z.B. diesen
-<a href="http://netzreport.googlepages.com/online_tool_zur_url_kodierung_de.html#kodieren" class="ext-link"><span class="icon">​</span>URL-En-/Decoder</a>,
+<a href="http://netzreport.googlepages.com/online_tool_zur_url_kodierung_de#kodieren" class="ext-link"><span class="icon">​</span>URL-En-/Decoder</a>,
 der ASCII und UTF-8 kann, oder auch diesen
 <a href="http://www.simplelogic.com/Developer/InetEncode.asp" class="ext-link"><span class="icon">​</span>Encoder</a>
 bzw.

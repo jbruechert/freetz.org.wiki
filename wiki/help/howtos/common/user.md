@@ -11,11 +11,11 @@ Benutzer dauerhaft in der passwd speichern
 
 #### Inhaltsverzeichnis
 
-1.  [Beschreibung (Freetz-1.2.x)](user.html#BeschreibungFreetz-1.2.x)
-2.  [Beschreibung (Freetz-1.1.x)](user.html#BeschreibungFreetz-1.1.x)
-    1.  [Originalbeiträge zum HowTo](user.html#OriginalbeiträgezumHowTo)
-    2.  [Vorgehen](user.html#Vorgehen)
-    3.  [Alternative](user.html#Alternative)
+1.  [Beschreibung (Freetz-1.2.x)](user#BeschreibungFreetz-1.2.x)
+2.  [Beschreibung (Freetz-1.1.x)](user#BeschreibungFreetz-1.1.x)
+    1.  [Originalbeiträge zum HowTo](user#OriginalbeiträgezumHowTo)
+    2.  [Vorgehen](user#Vorgehen)
+    3.  [Alternative](user#Alternative)
 
 </div>
 

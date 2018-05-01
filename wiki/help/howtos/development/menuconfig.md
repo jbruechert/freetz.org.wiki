@@ -8,17 +8,17 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Einstieg](menuconfig.html#Einstieg)
+1.  [Einstieg](menuconfig#Einstieg)
 2.  [Beispiel-Konfiguration für ein neues
-    Paket](menuconfig.html#Beispiel-KonfigurationfüreinneuesPaket)
+    Paket](menuconfig#Beispiel-KonfigurationfüreinneuesPaket)
 3.  [Menuconfig-Warnungen
-    beheben](menuconfig.html#Menuconfig-Warnungenbeheben)
+    beheben](menuconfig#Menuconfig-Warnungenbeheben)
 4.  [Erklärung und Anwendung der erweiterten
-    MK-Targets](menuconfig.html#ErklärungundAnwendungdererweitertenMK-Targets)
+    MK-Targets](menuconfig#ErklärungundAnwendungdererweitertenMK-Targets)
 5.  [Syntax-Fehler in MK-Dateien
-    finden](menuconfig.html#Syntax-FehlerinMK-Dateienfinden)
+    finden](menuconfig#Syntax-FehlerinMK-Dateienfinden)
 6.  [Syntax-Hervorhebung für
-    MK-Dateien](menuconfig.html#Syntax-HervorhebungfürMK-Dateien)
+    MK-Dateien](menuconfig#Syntax-HervorhebungfürMK-Dateien)
 
 </div>
 

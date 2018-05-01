@@ -11,21 +11,21 @@ SANE
 
 #### Inhaltsverzeichnis
 
-1.  [Beschreibung](sane-backends.html#Beschreibung)
-2.  [Schnellstart](sane-backends.html#Schnellstart)
-    1.  [Vorbemerkung](sane-backends.html#Vorbemerkung)
+1.  [Beschreibung](sane-backends#Beschreibung)
+2.  [Schnellstart](sane-backends#Schnellstart)
+    1.  [Vorbemerkung](sane-backends#Vorbemerkung)
     2.  [Installation und
-        Konfiguration](sane-backends.html#InstallationundKonfiguration)
+        Konfiguration](sane-backends#InstallationundKonfiguration)
     3.  [Nutzung vom PC unter
-        Linux/Windows](sane-backends.html#NutzungvomPCunterLinuxWindows)
+        Linux/Windows](sane-backends#NutzungvomPCunterLinuxWindows)
     4.  [Scannen funktioniert
-        nicht](sane-backends.html#Scannenfunktioniertnicht)
-3.  [Probleme und Lösungen](sane-backends.html#ProblemeundLösungen)
+        nicht](sane-backends#Scannenfunktioniertnicht)
+3.  [Probleme und Lösungen](sane-backends#ProblemeundLösungen)
 4.  [Einschränkungen und
-    Hinweise](sane-backends.html#EinschränkungenundHinweise)
+    Hinweise](sane-backends#EinschränkungenundHinweise)
     1.  [Hinweise zu speziellen
-        Geräten](sane-backends.html#HinweisezuspeziellenGeräten)
-5.  [Weiterführende Links](sane-backends.html#WeiterführendeLinks)
+        Geräten](sane-backends#HinweisezuspeziellenGeräten)
+5.  [Weiterführende Links](sane-backends#WeiterführendeLinks)
 
 </div>
 
@@ -125,7 +125,7 @@ funktioniert:
 -   Falls der Scanner nicht aufgelistet worden ist, hat es gar keinen
     Sinn, es mit Programmen wie `xsane` weiter zu versuchen. Ansonsten
     bei
-    <a href="sane-backends.html#ProblemeundLösungen" class="wiki">Probleme und Lösungen</a>
+    <a href="sane-backends#ProblemeundLösungen" class="wiki">Probleme und Lösungen</a>
     weiterlesen
 
 Probleme und Lösungen

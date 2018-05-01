@@ -8,8 +8,8 @@
 
 #### Inhaltsverzeichnis
 
-1.  [DBox2 mit Neutrino Image](dbox.html#DBox2mitNeutrinoImage)
-2.  [DBox2 mit Enigma Image](dbox.html#DBox2mitEnigmaImage)
+1.  [DBox2 mit Neutrino Image](dbox#DBox2mitNeutrinoImage)
+2.  [DBox2 mit Enigma Image](dbox#DBox2mitEnigmaImage)
 
 </div>
 

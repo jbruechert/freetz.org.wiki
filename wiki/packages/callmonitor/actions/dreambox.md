@@ -8,9 +8,9 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Dreambox mit Enigma 1](dreambox.html#DreamboxmitEnigma1)
-    1.  [StandBy Check](dreambox.html#StandByCheck)
-2.  [DreamBox mit Enigma 2](dreambox.html#DreamBoxmitEnigma2)
+1.  [Dreambox mit Enigma 1](dreambox#DreamboxmitEnigma1)
+    1.  [StandBy Check](dreambox#StandByCheck)
+2.  [DreamBox mit Enigma 2](dreambox#DreamBoxmitEnigma2)
 
 </div>
 
@@ -39,7 +39,7 @@ dann allerdings bei den Listeners im Klartext angezeigt wird.
 `dreammessage` kennt ein Standard-Nachrichten-Template, was
 normalerweise verwendet wird. Wer die Nachricht lieber selbst
 formatieren will, findet
-<a href="../listeners.html#Ereignis-InformationenfürAktionen" class="wiki">hier</a>
+<a href="../listeners#Ereignis-InformationenfürAktionen" class="wiki">hier</a>
 eine Liste mit verwendbaren Platzhaltern für Telefonnummer,
 Zeilenumbrüche, usw.
 

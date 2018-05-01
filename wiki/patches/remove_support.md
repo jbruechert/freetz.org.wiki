@@ -8,7 +8,7 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Was wird entfernt?](remove_support.html#Waswirdentfernt)
+1.  [Was wird entfernt?](remove_support#Waswirdentfernt)
 
 </div>
 

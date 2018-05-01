@@ -65,7 +65,7 @@ not available there. Please use whenever possible the trunk as mentioned
 above.** ![/!\\](../../chrome/wikiextras-icons-16/exclamation.png)
 
 For some box types no firmware is available on AVM servers. Help
-yourself using this [info](../FAQ.html#Couldnotdownloadfirmwareimage).
+yourself using this [info](../FAQ#Couldnotdownloadfirmwareimage).
 
 Depending on your hardware type you need one of the following Freetz
 versions:

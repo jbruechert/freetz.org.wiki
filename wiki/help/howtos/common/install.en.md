@@ -8,39 +8,39 @@
 
 #### Index
 
-1.  [Installation](install.en.html#Installation)
+1.  [Installation](install.en#Installation)
     1.  [Virtual LINUX: FriBoLi / StinkyLinux /
-        Freetz-Linux](install.en.html#VirtualLINUX:FriBoLiStinkyLinuxFreetz-Linux)
-        1.  [Preparation](install.en.html#Preparation)
-        2.  [Execution](install.en.html#Execution)
-    2.  [Linux](install.en.html#Linux)
-        1.  [Notwendige Pakete](install.en.html#NotwendigePakete)
-            1.  [freetz-1.0](install.en.html#freetz-1.0)
-        2.  [freetz-1.3](install.en.html#freetz-1.3)
+        Freetz-Linux](install.en#VirtualLINUX:FriBoLiStinkyLinuxFreetz-Linux)
+        1.  [Preparation](install.en#Preparation)
+        2.  [Execution](install.en#Execution)
+    2.  [Linux](install.en#Linux)
+        1.  [Notwendige Pakete](install.en#NotwendigePakete)
+            1.  [freetz-1.0](install.en#freetz-1.0)
+        2.  [freetz-1.3](install.en#freetz-1.3)
             1.  [aktuelle Entwicker Version und spezielle
-                Pakete](install.en.html#aktuelleEntwickerVersionundspeziellePakete)
+                Pakete](install.en#aktuelleEntwickerVersionundspeziellePakete)
             2.  [alte Entwicker
-                Versionen](install.en.html#alteEntwickerVersionen)
+                Versionen](install.en#alteEntwickerVersionen)
         3.  [Installation der benötigten
-            Pakete](install.en.html#InstallationderbenötigtenPakete)
+            Pakete](install.en#InstallationderbenötigtenPakete)
         4.  [Erstellung &
-            Installation](install.en.html#ErstellungInstallation)
+            Installation](install.en#ErstellungInstallation)
     3.  [coLinux / andLinux /
-        speedLinux](install.en.html#coLinuxandLinuxspeedLinux)
-    4.  [Cygwin](install.en.html#Cygwin)
-    5.  [Mac OS X](install.en.html#MacOSX)
-2.  [Aktualisierung](install.en.html#Aktualisierung)
-3.  [Troubleshooting](install.en.html#Troubleshooting)
+        speedLinux](install.en#coLinuxandLinuxspeedLinux)
+    4.  [Cygwin](install.en#Cygwin)
+    5.  [Mac OS X](install.en#MacOSX)
+2.  [Aktualisierung](install.en#Aktualisierung)
+3.  [Troubleshooting](install.en#Troubleshooting)
     1.  [AVM Firmware wird nicht
-        gefunden](install.en.html#AVMFirmwarewirdnichtgefunden)
-    2.  [Image too big](install.en.html#Imagetoobig)
+        gefunden](install.en#AVMFirmwarewirdnichtgefunden)
+    2.  [Image too big](install.en#Imagetoobig)
     3.  [Sonstige Probleme oder
-        Fehlermeldungen](install.en.html#SonstigeProblemeoderFehlermeldungen)
-4.  [Weiterführende Links](install.en.html#WeiterführendeLinks)
-5.  [Konfiguration](install/menuconfig.html#Konfiguration)
-    1.  [General](install/menuconfig.html#General)
-    2.  [Brandings](install/menuconfig.html#Brandings)
-    3.  [Mod](install/menuconfig.html#Mod)
+        Fehlermeldungen](install.en#SonstigeProblemeoderFehlermeldungen)
+4.  [Weiterführende Links](install.en#WeiterführendeLinks)
+5.  [Konfiguration](install/menuconfig#Konfiguration)
+    1.  [General](install/menuconfig#General)
+    2.  [Brandings](install/menuconfig#Brandings)
+    3.  [Mod](install/menuconfig#Mod)
 
 </div>
 
@@ -612,7 +612,7 @@ Troubleshooting
 AVM Firmware wird nicht gefunden
 --------------------------------
 
-19. <a href="../../../FAQ.html#NosuchfileFRITZ.Box_xxxxxxxxx.aa.bb.cc.image" class="wiki">FAQ</a>\
+19. <a href="../../../FAQ#NosuchfileFRITZ.Box_xxxxxxxxx.aa.bb.cc.image" class="wiki">FAQ</a>\
 
 **Achtung:** Die <a href="../../../FAQ.html" class="wiki">FAQ</a>'s
 sollten in Deutsch angezeigt werden. Sollte das nicht der Fall sein,
@@ -623,7 +623,7 @@ beachten.
 Image too big
 -------------
 
-19. <a href="../../../FAQ.html#Filesystemimagetoobig" class="wiki">FAQ</a>\
+19. <a href="../../../FAQ#Filesystemimagetoobig" class="wiki">FAQ</a>\
 
 **Achtung:** Die <a href="../../../FAQ.html" class="wiki">FAQ</a>'s
 sollten in Deutsch angezeigt werden. Sollte das nicht der Fall sein,

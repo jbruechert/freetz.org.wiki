@@ -9,15 +9,15 @@
 #### Inhaltsverzeichnis
 
 1.  [Inotify und Inotify-Tools
-    allgemein](inotify-tools.html#InotifyundInotify-Toolsallgemein)
+    allgemein](inotify-tools#InotifyundInotify-Toolsallgemein)
 2.  [Dateizugriffe der FritzBox ab dem Start
-    beobachten](inotify-tools.html#DateizugriffederFritzBoxabdemStartbeobachten)
+    beobachten](inotify-tools#DateizugriffederFritzBoxabdemStartbeobachten)
 3.  [Was wird von rc.inotify\_tools
-    protokolliert?](inotify-tools.html#Waswirdvonrc.inotify_toolsprotokolliert)
-4.  [Ausgabeformat](inotify-tools.html#Ausgabeformat)
+    protokolliert?](inotify-tools#Waswirdvonrc.inotify_toolsprotokolliert)
+4.  [Ausgabeformat](inotify-tools#Ausgabeformat)
 5.  [Log-Datei regelmäßig konsolidieren, um Platz zu
-    sparen](inotify-tools.html#Log-DateiregelmäßigkonsolidierenumPlatzzusparen)
-6.  [Schlußwort](inotify-tools.html#Schlußwort)
+    sparen](inotify-tools#Log-DateiregelmäßigkonsolidierenumPlatzzusparen)
+6.  [Schlußwort](inotify-tools#Schlußwort)
 
 </div>
 

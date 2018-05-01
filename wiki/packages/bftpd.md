@@ -9,9 +9,9 @@
 #### Inhaltsverzeichnis
 
 1.  [Zusätzliche Benutzer
-    einrichten](bftpd.html#ZusätzlicheBenutzereinrichten)
+    einrichten](bftpd#ZusätzlicheBenutzereinrichten)
 2.  [Bestehende (persistente) Benutzer
-    modifizieren](bftpd.html#BestehendepersistenteBenutzermodifizieren)
+    modifizieren](bftpd#BestehendepersistenteBenutzermodifizieren)
 
 </div>
 

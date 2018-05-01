@@ -12,7 +12,7 @@ Small static DNS server daemon (BusyBox applet)
 Links
 -----
 
--   <a href="http://www.busybox.net/downloads/BusyBox.html#dnsd" class="ext-link"><span class="icon">​</span>Man page</a>
+-   <a href="http://www.busybox.net/downloads/BusyBox#dnsd" class="ext-link"><span class="icon">​</span>Man page</a>
 -   <a href="http://en.wikipedia.org/wiki/Domain_Name_System" class="ext-link"><span class="icon">​</span>DNS</a>
     (wikipedia)
 

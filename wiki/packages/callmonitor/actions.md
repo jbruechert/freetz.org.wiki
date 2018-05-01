@@ -8,37 +8,35 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Callmonitor](../callmonitor.html#Callmonitor)
-    1.  [Installation](../callmonitor.html#Installation)
+1.  [Callmonitor](../callmonitor#Callmonitor)
+    1.  [Installation](../callmonitor#Installation)
         1.  [Installation neuer
-            Versionen](../callmonitor.html#InstallationneuerVersionen)
-    2.  [Konfiguration](../callmonitor.html#Konfiguration)
-    3.  [Weiterführende Links](../callmonitor.html#WeiterführendeLinks)
-2.  [Konfiguration](config.html#Konfiguration)
-    1.  [Basiskonfiguration](config.html#Basiskonfiguration)
-    2.  [Listeners definieren](config.html#Listenersdefinieren)
-    3.  [Testanruf](config.html#Testanruf)
-    4.  [Fehlersuche](config.html#Fehlersuche)
-3.  [Regeln (Listeners)](listeners.html#RegelnListeners)
-    1.  [Format](listeners.html#Format)
+            Versionen](../callmonitor#InstallationneuerVersionen)
+    2.  [Konfiguration](../callmonitor#Konfiguration)
+    3.  [Weiterführende Links](../callmonitor#WeiterführendeLinks)
+2.  [Konfiguration](config#Konfiguration)
+    1.  [Basiskonfiguration](config#Basiskonfiguration)
+    2.  [Listeners definieren](config#Listenersdefinieren)
+    3.  [Testanruf](config#Testanruf)
+    4.  [Fehlersuche](config#Fehlersuche)
+3.  [Regeln (Listeners)](listeners#RegelnListeners)
+    1.  [Format](listeners#Format)
     2.  [Ereignis-Informationen für
-        Aktionen](listeners.html#Ereignis-InformationenfürAktionen)
-    3.  [Formatierung der
-        Ausgaben](listeners.html#FormatierungderAusgaben)
-    4.  [Muster für Ereignisse](listeners.html#MusterfürEreignisse)
-    5.  [Beispiele:](listeners.html#Beispiele:)
-4.  [Aktionen](actions.html#Aktionen)
-    1.  [Benachrichtigen](actions.html#Benachrichtigen)
+        Aktionen](listeners#Ereignis-InformationenfürAktionen)
+    3.  [Formatierung der Ausgaben](listeners#FormatierungderAusgaben)
+    4.  [Muster für Ereignisse](listeners#MusterfürEreignisse)
+    5.  [Beispiele:](listeners#Beispiele:)
+4.  [Aktionen](actions#Aktionen)
+    1.  [Benachrichtigen](actions#Benachrichtigen)
     2.  [Wählen, Wecken,
-        Konfigurieren](actions.html#WählenWeckenKonfigurieren)
-    3.  [Eigene Aktionen](actions.html#EigeneAktionen)
-    4.  [Liste verfügbarer
-        Aktionen](actions.html#ListeverfügbarerAktionen)
-    5.  [Third-Party Software](actions.html#Third-PartySoftware)
-5.  [Telefonbuch (Callers)](phonebook.html#TelefonbuchCallers)
-6.  [Wartung](maintenance.html#Wartung)
-7.  [Rückwärtssuche](reverse_search.html#Rückwärtssuche)
-8.  [Testanruf](testcall.html#Testanruf)
+        Konfigurieren](actions#WählenWeckenKonfigurieren)
+    3.  [Eigene Aktionen](actions#EigeneAktionen)
+    4.  [Liste verfügbarer Aktionen](actions#ListeverfügbarerAktionen)
+    5.  [Third-Party Software](actions#Third-PartySoftware)
+5.  [Telefonbuch (Callers)](phonebook#TelefonbuchCallers)
+6.  [Wartung](maintenance#Wartung)
+7.  [Rückwärtssuche](reverse_search#Rückwärtssuche)
+8.  [Testanruf](testcall#Testanruf)
 
 </div>
 
@@ -51,7 +49,7 @@ Dabei kann beliebiger der FritzBox bekannter Shell-Code
 (Programme/Befehle) ausgeführt werden. Die Aktionen müssen im Listener
 als Parameter &lt;action&gt; übergeben werden (siehe Beispielbild unten
 für die Aktion *dboxpopup*), wobei
-<a href="listeners.html#ereignis-informationen_fuer_aktionen" class="wiki">Umgebungsvariablen</a>
+<a href="listeners#ereignis-informationen_fuer_aktionen" class="wiki">Umgebungsvariablen</a>
 mit Informationen über den auslösenden Anruf verwendet werden können.
 
 Einige Standardfunktionen werden direkt vom callmonitor bereitgestellt
@@ -155,57 +153,53 @@ Liste verfügbarer Aktionen
 
 <div class="wiki-toc-inline">
 
-1.  [HTTP-Requests (getmsg)](actions/getmsg.html#HTTP-Requestsgetmsg)
-    1.  [Syntax:](actions/getmsg.html#Syntax:)
-    2.  [Beispiel:](actions/getmsg.html#Beispiel:)
-2.  [DBox2](actions/dbox.html#DBox2)
-    1.  [DBox2 mit Neutrino
-        Image](actions/dbox.html#DBox2mitNeutrinoImage)
-    2.  [DBox2 mit Enigma Image](actions/dbox.html#DBox2mitEnigmaImage)
-3.  [Wählhilfe](actions/dial.html#Wählhilfe)
-4.  1.  [Listener-Eintrag:](actions/snarl.html#Listener-Eintrag:)
-    2.  [Screenshots:](actions/snarl.html#Screenshots:)
+1.  [HTTP-Requests (getmsg)](actions/getmsg#HTTP-Requestsgetmsg)
+    1.  [Syntax:](actions/getmsg#Syntax:)
+    2.  [Beispiel:](actions/getmsg#Beispiel:)
+2.  [DBox2](actions/dbox#DBox2)
+    1.  [DBox2 mit Neutrino Image](actions/dbox#DBox2mitNeutrinoImage)
+    2.  [DBox2 mit Enigma Image](actions/dbox#DBox2mitEnigmaImage)
+3.  [Wählhilfe](actions/dial#Wählhilfe)
+4.  1.  [Listener-Eintrag:](actions/snarl#Listener-Eintrag:)
+    2.  [Screenshots:](actions/snarl#Screenshots:)
 
 5.  [Selbstdefinierte
-    Aktionen](actions/self-defined.html#SelbstdefinierteAktionen)
+    Aktionen](actions/self-defined#SelbstdefinierteAktionen)
 6.  [Benutzernamen und
-    Passwörter](actions/password.html#BenutzernamenundPasswörter)
-    1.  [Beispiel](actions/password.html#Beispiel)
-7.  [Freecom MusicPal](actions/musicpal.html#FreecomMusicPal)
-8.  [Roku SoundBridge](actions/soundbridge.html#RokuSoundBridge)
-9.  [VDR](actions/vdr.html#VDR)
+    Passwörter](actions/password#BenutzernamenundPasswörter)
+    1.  [Beispiel](actions/password#Beispiel)
+7.  [Freecom MusicPal](actions/musicpal#FreecomMusicPal)
+8.  [Roku SoundBridge](actions/soundbridge#RokuSoundBridge)
+9.  [VDR](actions/vdr#VDR)
 10. [Benachrichtigung auf einem Samsung
-    TV](actions/samsung.html#BenachrichtigungaufeinemSamsungTV)
-11. [XBox](actions/xbox.html#XBox)
-    1.  [Anpassungen auf der
-        XBox](actions/xbox.html#AnpassungenaufderXBox)
-    2.  [Weitere Möglichkeiten](actions/xbox.html#WeitereMöglichkeiten)
-12. [YAC](actions/yac.html#YAC)
+    TV](actions/samsung#BenachrichtigungaufeinemSamsungTV)
+11. [XBox](actions/xbox#XBox)
+    1.  [Anpassungen auf der XBox](actions/xbox#AnpassungenaufderXBox)
+    2.  [Weitere Möglichkeiten](actions/xbox#WeitereMöglichkeiten)
+12. [YAC](actions/yac#YAC)
 13. [Allgemeine Hinweise zu
-    Funktionsaufrufen](actions/call.html#AllgemeineHinweisezuFunktionsaufrufen)
-14. [FritzBox-Konfiguration](actions/config.html#FritzBox-Konfiguration)
-    1.  [Portforwarding](actions/config.html#Portforwarding)
-    2.  [WLAN](actions/config.html#WLAN)
-    3.  [DECT](actions/config.html#DECT)
-    4.  [SIP](actions/config.html#SIP)
-    5.  [Rufumleitung](actions/config.html#Rufumleitung)
+    Funktionsaufrufen](actions/call#AllgemeineHinweisezuFunktionsaufrufen)
+14. [FritzBox-Konfiguration](actions/config#FritzBox-Konfiguration)
+    1.  [Portforwarding](actions/config#Portforwarding)
+    2.  [WLAN](actions/config#WLAN)
+    3.  [DECT](actions/config#DECT)
+    4.  [SIP](actions/config#SIP)
+    5.  [Rufumleitung](actions/config#Rufumleitung)
     6.  [Abfragen von
-        Konfigurationswerten](actions/config.html#AbfragenvonKonfigurationswerten)
-15. [Alternative](actions/config.html#Alternative)
-16. [DreamBox](actions/dreambox.html#DreamBox)
-    1.  [Dreambox mit Enigma
-        1](actions/dreambox.html#DreamboxmitEnigma1)
-        1.  [StandBy Check](actions/dreambox.html#StandByCheck)
-    2.  [DreamBox mit Enigma
-        2](actions/dreambox.html#DreamBoxmitEnigma2)
-17. [E-Mail-Benachrichtigung](actions/mail.html#E-Mail-Benachrichtigung)
-    1.  [mail](actions/mail.html#mail)
+        Konfigurationswerten](actions/config#AbfragenvonKonfigurationswerten)
+15. [Alternative](actions/config#Alternative)
+16. [DreamBox](actions/dreambox#DreamBox)
+    1.  [Dreambox mit Enigma 1](actions/dreambox#DreamboxmitEnigma1)
+        1.  [StandBy Check](actions/dreambox#StandByCheck)
+    2.  [DreamBox mit Enigma 2](actions/dreambox#DreamBoxmitEnigma2)
+17. [E-Mail-Benachrichtigung](actions/mail#E-Mail-Benachrichtigung)
+    1.  [mail](actions/mail#mail)
     2.  [Ersatz für
-        mail\_missed\_call](actions/mail.html#Ersatzfürmail_missed_call)
-18. [DGStation Relook 400S](actions/relook.html#DGStationRelook400S)
+        mail\_missed\_call](actions/mail#Ersatzfürmail_missed_call)
+18. [DGStation Relook 400S](actions/relook#DGStationRelook400S)
 19. [Einfache TCP-Verbindungen
-    (rawmsg)](actions/rawmsg.html#EinfacheTCP-Verbindungenrawmsg)
-20. [Wake on LAN](actions/wol.html#WakeonLAN)
+    (rawmsg)](actions/rawmsg#EinfacheTCP-Verbindungenrawmsg)
+20. [Wake on LAN](actions/wol#WakeonLAN)
 
 </div>
 

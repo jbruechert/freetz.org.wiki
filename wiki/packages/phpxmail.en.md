@@ -51,7 +51,7 @@ Basic setup guide
         2.  Fill in your provider's smtp server address
         3.  Save values
         4.  Read
-            <a href="http://www.xmailserver.org/Readme.html#smtp_client_authentication" class="ext-link"><span class="icon">​</span>this</a>
+            <a href="http://www.xmailserver.org/Readme#smtp_client_authentication" class="ext-link"><span class="icon">​</span>this</a>
             if you need to authenticate
     3.  Goto server domains &gt; new domain
     4.  Enter your domain name, for example *your-domain.com*

@@ -8,28 +8,28 @@
 
 #### Inhaltsverzeichnis
 
-1.  [PoPTop - PPTP-VPN-Server](../pptpd.html#PoPTop-PPTP-VPN-Server)
-    1.  [What is PPTP?](../pptpd.html#WhatisPPTP)
-    2.  [What is Poptop?](../pptpd.html#WhatisPoptop)
-2.  [Installation](install.html#Installation)
-    1.  [Kernel 2.6 (Freetz)](install.html#Kernel2.6Freetz)
-    2.  [Kernel 2.4 (ds-mod)](install.html#Kernel2.4ds-mod)
-        1.  1.  [Vorbereitungen](install.html#Vorbereitungen)
+1.  [PoPTop - PPTP-VPN-Server](../pptpd#PoPTop-PPTP-VPN-Server)
+    1.  [What is PPTP?](../pptpd#WhatisPPTP)
+    2.  [What is Poptop?](../pptpd#WhatisPoptop)
+2.  [Installation](install#Installation)
+    1.  [Kernel 2.6 (Freetz)](install#Kernel2.6Freetz)
+    2.  [Kernel 2.4 (ds-mod)](install#Kernel2.4ds-mod)
+        1.  1.  [Vorbereitungen](install#Vorbereitungen)
 
-        2.  [Patch einspielen](install.html#Patcheinspielen)
+        2.  [Patch einspielen](install#Patcheinspielen)
         3.  [Kernel konfigurieren und
-            kompilieren](install.html#Kernelkonfigurierenundkompilieren)
+            kompilieren](install#Kernelkonfigurierenundkompilieren)
         4.  [Kompilieren des Images vorbereiten und
-            durchführen](install.html#KompilierendesImagesvorbereitenunddurchführen)
-3.  [Das Web-Frontend zum Paket](webif.html#DasWeb-FrontendzumPaket)
-    1.  [Portweiterleitung](webif.html#Portweiterleitung)
-4.  [Konfiguration](config.html#Konfiguration)
-    1.  [pptpd.conf](config.html#pptpd.conf)
-    2.  [options.pptpd](config.html#options.pptpd)
-    3.  [chap-secrets](config.html#chap-secrets)
-    4.  [Troubleshooting](config.html#Troubleshooting)
+            durchführen](install#KompilierendesImagesvorbereitenunddurchführen)
+3.  [Das Web-Frontend zum Paket](webif#DasWeb-FrontendzumPaket)
+    1.  [Portweiterleitung](webif#Portweiterleitung)
+4.  [Konfiguration](config#Konfiguration)
+    1.  [pptpd.conf](config#pptpd.conf)
+    2.  [options.pptpd](config#options.pptpd)
+    3.  [chap-secrets](config#chap-secrets)
+    4.  [Troubleshooting](config#Troubleshooting)
     5.  [Troubleshooting keine
-        Fehlermeldung](config.html#TroubleshootingkeineFehlermeldung)
+        Fehlermeldung](config#TroubleshootingkeineFehlermeldung)
 
 </div>
 

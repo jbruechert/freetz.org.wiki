@@ -70,7 +70,7 @@ Fehlerbehebung
 Alternative
 -----------
 
-Man kann auch den in <a href="inetd.html#user" class="wiki">inetd</a>
+Man kann auch den in <a href="inetd#user" class="wiki">inetd</a>
 integrierten
 <a href="http://en.wikipedia.org/wiki/Time_Protocol" class="ext-link"><span class="icon">​</span>&quot;time&quot; Service</a>
 aktivieren. Diese kann z.B. mit "rdate" genutzt werden, welches bereits

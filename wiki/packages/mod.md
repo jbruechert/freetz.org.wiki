@@ -117,7 +117,7 @@ wenn der replace-dtrace Patch ausgewählt wurde!
 
 Hier können IP-Adressen, Hostnamen und MAC-Adressen für DNS und DHCP
 zueinander zugeordnet werden. Siehe auch
-<a href="dnsmasq.html#EinträgeinderHosts-Liste" class="wiki">dnsmasq: Einträge in der Hosts-Liste</a>\
+<a href="dnsmasq#EinträgeinderHosts-Liste" class="wiki">dnsmasq: Einträge in der Hosts-Liste</a>\
 \
 Syntax:
 

@@ -12,11 +12,10 @@ Was mache ich, wenn sich meine Box nicht Freetzen lässt
 #### Inhaltsverzeichnis
 
 1.  [FAQ's lesen und Tickets
-    durchsuchen](errors.html#FAQslesenundTicketsdurchsuchen)
-2.  [Suchfunktion des IPPF
-    benutzen](errors.html#SuchfunktiondesIPPFbenutzen)
+    durchsuchen](errors#FAQslesenundTicketsdurchsuchen)
+2.  [Suchfunktion des IPPF benutzen](errors#SuchfunktiondesIPPFbenutzen)
 3.  [Einen neuen Thread im IPPF
-    eröffnen](errors.html#EinenneuenThreadimIPPFeröffnen)
+    eröffnen](errors#EinenneuenThreadimIPPFeröffnen)
 
 </div>
 
@@ -31,7 +30,7 @@ FAQ's lesen und Tickets durchsuchen
 -----------------------------------
 
 Als erstes durchstöbert ihr die bekannten Fehlermeldungen auf der
-<a href="../../../../FAQ.html#BeimErstellentritteinFehleraufwasnun" class="wiki">FAQ-Seite</a>
+<a href="../../../../FAQ#BeimErstellentritteinFehleraufwasnun" class="wiki">FAQ-Seite</a>
 und durchsucht die offenen
 <a href="/report/9" class="report">Tickets</a>.
 
@@ -53,11 +52,11 @@ werden:
 <a href="http://www.ip-phone-forum.de/newthread.php?do=newthread&amp;f=525" class="ext-link"><span class="icon">​</span>IP-Phone-Forum</a>
 den Thread aufmachen.\
 2.) Die Konfigurationsdatei
-<a href="../../../../FAQ.html#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">.config</a>
+<a href="../../../../FAQ#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">.config</a>
 aus dem Freetz-Linux herunterladen und an das Posting anhängen.
-<a href="../../../../FAQ.html#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">Wo und Wie</a>
+<a href="../../../../FAQ#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">Wo und Wie</a>
 man diese Datei findet, steht auch in den
-<a href="../../../../FAQ.html#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">FAQ's</a>.\
+<a href="../../../../FAQ#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">FAQ's</a>.\
 3.) Folgendes sollte in deinem Posting enthalten sein:\
 
 > a.) Bezeichnung der FritzBox (z.B. 7170)\
@@ -77,7 +76,7 @@ verfahren.\
 Hinweis: Wenn möglich bitte keine Screenshots posten.\
 
 **Wichtig:** Auf jeden Fall musst du die
-<a href="../../../../FAQ.html#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">.config</a>
+<a href="../../../../FAQ#Wofindeichdieseber%C3%BChmte.config-Datei" class="wiki">.config</a>
 an den neuen Thread anhängen.
 
 </div>

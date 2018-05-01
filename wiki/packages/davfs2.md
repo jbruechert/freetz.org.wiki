@@ -8,17 +8,15 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Einführung](davfs2.html#Einführung)
-    1.  [Was ist WebDAV?](davfs2.html#WasistWebDAV)
-    2.  [Was ist davfs2?](davfs2.html#Wasistdavfs2)
-    3.  [Anwendungen](davfs2.html#Anwendungen)
-2.  [Paket in die Firmware
-    einbauen](davfs2.html#PaketindieFirmwareeinbauen)
+1.  [Einführung](davfs2#Einführung)
+    1.  [Was ist WebDAV?](davfs2#WasistWebDAV)
+    2.  [Was ist davfs2?](davfs2#Wasistdavfs2)
+    3.  [Anwendungen](davfs2#Anwendungen)
+2.  [Paket in die Firmware einbauen](davfs2#PaketindieFirmwareeinbauen)
     1.  [Verschlüsselung mit
-        Zertifikaten](davfs2.html#VerschlüsselungmitZertifikaten)
-    2.  [Einstellungen/ Optionen](davfs2.html#EinstellungenOptionen)
-3.  [Weiterführende Threads im
-    IPPF](davfs2.html#WeiterführendeThreadsimIPPF)
+        Zertifikaten](davfs2#VerschlüsselungmitZertifikaten)
+    2.  [Einstellungen/ Optionen](davfs2#EinstellungenOptionen)
+3.  [Weiterführende Threads im IPPF](davfs2#WeiterführendeThreadsimIPPF)
 
 </div>
 

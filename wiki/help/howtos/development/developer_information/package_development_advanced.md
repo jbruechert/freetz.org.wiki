@@ -190,7 +190,7 @@ $(PKG)_BINARIES := $(strip $(foreach binary,$($(PKG)_BINARIES_ALL),$(if $(FREETZ
 is probably the most complex one in the whole makefile. It defines a
 variable containing the names of all binaries selected in menuconfig.
 This is done by iterating
-(<a href="http://www.gnu.org/software/make/manual/make.html#Foreach-Function" class="ext-link"><span class="icon">​</span>foreach</a>
+(<a href="http://www.gnu.org/software/make/manual/make#Foreach-Function" class="ext-link"><span class="icon">​</span>foreach</a>
 function) over the names of all binaries (`$($(PKG)_BINARIES_ALL)`) and
 evaluating the variable with dynamically constructed name
 `FREETZ_PACKAGE_$(PKG)_$(shell echo $(binary) | tr [a-z] [A-Z])`. The
@@ -212,7 +212,7 @@ done
 ```
 
 The outter
-<a href="http://www.gnu.org/software/make/manual/make.html#Text-Functions" class="ext-link"><span class="icon">​</span>strip</a>
+<a href="http://www.gnu.org/software/make/manual/make#Text-Functions" class="ext-link"><span class="icon">​</span>strip</a>
 function ensures that \$(PKG)\_BINARIES remains empty if no binary at
 all is selected in menuconfig (the foreach function always adds spaces
 in between regardless of whether
@@ -233,13 +233,13 @@ $(PKG)_BINARIES_TARGET_DIR := $($(PKG)_BINARIES:%=$($(PKG)_DEST_DIR)/usr/sbin/%)
 
 are absolutely identical in the sense of makefile techniques used. They
 both use a shorthand for the make
-<a href="http://www.gnu.org/software/make/manual/make.html#Text-Functions" class="ext-link"><span class="icon">​</span>patsubst</a>
+<a href="http://www.gnu.org/software/make/manual/make#Text-Functions" class="ext-link"><span class="icon">​</span>patsubst</a>
 function. Each word in the list defined by `$(PKG)_BINARIES` variable
 matching the `'%'`-pattern is replaced with `$($(PKG)_DIR)/%`. I.e.
 provided `$(PKG)_BINARIES` is equal to `'dosfsck mkdosfs'`,
 `$(PKG)_BINARIES_BUILD_DIR` would be equal to
 `'$($(PKG)_DIR)/dosfsck $($(PKG)_DIR)/mkdosfs'` (see
-<a href="http://www.gnu.org/software/make/manual/make.html#Text-Functions" class="ext-link"><span class="icon">​</span>this</a>
+<a href="http://www.gnu.org/software/make/manual/make#Text-Functions" class="ext-link"><span class="icon">​</span>this</a>
 page for the explanations of what `'%'`-sign means when used in
 **pattern** and what it means when used in **replacement**). Both lines
 could also be written this way:
@@ -282,7 +282,7 @@ $($(PKG)_BINARIES_TARGET_DIR): $($(PKG)_DEST_DIR)/usr/sbin/%: $($(PKG)_DIR)/%
 ```
 
 It defines the so called
-<a href="http://www.gnu.org/software/make/manual/make.html#Static-Pattern" class="ext-link"><span class="icon">​</span>static pattern rule</a>,
+<a href="http://www.gnu.org/software/make/manual/make#Static-Pattern" class="ext-link"><span class="icon">​</span>static pattern rule</a>,
 a rule which specifies multiple targets and constructs the prerequisite
 names for each target based on the target name. These two lines are
 \_absolutely\_ equivalent to the following ones from the 1st example,

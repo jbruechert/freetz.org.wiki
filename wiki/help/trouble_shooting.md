@@ -8,11 +8,11 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Troubleshooting](trouble_shooting.html#Troubleshooting)
+1.  [Troubleshooting](trouble_shooting#Troubleshooting)
     1.  [Troubleshooting
-        .config](trouble_shooting.html#Troubleshooting.config)
+        .config](trouble_shooting#Troubleshooting.config)
     2.  [Troubleshooting
-        Build-Abbruch](trouble_shooting.html#TroubleshootingBuild-Abbruch)
+        Build-Abbruch](trouble_shooting#TroubleshootingBuild-Abbruch)
 
 </div>
 
@@ -55,7 +55,7 @@ $ make                   <--- Versuchen problematische Software von Anfang neu z
 ```
 
 Bei Nichterfolg können
-<a href="../WikiStart.html#WikiForumundIRC" class="wiki">Wiki, Forum und IRC</a>
+<a href="../WikiStart#WikiForumundIRC" class="wiki">Wiki, Forum und IRC</a>
 genutzt werden, um das Problem weiter zu behandeln.
 
 </div>

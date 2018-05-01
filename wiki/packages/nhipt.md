@@ -8,22 +8,21 @@
 
 #### Inhaltsverzeichnis
 
-1.  [MOTIVATION](nhipt.html#MOTIVATION)
-2.  [VORAUSSETZUNGEN:](nhipt.html#VORAUSSETZUNGEN:)
-3.  [ES STEHEN 3 PAKETE ZUR
-    AUSWAHL:](nhipt.html#ESSTEHEN3PAKETEZURAUSWAHL:)
-    1.  [nhipt.cgi.(version).tar.gz](nhipt.html#nhipt.cgi.version.tar.gz)
-    2.  [ipt.(version).tar.gz](nhipt.html#ipt.version.tar.gz)
-    3.  [Über *make menuconfig*](nhipt.html#Übermakemenuconfig)
-4.  [ARBEITSWEISE:](nhipt.html#ARBEITSWEISE:)
-    1.  [Tipps & Literatur:](nhipt.html#TippsLiteratur:)
-    2.  [Bootprozess](nhipt.html#Bootprozess)
-    3.  [Konfigurationsdatei](nhipt.html#Konfigurationsdatei)
-    4.  [Dateien im freetz Paket](nhipt.html#DateienimfreetzPaket)
-5.  [GUT GEMEINTE RATSCHLÄGE:](nhipt.html#GUTGEMEINTERATSCHLÄGE:)
-6.  [DOWNLOAD](nhipt.html#DOWNLOAD)
-7.  [BEKANNTE PROBLEME](nhipt.html#BEKANNTEPROBLEME)
-8.  [SCREENSHOTS](nhipt.html#SCREENSHOTS)
+1.  [MOTIVATION](nhipt#MOTIVATION)
+2.  [VORAUSSETZUNGEN:](nhipt#VORAUSSETZUNGEN:)
+3.  [ES STEHEN 3 PAKETE ZUR AUSWAHL:](nhipt#ESSTEHEN3PAKETEZURAUSWAHL:)
+    1.  [nhipt.cgi.(version).tar.gz](nhipt#nhipt.cgi.version.tar.gz)
+    2.  [ipt.(version).tar.gz](nhipt#ipt.version.tar.gz)
+    3.  [Über *make menuconfig*](nhipt#Übermakemenuconfig)
+4.  [ARBEITSWEISE:](nhipt#ARBEITSWEISE:)
+    1.  [Tipps & Literatur:](nhipt#TippsLiteratur:)
+    2.  [Bootprozess](nhipt#Bootprozess)
+    3.  [Konfigurationsdatei](nhipt#Konfigurationsdatei)
+    4.  [Dateien im freetz Paket](nhipt#DateienimfreetzPaket)
+5.  [GUT GEMEINTE RATSCHLÄGE:](nhipt#GUTGEMEINTERATSCHLÄGE:)
+6.  [DOWNLOAD](nhipt#DOWNLOAD)
+7.  [BEKANNTE PROBLEME](nhipt#BEKANNTEPROBLEME)
+8.  [SCREENSHOTS](nhipt#SCREENSHOTS)
 
 </div>
 

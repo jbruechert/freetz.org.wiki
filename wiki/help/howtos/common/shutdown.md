@@ -8,19 +8,19 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Voraussetzungen](shutdown.html#Voraussetzungen)
-2.  [Konfiguration der Fritzbox](shutdown.html#KonfigurationderFritzbox)
-    1.  [Keys erzeugen](shutdown.html#Keyserzeugen)
+1.  [Voraussetzungen](shutdown#Voraussetzungen)
+2.  [Konfiguration der Fritzbox](shutdown#KonfigurationderFritzbox)
+    1.  [Keys erzeugen](shutdown#Keyserzeugen)
     2.  [Konfiguration der Fritzbox für herunterzufahrenden
-        Linux-Rechner](shutdown.html#KonfigurationderFritzboxfürherunterzufahrendenLinux-Rechner)
+        Linux-Rechner](shutdown#KonfigurationderFritzboxfürherunterzufahrendenLinux-Rechner)
     3.  [Konfiguration der Fritzbox für herunterzufahrenden
-        Windows-Rechner](shutdown.html#KonfigurationderFritzboxfürherunterzufahrendenWindows-Rechner)
+        Windows-Rechner](shutdown#KonfigurationderFritzboxfürherunterzufahrendenWindows-Rechner)
 3.  [Konfiguration des herunterzufahrenden
-    Linux-Rechners](shutdown.html#KonfigurationdesherunterzufahrendenLinux-Rechners)
+    Linux-Rechners](shutdown#KonfigurationdesherunterzufahrendenLinux-Rechners)
 4.  [Konfiguration des herunterzufahrenden Windows-Rechners (getestet
     unter
-    …](shutdown.html#KonfigurationdesherunterzufahrendenWindows-RechnersgetestetunterWindowsXP)
-5.  [Bemerkungen](shutdown.html#Bemerkungen)
+    …](shutdown#KonfigurationdesherunterzufahrendenWindows-RechnersgetestetunterWindowsXP)
+5.  [Bemerkungen](shutdown#Bemerkungen)
 
 </div>
 

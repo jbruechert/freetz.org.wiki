@@ -20,7 +20,7 @@ can be adapted to individual needs. With Freetz, functionality can be:
     Sometimes, functionality exists but in it's original form it can't
     be configured or there are limits on what can be configured. (e.g.
     the integrated firewall). In this case, the
-    <a href="packages.html#CGI-Erweiterungen" class="wiki">list of enhancements</a>
+    <a href="packages#CGI-Erweiterungen" class="wiki">list of enhancements</a>
     gives an overview of the possibilities.
 -   **removed.**\
     This can be useful when a particular feature isn't needed or when
@@ -55,7 +55,7 @@ You will need:
     <a href="http://www.ip-phone-forum.de/showthread.php?t=194433" class="ext-link"><span class="icon">​</span>Freetz-Linux</a>).
 -   The Linux installation may need some additional packages to be
     installed. See
-    <a href="help/howtos/common/install.html#Linux" class="wiki">einige Werkzeuge</a>
+    <a href="help/howtos/common/install#Linux" class="wiki">einige Werkzeuge</a>
 -   <a href="Download.html" class="wiki">download</a> the current
     release of Freetz.
 

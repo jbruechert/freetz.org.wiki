@@ -8,9 +8,9 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Version](vtund.html#Version)
-2.  [Konfigurationsanleitung](vtund.html#Konfigurationsanleitung)
-    1.  [Portweiterleitung](vtund.html#Portweiterleitung)
+1.  [Version](vtund#Version)
+2.  [Konfigurationsanleitung](vtund#Konfigurationsanleitung)
+    1.  [Portweiterleitung](vtund#Portweiterleitung)
 
 </div>
 
@@ -34,7 +34,7 @@ Momentan ist die Version 3.0.2 enthalten. Es kann im menuconfig
 
 -   Komprimierung per LZO2 oder Deflate (zlib)
 -   Verschlüsselung per SSL (Achtung,
-    <a href="../FAQ.html#NachdemFlashenistdieBoxnichtmehrerreichbarundoderrebootetständig" class="wiki">Hinweise zur SSL Bibliothek beachten</a>)\
+    <a href="../FAQ#NachdemFlashenistdieBoxnichtmehrerreichbarundoderrebootetständig" class="wiki">Hinweise zur SSL Bibliothek beachten</a>)\
     ^Es\ besteht\ die\ Möglichkeit,\ VTUN\ statisch\ zu\ bauen,\ um\ mögliche\ Probleme\ damit\ zu\ vermeiden^
 -   Flusssteuerung ("Traffic-Shaping")
 
@@ -54,8 +54,8 @@ Auf der Seite von VTUN findet man auch ein paar
 Soll die Box als Server dienen und die Verbindung auf die Box über das
 Internet aufgebaut werden, so muss dafür eine "Portweiterleitung"
 eingerichet werden. Ausführlich wird das Thema z.B. beim Paket
-<a href="openvpn.html#Portweiterleitung" class="wiki">OpenVPN</a>
-behandelt, als Freetz Nutzer bietet sich dafür das Paket
+<a href="openvpn#Portweiterleitung" class="wiki">OpenVPN</a> behandelt,
+als Freetz Nutzer bietet sich dafür das Paket
 <a href="avm-firewall.html" class="wiki">AVM Firewall</a> an
 
 </div>

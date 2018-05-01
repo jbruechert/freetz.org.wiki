@@ -8,27 +8,27 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Grundbegriffe](dropbear.html#Grundbegriffe)
-2.  [Web-Config](dropbear.html#Web-Config)
+1.  [Grundbegriffe](dropbear#Grundbegriffe)
+2.  [Web-Config](dropbear#Web-Config)
 3.  [SSH-Zugang mit Passwort (Password-based
-    Authentication)](dropbear.html#SSH-ZugangmitPasswortPassword-basedAuthentication)
-    1.  [Zugang mit OpenSSH](dropbear.html#ZugangmitOpenSSH)
-    2.  [Zugang mit Putty](dropbear.html#ZugangmitPutty)
+    Authentication)](dropbear#SSH-ZugangmitPasswortPassword-basedAuthentication)
+    1.  [Zugang mit OpenSSH](dropbear#ZugangmitOpenSSH)
+    2.  [Zugang mit Putty](dropbear#ZugangmitPutty)
 4.  [SSH-Zugang ohne Passwort (Public Key
-    Authentication)](dropbear.html#SSH-ZugangohnePasswortPublicKeyAuthentication)
-    1.  [Zugang mit OpenSSH](dropbear.html#ZugangmitOpenSSH1)
-    2.  [Zugang mit Putty](dropbear.html#ZugangmitPutty1)
+    Authentication)](dropbear#SSH-ZugangohnePasswortPublicKeyAuthentication)
+    1.  [Zugang mit OpenSSH](dropbear#ZugangmitOpenSSH1)
+    2.  [Zugang mit Putty](dropbear#ZugangmitPutty1)
 5.  [Zugang zur Fritzbox von
-    außerhalb](dropbear.html#ZugangzurFritzboxvonaußerhalb)
+    außerhalb](dropbear#ZugangzurFritzboxvonaußerhalb)
 6.  [Zugang zum Webinterface der Fritzbox oder anderen Diensten im
     Heimnetz von
-    …](dropbear.html#ZugangzumWebinterfacederFritzboxoderanderenDienstenimHeimnetzvonaußerhalbz.B.hintereinemProxy)
+    …](dropbear#ZugangzumWebinterfacederFritzboxoderanderenDienstenimHeimnetzvonaußerhalbz.B.hintereinemProxy)
 7.  [Zugang zu anderen Rechnern mit der
-    Fritzbox](dropbear.html#ZugangzuanderenRechnernmitderFritzbox)
-8.  [mögliche Anwendung von ssh](dropbear.html#möglicheAnwendungvonssh)
-9.  [mögliche Probleme](dropbear.html#möglicheProbleme)
+    Fritzbox](dropbear#ZugangzuanderenRechnernmitderFritzbox)
+8.  [mögliche Anwendung von ssh](dropbear#möglicheAnwendungvonssh)
+9.  [mögliche Probleme](dropbear#möglicheProbleme)
 10. [Verbindungsaufbau
-    beschleunigen](dropbear.html#Verbindungsaufbaubeschleunigen)
+    beschleunigen](dropbear#Verbindungsaufbaubeschleunigen)
 
 </div>
 

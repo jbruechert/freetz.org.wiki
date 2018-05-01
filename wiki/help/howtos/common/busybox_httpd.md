@@ -9,100 +9,93 @@
 #### Howtos: Allgemeines
 
 1.  [Rechner im Netz
-    herunterfahren](shutdown.html#RechnerimNetzherunterfahren)
-    1.  [Voraussetzungen](shutdown.html#Voraussetzungen)
-    2.  [Konfiguration der
-        Fritzbox](shutdown.html#KonfigurationderFritzbox)
+    herunterfahren](shutdown#RechnerimNetzherunterfahren)
+    1.  [Voraussetzungen](shutdown#Voraussetzungen)
+    2.  [Konfiguration der Fritzbox](shutdown#KonfigurationderFritzbox)
     3.  [Konfiguration des herunterzufahrenden
-        Linux-Rechners](shutdown.html#KonfigurationdesherunterzufahrendenLinux-Rechners)
+        Linux-Rechners](shutdown#KonfigurationdesherunterzufahrendenLinux-Rechners)
     4.  [Konfiguration des herunterzufahrenden Windows-Rechners
         (getestet unter
-        …](shutdown.html#KonfigurationdesherunterzufahrendenWindows-RechnersgetestetunterWindowsXP)
-    5.  [Bemerkungen](shutdown.html#Bemerkungen)
-2.  [Sonstige Infos für
-    Newbie's](newbie/other.html#SonstigeInfosfürNewbies)
+        …](shutdown#KonfigurationdesherunterzufahrendenWindows-RechnersgetestetunterWindowsXP)
+    5.  [Bemerkungen](shutdown#Bemerkungen)
+2.  [Sonstige Infos für Newbie's](newbie/other#SonstigeInfosfürNewbies)
     1.  [Wie könnte mein nächstes Image
-        aussehen:](newbie/other.html#WiekönntemeinnächstesImageaussehen:)
-    2.  [Sonstige Fragen](newbie/other.html#SonstigeFragen)
+        aussehen:](newbie/other#WiekönntemeinnächstesImageaussehen:)
+    2.  [Sonstige Fragen](newbie/other#SonstigeFragen)
     3.  [Linux-Befehle (Zielgruppe
-        Newbies)](newbie/other.html#Linux-BefehleZielgruppeNewbies)
+        Newbies)](newbie/other#Linux-BefehleZielgruppeNewbies)
 3.  [Was mache ich, wenn sich meine Box nicht Freetzen
-    lässt](newbie/errors.html#WasmacheichwennsichmeineBoxnichtFreetzenlässt)
+    lässt](newbie/errors#WasmacheichwennsichmeineBoxnichtFreetzenlässt)
     1.  [FAQ's lesen und Tickets
-        durchsuchen](newbie/errors.html#FAQslesenundTicketsdurchsuchen)
+        durchsuchen](newbie/errors#FAQslesenundTicketsdurchsuchen)
     2.  [Suchfunktion des IPPF
-        benutzen](newbie/errors.html#SuchfunktiondesIPPFbenutzen)
+        benutzen](newbie/errors#SuchfunktiondesIPPFbenutzen)
     3.  [Einen neuen Thread im IPPF
-        eröffnen](newbie/errors.html#EinenneuenThreadimIPPFeröffnen)
+        eröffnen](newbie/errors#EinenneuenThreadimIPPFeröffnen)
 4.  [Wie baue ich meinen ersten trunk
-    ?](first_trunk.html#Wiebaueichmeinenerstentrunk)
+    ?](first_trunk#Wiebaueichmeinenerstentrunk)
     1.  [Beschreibung für ein Trunk-Image inkl. Samba und
-        VSFTP](first_trunk.html#BeschreibungfüreinTrunk-Imageinkl.SambaundVSFTP)
-    2.  [Trunk-Image bauen](first_trunk.html#Trunk-Imagebauen)
+        VSFTP](first_trunk#BeschreibungfüreinTrunk-Imageinkl.SambaundVSFTP)
+    2.  [Trunk-Image bauen](first_trunk#Trunk-Imagebauen)
     3.  [Image für einen Speedport
-        bauen](first_trunk.html#ImagefüreinenSpeedportbauen)
-5.  [Wake on Lan (WoL) mit der
-    Fritzbox](wol.html#WakeonLanWoLmitderFritzbox)
+        bauen](first_trunk#ImagefüreinenSpeedportbauen)
+5.  [Wake on Lan (WoL) mit der Fritzbox](wol#WakeonLanWoLmitderFritzbox)
     1.  [Möglichkeiten der Nutzung von
-        WoL](wol.html#MöglichkeitenderNutzungvonWoL)
-    2.  [Callmonitor](wol.html#Callmonitor)
-    3.  [Shellscripte](wol.html#Shellscripte)
-6.  [Swap-File anlegen](create_swap.html#Swap-Fileanlegen)
+        WoL](wol#MöglichkeitenderNutzungvonWoL)
+    2.  [Callmonitor](wol#Callmonitor)
+    3.  [Shellscripte](wol#Shellscripte)
+6.  [Swap-File anlegen](create_swap#Swap-Fileanlegen)
     1.  [Was ist ein Swap-File, und wofür brauche ich
-        es?](create_swap.html#WasisteinSwap-Fileundwofürbraucheiches)
-    2.  [Wie lege ich es an?](create_swap.html#Wielegeichesan)
-7.  [Installation](install.html#Installation)
+        es?](create_swap#WasisteinSwap-Fileundwofürbraucheiches)
+    2.  [Wie lege ich es an?](create_swap#Wielegeichesan)
+7.  [Installation](install#Installation)
     1.  [Virtuelles Linux: Freetz-Linux für
-        VMware-Player](install.html#VirtuellesLinux:Freetz-LinuxfürVMware-Player)
-    2.  [Vorbereitung](install.html#Vorbereitung)
-    3.  [Durchführung mit Windows
-        OS](install.html#DurchführungmitWindowsOS)
-    4.  [Durchführung mit Linux OS](install.html#DurchführungmitLinuxOS)
+        VMware-Player](install#VirtuellesLinux:Freetz-LinuxfürVMware-Player)
+    2.  [Vorbereitung](install#Vorbereitung)
+    3.  [Durchführung mit Windows OS](install#DurchführungmitWindowsOS)
+    4.  [Durchführung mit Linux OS](install#DurchführungmitLinuxOS)
     5.  [coLinux / andLinux /
-        speedLinux](install.html#coLinuxandLinuxspeedLinux)
-    6.  [Cygwin](install.html#Cygwin)
-    7.  [Mac OS X](install.html#MacOSX)
-8.  [Aktualisierung](install.html#Aktualisierung)
-9.  [Fehlerbehebung](install.html#Fehlerbehebung)
+        speedLinux](install#coLinuxandLinuxspeedLinux)
+    6.  [Cygwin](install#Cygwin)
+    7.  [Mac OS X](install#MacOSX)
+8.  [Aktualisierung](install#Aktualisierung)
+9.  [Fehlerbehebung](install#Fehlerbehebung)
 10. [Manuelles einspielen des
-    Images](install.html#ManuelleseinspielendesImages)
-11. [Weiterführende Links](install.html#WeiterführendeLinks)
-12. [Erste Schritte mit Freetz](newbie.html#ErsteSchrittemitFreetz)
-    1.  [Fragen im Vorfeld](newbie.html#FragenimVorfeld)
+    Images](install#ManuelleseinspielendesImages)
+11. [Weiterführende Links](install#WeiterführendeLinks)
+12. [Erste Schritte mit Freetz](newbie#ErsteSchrittemitFreetz)
+    1.  [Fragen im Vorfeld](newbie#FragenimVorfeld)
     2.  [Wie muß ich meinen PC einstellen damit ich ein Image bauen
-        kann?](newbie.html#WiemußichmeinenPCeinstellendamiticheinImagebauenkann)
+        kann?](newbie#WiemußichmeinenPCeinstellendamiticheinImagebauenkann)
     3.  [Wie baue ich mein erstes eigenes Image
-        (Minimal-Image)](newbie.html#WiebaueichmeinersteseigenesImageMinimal-Image)
-    4.  [Der Flashvorgang](newbie.html#DerFlashvorgang)
-    5.  [Weiterführende Links](newbie.html#WeiterführendeLinks)
-13. [External](external.html#External)
-14. [Konfiguration](external.html#Konfiguration)
-15. [Auswahl](external.html#Auswahl)
-16. [Installation](external.html#Installation)
+        (Minimal-Image)](newbie#WiebaueichmeinersteseigenesImageMinimal-Image)
+    4.  [Der Flashvorgang](newbie#DerFlashvorgang)
+    5.  [Weiterführende Links](newbie#WeiterführendeLinks)
+13. [External](external#External)
+14. [Konfiguration](external#Konfiguration)
+15. [Auswahl](external#Auswahl)
+16. [Installation](external#Installation)
 17. [Automatisches starten/stoppen von
-    Diensten](external.html#AutomatischesstartenstoppenvonDiensten)
+    Diensten](external#AutomatischesstartenstoppenvonDiensten)
 18. [Firmware-build-Prozess und
-    Update](external.html#Firmware-build-ProzessundUpdate)
+    Update](external#Firmware-build-ProzessundUpdate)
 19. [Benutzer dauerhaft in der passwd
-    speichern](user.html#Benutzerdauerhaftinderpasswdspeichern)
-    1.  [Beschreibung
-        (Freetz-1.2.x)](user.html#BeschreibungFreetz-1.2.x)
-    2.  [Beschreibung
-        (Freetz-1.1.x)](user.html#BeschreibungFreetz-1.1.x)
+    speichern](user#Benutzerdauerhaftinderpasswdspeichern)
+    1.  [Beschreibung (Freetz-1.2.x)](user#BeschreibungFreetz-1.2.x)
+    2.  [Beschreibung (Freetz-1.1.x)](user#BeschreibungFreetz-1.1.x)
 20. [Kleiner Webserver mit
-    BusyBox](busybox_httpd.html#KleinerWebservermitBusyBox)
-    1.  [Weiterführende Links](busybox_httpd.html#WeiterführendeLinks)
-21. [Konfiguration](install/menuconfig.html#Konfiguration)
-    1.  [General](install/menuconfig.html#General)
-    2.  [Brandings](install/menuconfig.html#Brandings)
-    3.  [Mod](install/menuconfig.html#Mod)
-22. [Freetz Linux](freetz_linux.html#FreetzLinux)
+    BusyBox](busybox_httpd#KleinerWebservermitBusyBox)
+    1.  [Weiterführende Links](busybox_httpd#WeiterführendeLinks)
+21. [Konfiguration](install/menuconfig#Konfiguration)
+    1.  [General](install/menuconfig#General)
+    2.  [Brandings](install/menuconfig#Brandings)
+    3.  [Mod](install/menuconfig#Mod)
+22. [Freetz Linux](freetz_linux#FreetzLinux)
     1.  [Freetz Linux unter
-        VirtualBox](freetz_linux.html#FreetzLinuxunterVirtualBox)
-    2.  [Freetz Linux unter
-        VMWare](freetz_linux.html#FreetzLinuxunterVMWare)
+        VirtualBox](freetz_linux#FreetzLinuxunterVirtualBox)
+    2.  [Freetz Linux unter VMWare](freetz_linux#FreetzLinuxunterVMWare)
     3.  [Freetz Linux unter Virtual
-        PC](freetz_linux.html#FreetzLinuxunterVirtualPC)
+        PC](freetz_linux#FreetzLinuxunterVirtualPC)
 
 </div>
 

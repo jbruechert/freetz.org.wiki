@@ -9,12 +9,12 @@
 #### Inhaltsverzeichnis
 
 1.  [Möglichkeiten der Nutzung von
-    WoL](wol.html#MöglichkeitenderNutzungvonWoL)
-2.  [Callmonitor](wol.html#Callmonitor)
-3.  [Shellscripte](wol.html#Shellscripte)
-    1.  [Wake on LAN-Skript](wol.html#WakeonLAN-Skript)
+    WoL](wol#MöglichkeitenderNutzungvonWoL)
+2.  [Callmonitor](wol#Callmonitor)
+3.  [Shellscripte](wol#Shellscripte)
+    1.  [Wake on LAN-Skript](wol#WakeonLAN-Skript)
     2.  [Wake on LAN automatisieren (über
-        SSH)](wol.html#WakeonLANautomatisierenüberSSH)
+        SSH)](wol#WakeonLANautomatisierenüberSSH)
 
 </div>
 
@@ -78,15 +78,15 @@ werden.
 
 Um per Doppelklick oder durch einfaches Ausführen eines Skriptes einen
 PC aufzuwecken, kann das unter
-<a href="wol.html#WakeonLAN-Skript%7C" class="wiki">Wake on LAN-Skript</a>
+<a href="wol#WakeonLAN-Skript%7C" class="wiki">Wake on LAN-Skript</a>
 erwähnte Skript über eine
 <a href="../../../packages/dropbear.html" class="wiki">SSH</a>-Verbindung
 ausgeführt werden. Hier eine kurze Anleitung zur "vollständigen
 Automation" für Wake-On-Lan:
 
--   <a href="wol.html#WakeonLAN-Skript" class="wiki">Wake on LAN-Skript einrichten</a>
--   <a href="../../../packages/dropbear.html#SSH-ZugangohnePasswortHost-basedAuthentication" class="wiki">SSH-Zugang ohne Passwort einrichten</a>
--   <a href="../../../packages/dropbear.html#möglicheAnwendungvonssh" class="wiki">Wake on LAN-Skript ausführen</a>:
+-   <a href="wol#WakeonLAN-Skript" class="wiki">Wake on LAN-Skript einrichten</a>
+-   <a href="../../../packages/dropbear#SSH-ZugangohnePasswortHost-basedAuthentication" class="wiki">SSH-Zugang ohne Passwort einrichten</a>
+-   <a href="../../../packages/dropbear#möglicheAnwendungvonssh" class="wiki">Wake on LAN-Skript ausführen</a>:
     `ssh -i <identityfile> root@fritz.box './wakeup <hostname>'`
 
 Kommentar: Sollte dieses Wake on LAN-Skript nicht in eines der Packages?

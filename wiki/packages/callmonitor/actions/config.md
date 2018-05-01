@@ -8,13 +8,13 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Portforwarding](config.html#Portforwarding)
-2.  [WLAN](config.html#WLAN)
-3.  [DECT](config.html#DECT)
-4.  [SIP](config.html#SIP)
-5.  [Rufumleitung](config.html#Rufumleitung)
+1.  [Portforwarding](config#Portforwarding)
+2.  [WLAN](config#WLAN)
+3.  [DECT](config#DECT)
+4.  [SIP](config#SIP)
+5.  [Rufumleitung](config#Rufumleitung)
 6.  [Abfragen von
-    Konfigurationswerten](config.html#AbfragenvonKonfigurationswerten)
+    Konfigurationswerten](config#AbfragenvonKonfigurationswerten)
 
 </div>
 

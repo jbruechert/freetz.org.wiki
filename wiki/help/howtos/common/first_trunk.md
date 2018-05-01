@@ -10,22 +10,21 @@ Wie baue ich meinen ersten trunk ?
 #### Inhaltsverzeichnis
 
 1.  [Beschreibung für ein Trunk-Image inkl. Samba und
-    VSFTP](first_trunk.html#BeschreibungfüreinTrunk-Imageinkl.SambaundVSFTP)
-2.  [Trunk-Image bauen](first_trunk.html#Trunk-Imagebauen)
-    1.  [Samba einrichten](first_trunk.html#Sambaeinrichten)
+    VSFTP](first_trunk#BeschreibungfüreinTrunk-Imageinkl.SambaundVSFTP)
+2.  [Trunk-Image bauen](first_trunk#Trunk-Imagebauen)
+    1.  [Samba einrichten](first_trunk#Sambaeinrichten)
     2.  [FTP-Freigaben einrichten
-        (Freetz-Trunk)](first_trunk.html#FTP-FreigabeneinrichtenFreetz-Trunk)
-    3.  [Einrichten von
-        Benutzern](first_trunk.html#EinrichtenvonBenutzern)
+        (Freetz-Trunk)](first_trunk#FTP-FreigabeneinrichtenFreetz-Trunk)
+    3.  [Einrichten von Benutzern](first_trunk#EinrichtenvonBenutzern)
     4.  [Rechtevergabe für
-        FTP-User](first_trunk.html#RechtevergabefürFTP-User)
+        FTP-User](first_trunk#RechtevergabefürFTP-User)
 3.  [Image für einen Speedport
-    bauen](first_trunk.html#ImagefüreinenSpeedportbauen)
+    bauen](first_trunk#ImagefüreinenSpeedportbauen)
     1.  [Welche Speedports lassen sich mit Freetz
-        modifizieren?](first_trunk.html#WelcheSpeedportslassensichmitFreetzmodifizieren)
-    2.  [Umbau eines W701V](first_trunk.html#UmbaueinesW701V)
-    3.  [Umbau eines W501V](first_trunk.html#UmbaueinesW501V)
-    4.  [Umbau eines W920V](first_trunk.html#UmbaueinesW920V)
+        modifizieren?](first_trunk#WelcheSpeedportslassensichmitFreetzmodifizieren)
+    2.  [Umbau eines W701V](first_trunk#UmbaueinesW701V)
+    3.  [Umbau eines W501V](first_trunk#UmbaueinesW501V)
+    4.  [Umbau eines W920V](first_trunk#UmbaueinesW920V)
 
 \
 Beschreibung für ein Trunk-Image inkl. Samba und VSFTP
@@ -43,7 +42,7 @@ Sourcen auschecken** mit den Schritten aus dem
 <a href="newbie.html" class="wiki">Newbie-Tutorial</a> überein. Deshalb
 steigt diese Anleitung erst an dieser Stelle ein. Falls ihr euch
 unsicher seid, dann geht das Tutorial nochmal bis zu
-<a href="newbie.html#FreetzSourcenauschecken" class="wiki">dieser Stelle</a>
+<a href="newbie#FreetzSourcenauschecken" class="wiki">dieser Stelle</a>
 durch.
 
 Der Befehl zum Auschecken sieht nun etwas anders aus. Folgender Befehl
@@ -292,7 +291,7 @@ Anzeigen kann man die Datei mit dem Befehl **cat /var/tmp/passwd**.\
 Anzeigen und Ändern ist auch möglich über die
 <a href="../../../packages/rudi-shell.html" class="wiki">Rudi-Shell</a>
 von Freetz. Diese ist nur verfügbar, wenn die
-<a href="../../../FAQ.html#KonfigurationinderaktuellenSicherheitsstufenichtverf%C3%BCgbar" class="wiki">Sicherheitsstufe</a>
+<a href="../../../FAQ#KonfigurationinderaktuellenSicherheitsstufenichtverf%C3%BCgbar" class="wiki">Sicherheitsstufe</a>
 auf 0 gesetzt ist.\
 Wenn alles Richtig gelaufen ist, sollte folgendes in der passwd stehen:
 
@@ -365,10 +364,10 @@ Dieses funktioniert sehr gut und ist einfach in der Bedienung.
 
 ### Welche Speedports lassen sich mit Freetz modifizieren?
 
--   <a href="first_trunk.html#UmbaueinesW501V" class="wiki">W501V</a>
--   <a href="first_trunk.html#UmbaueinesW701V" class="wiki">W701V</a>
--   <a href="first_trunk.html#UmbaueinesW701V" class="wiki">W900V</a>
--   <a href="first_trunk.html#UmbaueinesW920V" class="wiki">W920V</a>
+-   <a href="first_trunk#UmbaueinesW501V" class="wiki">W501V</a>
+-   <a href="first_trunk#UmbaueinesW701V" class="wiki">W701V</a>
+-   <a href="first_trunk#UmbaueinesW701V" class="wiki">W900V</a>
+-   <a href="first_trunk#UmbaueinesW920V" class="wiki">W920V</a>
 
 ### Umbau eines W701V
 

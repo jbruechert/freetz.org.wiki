@@ -18,26 +18,24 @@ This style guide is based on
 
 #### Table of contents
 
-1.  [Shell Language](shell_coding_conventions.html#ShellLanguage)
-2.  [Basic Format](shell_coding_conventions.html#BasicFormat)
-3.  [If, For, and While](shell_coding_conventions.html#IfForandWhile)
-4.  [Test Built-in](shell_coding_conventions.html#TestBuilt-in)
+1.  [Shell Language](shell_coding_conventions#ShellLanguage)
+2.  [Basic Format](shell_coding_conventions#BasicFormat)
+3.  [If, For, and While](shell_coding_conventions#IfForandWhile)
+4.  [Test Built-in](shell_coding_conventions#TestBuilt-in)
 5.  [Single-line conditional
-    statements](shell_coding_conventions.html#Single-lineconditionalstatements)
-6.  [Infinite Loops](shell_coding_conventions.html#InfiniteLoops)
+    statements](shell_coding_conventions#Single-lineconditionalstatements)
+6.  [Infinite Loops](shell_coding_conventions#InfiniteLoops)
 7.  [Exit Status and If/While
-    Statements](shell_coding_conventions.html#ExitStatusandIfWhileStatements)
-8.  [Variable
-    References](shell_coding_conventions.html#VariableReferences)
-9.  [Variable Naming](shell_coding_conventions.html#VariableNaming)
-10. [Quoting](shell_coding_conventions.html#Quoting)
-11. [Variable
-    Assignments](shell_coding_conventions.html#VariableAssignments)
+    Statements](shell_coding_conventions#ExitStatusandIfWhileStatements)
+8.  [Variable References](shell_coding_conventions#VariableReferences)
+9.  [Variable Naming](shell_coding_conventions#VariableNaming)
+10. [Quoting](shell_coding_conventions#Quoting)
+11. [Variable Assignments](shell_coding_conventions#VariableAssignments)
 12. [Testing for (Non-)Empty
-    Strings](shell_coding_conventions.html#TestingforNon-EmptyStrings)
-13. [Commenting](shell_coding_conventions.html#Commenting)
-14. [Pathnames](shell_coding_conventions.html#Pathnames)
-15. [Interpreter Magic](shell_coding_conventions.html#InterpreterMagic)
+    Strings](shell_coding_conventions#TestingforNon-EmptyStrings)
+13. [Commenting](shell_coding_conventions#Commenting)
+14. [Pathnames](shell_coding_conventions#Pathnames)
+15. [Interpreter Magic](shell_coding_conventions#InterpreterMagic)
 
 Shell Language
 --------------

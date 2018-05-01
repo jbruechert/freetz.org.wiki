@@ -8,10 +8,10 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Tools und Syntax](repack_fw.html#ToolsundSyntax)
-2.  [Vorgehensweise](repack_fw.html#Vorgehensweise)
+1.  [Tools und Syntax](repack_fw#ToolsundSyntax)
+2.  [Vorgehensweise](repack_fw#Vorgehensweise)
 3.  [Verwendung von fwmod im "no
-    freetz"-Modus](repack_fw.html#Verwendungvonfwmodimnofreetz-Modus)
+    freetz"-Modus](repack_fw#Verwendungvonfwmodimnofreetz-Modus)
 
 </div>
 

@@ -12,16 +12,15 @@ Freetz Linux
 #### Inhaltsverzeichnis
 
 1.  [Freetz Linux unter
-    VirtualBox](freetz_linux.html#FreetzLinuxunterVirtualBox)
-2.  [Freetz Linux unter
-    VMWare](freetz_linux.html#FreetzLinuxunterVMWare)
+    VirtualBox](freetz_linux#FreetzLinuxunterVirtualBox)
+2.  [Freetz Linux unter VMWare](freetz_linux#FreetzLinuxunterVMWare)
     1.  [Freetz Linux unter VMware ESXi V4.1 Hypervisor (funktioniert
         auch mit
-        …](freetz_linux.html#FreetzLinuxunterVMwareESXiV4.1HypervisorfunktioniertauchmitvSphereHypervisor5.5)
+        …](freetz_linux#FreetzLinuxunterVMwareESXiV4.1HypervisorfunktioniertauchmitvSphereHypervisor5.5)
     2.  [Freetz Linux unter VMware Player
-        V2.5](freetz_linux.html#FreetzLinuxunterVMwarePlayerV2.5)
+        V2.5](freetz_linux#FreetzLinuxunterVMwarePlayerV2.5)
 3.  [Freetz Linux unter Virtual
-    PC](freetz_linux.html#FreetzLinuxunterVirtualPC)
+    PC](freetz_linux#FreetzLinuxunterVirtualPC)
 
 </div>
 

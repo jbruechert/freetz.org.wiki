@@ -8,12 +8,12 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Konfiguration](checkmaild.html#Konfiguration)
-2.  [Skript-Funktion](checkmaild.html#Skript-Funktion)
-    1.  [LED-Signalisierung](checkmaild.html#LED-Signalisierung)
-    2.  [Telefon-Benachrichtigung](checkmaild.html#Telefon-Benachrichtigung)
-    3.  [Beispiel-Skripte](checkmaild.html#Beispiel-Skripte)
-3.  [Weiterführende Links](checkmaild.html#WeiterführendeLinks)
+1.  [Konfiguration](checkmaild#Konfiguration)
+2.  [Skript-Funktion](checkmaild#Skript-Funktion)
+    1.  [LED-Signalisierung](checkmaild#LED-Signalisierung)
+    2.  [Telefon-Benachrichtigung](checkmaild#Telefon-Benachrichtigung)
+    3.  [Beispiel-Skripte](checkmaild#Beispiel-Skripte)
+3.  [Weiterführende Links](checkmaild#WeiterführendeLinks)
 
 </div>
 

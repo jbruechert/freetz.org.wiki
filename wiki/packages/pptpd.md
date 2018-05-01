@@ -8,29 +8,28 @@
 
 #### Inhaltsverzeichnis
 
-1.  [PoPTop - PPTP-VPN-Server](pptpd.html#PoPTop-PPTP-VPN-Server)
-    1.  [What is PPTP?](pptpd.html#WhatisPPTP)
-    2.  [What is Poptop?](pptpd.html#WhatisPoptop)
-2.  [Installation](pptpd/install.html#Installation)
-    1.  [Kernel 2.6 (Freetz)](pptpd/install.html#Kernel2.6Freetz)
-    2.  [Kernel 2.4 (ds-mod)](pptpd/install.html#Kernel2.4ds-mod)
-        1.  1.  [Vorbereitungen](pptpd/install.html#Vorbereitungen)
+1.  [PoPTop - PPTP-VPN-Server](pptpd#PoPTop-PPTP-VPN-Server)
+    1.  [What is PPTP?](pptpd#WhatisPPTP)
+    2.  [What is Poptop?](pptpd#WhatisPoptop)
+2.  [Installation](pptpd/install#Installation)
+    1.  [Kernel 2.6 (Freetz)](pptpd/install#Kernel2.6Freetz)
+    2.  [Kernel 2.4 (ds-mod)](pptpd/install#Kernel2.4ds-mod)
+        1.  1.  [Vorbereitungen](pptpd/install#Vorbereitungen)
 
-        2.  [Patch einspielen](pptpd/install.html#Patcheinspielen)
+        2.  [Patch einspielen](pptpd/install#Patcheinspielen)
         3.  [Kernel konfigurieren und
-            kompilieren](pptpd/install.html#Kernelkonfigurierenundkompilieren)
+            kompilieren](pptpd/install#Kernelkonfigurierenundkompilieren)
         4.  [Kompilieren des Images vorbereiten und
-            durchführen](pptpd/install.html#KompilierendesImagesvorbereitenunddurchführen)
-3.  [Das Web-Frontend zum
-    Paket](pptpd/webif.html#DasWeb-FrontendzumPaket)
-    1.  [Portweiterleitung](pptpd/webif.html#Portweiterleitung)
-4.  [Konfiguration](pptpd/config.html#Konfiguration)
-    1.  [pptpd.conf](pptpd/config.html#pptpd.conf)
-    2.  [options.pptpd](pptpd/config.html#options.pptpd)
-    3.  [chap-secrets](pptpd/config.html#chap-secrets)
-    4.  [Troubleshooting](pptpd/config.html#Troubleshooting)
+            durchführen](pptpd/install#KompilierendesImagesvorbereitenunddurchführen)
+3.  [Das Web-Frontend zum Paket](pptpd/webif#DasWeb-FrontendzumPaket)
+    1.  [Portweiterleitung](pptpd/webif#Portweiterleitung)
+4.  [Konfiguration](pptpd/config#Konfiguration)
+    1.  [pptpd.conf](pptpd/config#pptpd.conf)
+    2.  [options.pptpd](pptpd/config#options.pptpd)
+    3.  [chap-secrets](pptpd/config#chap-secrets)
+    4.  [Troubleshooting](pptpd/config#Troubleshooting)
     5.  [Troubleshooting keine
-        Fehlermeldung](pptpd/config.html#TroubleshootingkeineFehlermeldung)
+        Fehlermeldung](pptpd/config#TroubleshootingkeineFehlermeldung)
 
 </div>
 

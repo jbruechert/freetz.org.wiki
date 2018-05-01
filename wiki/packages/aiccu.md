@@ -59,7 +59,7 @@ Bessere Alternative: In der Freetz-Weboberfläche kann über
 "Einstellungen &gt; Freetz: modules" Modul XXX hinzugefügt werden.\
 Vorsicht: FREETZ\_SECURITY\_LEVEL=1 (Default) reicht nicht, siehe auch
 [Security
-Levels](../FAQ.en.html#Settingsarenotavailableatcurrentsecuritylevel).\
+Levels](../FAQ.en#Settingsarenotavailableatcurrentsecuritylevel).\
 (Quellcode: 7170: make/linux/Config.ohio-8mb.04.80:59:\# CONFIG\_KMOD is
 not set)
 

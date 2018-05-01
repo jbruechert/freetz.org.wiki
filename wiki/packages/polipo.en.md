@@ -51,7 +51,7 @@ Security
 
 Unless you restrict the IP addresses that can access dropbear, my advice
 is to disable password login and to use
-<a href="dropbear.html#ZugangmitPutty1" class="wiki">host-based authentication</a>.
+<a href="dropbear#ZugangmitPutty1" class="wiki">host-based authentication</a>.
 
 It is also possible to encapsulate SSH traffic using
 <a href="stunnel.html" class="wiki">STunnel</a>, for cases where only

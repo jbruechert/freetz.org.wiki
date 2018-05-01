@@ -19,7 +19,7 @@ More info about Net-SNMP can be found via:
 
 ### Creating a Feetz Image with Net-SNMP
 
-Follow the directions from the [Wiki](../WikiStart.en.html#)\
+Follow the directions from the [Wiki](../WikiStart.en#)\
 After the following step you can configure the packages you want to have
 included in your image.
 

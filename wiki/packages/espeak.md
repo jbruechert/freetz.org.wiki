@@ -8,10 +8,10 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Installation](espeak.html#Installation)
-2.  [Aufruf](espeak.html#Aufruf)
-3.  [Hinweis](espeak.html#Hinweis)
-4.  [Weiterführende Links](espeak.html#WeiterführendeLinks)
+1.  [Installation](espeak#Installation)
+2.  [Aufruf](espeak#Aufruf)
+3.  [Hinweis](espeak#Hinweis)
+4.  [Weiterführende Links](espeak#WeiterführendeLinks)
 
 </div>
 

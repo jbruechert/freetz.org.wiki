@@ -9,9 +9,9 @@
 #### Inhaltsverzeichnis
 
 1.  [Wake on LAN
-    WebInterface(wol-cgi)](wol.html#WakeonLANWebInterfacewol-cgi)
+    WebInterface(wol-cgi)](wol#WakeonLANWebInterfacewol-cgi)
     1.  [Konfiguration auf der
-        Fritzbox](wol.html#KonfigurationaufderFritzbox)
+        Fritzbox](wol#KonfigurationaufderFritzbox)
 
 </div>
 

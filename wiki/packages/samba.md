@@ -8,16 +8,16 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Package ins Image einbinden](samba.html#PackageinsImageeinbinden)
-2.  [Verwandte Themen](samba.html#VerwandteThemen)
-3.  [Konfigurieren des Pakets](samba.html#KonfigurierendesPakets)
-    1.  [AVM Konfiguration](samba.html#AVMKonfiguration)
-    2.  [Freetz Konfiguration](samba.html#FreetzKonfiguration)
-        1.  [Pakete → Samba](samba.html#PaketeSamba)
+1.  [Package ins Image einbinden](samba#PackageinsImageeinbinden)
+2.  [Verwandte Themen](samba#VerwandteThemen)
+3.  [Konfigurieren des Pakets](samba#KonfigurierendesPakets)
+    1.  [AVM Konfiguration](samba#AVMKonfiguration)
+    2.  [Freetz Konfiguration](samba#FreetzKonfiguration)
+        1.  [Pakete → Samba](samba#PaketeSamba)
         2.  [Einstellungen → Samba
-            Freigaben](samba.html#EinstellungenSambaFreigaben)
+            Freigaben](samba#EinstellungenSambaFreigaben)
         3.  [Einstellungen → Samba
-            Erweitert](samba.html#EinstellungenSambaErweitert)
+            Erweitert](samba#EinstellungenSambaErweitert)
 
 </div>
 
@@ -120,7 +120,7 @@ konfiguriert.
     Systemen zu verwalten. Die folgenden Parameter bestimmen, ob die
     FritzBox diese Aufgabe übernimmt und *Master Browser* wird. Details
     unter
-    <a href="http://us3.samba.org/samba/docs/using_samba/ch07.html#samba2-CHP-7-TABLE-2" class="ext-link"><span class="icon">​</span>http://us3.samba.org/samba/docs/using_samba/ch07.html#samba2-CHP-7-TABLE-2</a>
+    <a href="http://us3.samba.org/samba/docs/using_samba/ch07#samba2-CHP-7-TABLE-2" class="ext-link"><span class="icon">​</span>http://us3.samba.org/samba/docs/using_samba/ch07#samba2-CHP-7-TABLE-2</a>
     -   OS Level für Election\
         Mit dem Standardwert von 20 wird die FritzBox fast immer *Master
         Browser*.

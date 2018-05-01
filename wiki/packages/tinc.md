@@ -8,9 +8,9 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Features](tinc.html#Features)
-2.  [Verwendete Bibliotheken](tinc.html#VerwendeteBibliotheken)
-3.  [Weiterführende Links](tinc.html#WeiterführendeLinks)
+1.  [Features](tinc#Features)
+2.  [Verwendete Bibliotheken](tinc#VerwendeteBibliotheken)
+3.  [Weiterführende Links](tinc#WeiterführendeLinks)
 
 </div>
 

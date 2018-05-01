@@ -9,48 +9,47 @@
 #### Inhaltsverzeichnis
 
 1.  [Pakete, Addons und
-    CGI-Erweiterungen](packages.html#PaketeAddonsundCGI-Erweiterungen)
-    1.  [Pakete](packages.html#Pakete)
-    2.  [Addons](packages.html#Addons)
-    3.  [CGI-Erweiterungen](packages.html#CGI-Erweiterungen)
-    4.  [Apps](packages.html#Apps)
-    5.  [Weiteres](packages.html#Weiteres)
+    CGI-Erweiterungen](packages#PaketeAddonsundCGI-Erweiterungen)
+    1.  [Pakete](packages#Pakete)
+    2.  [Addons](packages#Addons)
+    3.  [CGI-Erweiterungen](packages#CGI-Erweiterungen)
+    4.  [Apps](packages#Apps)
+    5.  [Weiteres](packages#Weiteres)
 2.  [Pakete nach
-    Anwendungsgebieten](packages_tagged.html#PaketenachAnwendungsgebieten)
-    1.  [Audio](packages_tagged.html#Audio)
-    2.  [Home Automation](packages_tagged.html#HomeAutomation)
-    3.  [Konsole](packages_tagged.html#Konsole)
-    4.  [Monitoring](packages_tagged.html#Monitoring)
-    5.  [Netzwerk](packages_tagged.html#Netzwerk)
-        1.  [DynDNS](packages_tagged.html#DynDNS)
-        2.  [File Transfer](packages_tagged.html#FileTransfer)
-        3.  [Internet
-            Messenging](packages_tagged.html#InternetMessenging)
-        4.  [Konsole](packages_tagged.html#Konsole1)
-        5.  [Proxies](packages_tagged.html#Proxies)
-        6.  [Routing](packages_tagged.html#Routing)
-        7.  [Security](packages_tagged.html#Security)
-        8.  [Tunneling](packages_tagged.html#Tunneling)
-        9.  [VPN](packages_tagged.html#VPN)
-        10. [Web-Anwendungen](packages_tagged.html#Web-Anwendungen)
-        11. [Sonstiges](packages_tagged.html#Sonstiges)
-    6.  [Privacy](packages_tagged.html#Privacy)
+    Anwendungsgebieten](packages_tagged#PaketenachAnwendungsgebieten)
+    1.  [Audio](packages_tagged#Audio)
+    2.  [Home Automation](packages_tagged#HomeAutomation)
+    3.  [Konsole](packages_tagged#Konsole)
+    4.  [Monitoring](packages_tagged#Monitoring)
+    5.  [Netzwerk](packages_tagged#Netzwerk)
+        1.  [DynDNS](packages_tagged#DynDNS)
+        2.  [File Transfer](packages_tagged#FileTransfer)
+        3.  [Internet Messenging](packages_tagged#InternetMessenging)
+        4.  [Konsole](packages_tagged#Konsole1)
+        5.  [Proxies](packages_tagged#Proxies)
+        6.  [Routing](packages_tagged#Routing)
+        7.  [Security](packages_tagged#Security)
+        8.  [Tunneling](packages_tagged#Tunneling)
+        9.  [VPN](packages_tagged#VPN)
+        10. [Web-Anwendungen](packages_tagged#Web-Anwendungen)
+        11. [Sonstiges](packages_tagged#Sonstiges)
+    6.  [Privacy](packages_tagged#Privacy)
     7.  [Programmiersprachen und
-        -hilfen](packages_tagged.html#Programmiersprachenund-hilfen)
-    8.  [Security](packages_tagged.html#Security1)
-    9.  [System](packages_tagged.html#System)
-        1.  [Dateisystem](packages_tagged.html#Dateisystem)
-        2.  [Hardware an der Box](packages_tagged.html#HardwareanderBox)
-        3.  [Verschiedenes](packages_tagged.html#Verschiedenes)
-    10. [Telefonie](packages_tagged.html#Telefonie)
-    11. [verschiedene Tools](packages_tagged.html#verschiedeneTools)
-3.  [Bibliotheken (libraries)](libs.html#Bibliothekenlibraries)
-    1.  [Abwählen von Bibliotheken](libs.html#AbwählenvonBibliotheken)
-    2.  [Liste der Bibliotheken](libs.html#ListederBibliotheken)
+        -hilfen](packages_tagged#Programmiersprachenund-hilfen)
+    8.  [Security](packages_tagged#Security1)
+    9.  [System](packages_tagged#System)
+        1.  [Dateisystem](packages_tagged#Dateisystem)
+        2.  [Hardware an der Box](packages_tagged#HardwareanderBox)
+        3.  [Verschiedenes](packages_tagged#Verschiedenes)
+    10. [Telefonie](packages_tagged#Telefonie)
+    11. [verschiedene Tools](packages_tagged#verschiedeneTools)
+3.  [Bibliotheken (libraries)](libs#Bibliothekenlibraries)
+    1.  [Abwählen von Bibliotheken](libs#AbwählenvonBibliotheken)
+    2.  [Liste der Bibliotheken](libs#ListederBibliotheken)
 4.  [Bibliotheken nach
-    Anwendungsgebieten](libs_tagged.html#BibliothekennachAnwendungsgebieten)
-    1.  [Hardware](libs_tagged.html#Hardware)
-        1.  [USB](libs_tagged.html#USB)
+    Anwendungsgebieten](libs_tagged#BibliothekennachAnwendungsgebieten)
+    1.  [Hardware](libs_tagged#Hardware)
+        1.  [USB](libs_tagged#USB)
 
 </div>
 
@@ -970,7 +969,7 @@ menu!
 
 Yet another option is to integrate static data, like certificates, into
 the flash image, see
-<a href="help/howtos/development/integrate_own_files.html#FesteIntegrationüberdasFreetzImage" class="wiki">here</a>
+<a href="help/howtos/development/integrate_own_files#FesteIntegrationüberdasFreetzImage" class="wiki">here</a>
 for details.
 
 </div>

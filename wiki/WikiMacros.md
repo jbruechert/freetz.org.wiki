@@ -9,18 +9,16 @@ Trac Macros
 
 <div class="wiki-toc">
 
-1.  [Trac Macros](WikiMacros.html#TracMacros)
-    1.  [Using Macros](WikiMacros.html#UsingMacros)
-        1.  [Getting Detailed Help](WikiMacros.html#GettingDetailedHelp)
-        2.  [Example](WikiMacros.html#Example)
-    2.  [Available Macros](WikiMacros.html#AvailableMacros)
+1.  [Trac Macros](WikiMacros#TracMacros)
+    1.  [Using Macros](WikiMacros#UsingMacros)
+        1.  [Getting Detailed Help](WikiMacros#GettingDetailedHelp)
+        2.  [Example](WikiMacros#Example)
+    2.  [Available Macros](WikiMacros#AvailableMacros)
     3.  [Macros from around the
-        world](WikiMacros.html#Macrosfromaroundtheworld)
-    4.  [Developing Custom
-        Macros](WikiMacros.html#DevelopingCustomMacros)
-        1.  [Macro without
-            arguments](WikiMacros.html#Macrowithoutarguments)
-        2.  [Macro with arguments](WikiMacros.html#Macrowitharguments)
+        world](WikiMacros#Macrosfromaroundtheworld)
+    4.  [Developing Custom Macros](WikiMacros#DevelopingCustomMacros)
+        1.  [Macro without arguments](WikiMacros#Macrowithoutarguments)
+        2.  [Macro with arguments](WikiMacros#Macrowitharguments)
 
 </div>
 
@@ -47,7 +45,7 @@ parentheses.
 
 The list of available macros and the full help can be obtained using the
 MacroList macro, as seen
-<a href="WikiMacros.html#AvailableMacros" class="wiki">below</a>.
+<a href="WikiMacros#AvailableMacros" class="wiki">below</a>.
 
 A brief list can be obtained via `[[MacroList(*)]]` or `[[?]]`.
 

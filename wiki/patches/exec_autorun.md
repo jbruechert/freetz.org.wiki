@@ -8,8 +8,8 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Vorteile](exec_autorun.html#Vorteile)
-2.  [Nachteile](exec_autorun.html#Nachteile)
+1.  [Vorteile](exec_autorun#Vorteile)
+2.  [Nachteile](exec_autorun#Nachteile)
 
 </div>
 

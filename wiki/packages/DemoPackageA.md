@@ -21,7 +21,7 @@ Das Paket basiert im Wesentlichen auf dem
 <a href="empty.html" class="wiki">Empty</a> Paket, welches eine
 überschaubare Struktur aufweist und so für diesen Zweck geeignet
 erschien. Eine weitere Erläuterung ist
-<a href="../help/howtos/development/package_creation.html#WiebaueicheineigenesPaketf%C3%BCrFreetz" class="wiki">hier</a>
+<a href="../help/howtos/development/package_creation#WiebaueicheineigenesPaketf%C3%BCrFreetz" class="wiki">hier</a>
 unter "Kurz-Anleitung…" (weiter unten auf der Seite) zu finden.
 
 Außerdem gibt es ein fertiges

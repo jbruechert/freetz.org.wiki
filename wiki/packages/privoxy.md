@@ -8,13 +8,13 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Filter und Aktionen](privoxy.html#FilterundAktionen)
-2.  [Zugriffskontrolle](privoxy.html#Zugriffskontrolle)
-3.  [Privoxy und Tor](privoxy.html#PrivoxyundTor)
-4.  [Transparenter Proxy](privoxy.html#TransparenterProxy)
-5.  [Werbefilter](privoxy.html#Werbefilter)
-6.  [Installation](privoxy.html#Installation)
-7.  [Diskussion](privoxy.html#Diskussion)
+1.  [Filter und Aktionen](privoxy#FilterundAktionen)
+2.  [Zugriffskontrolle](privoxy#Zugriffskontrolle)
+3.  [Privoxy und Tor](privoxy#PrivoxyundTor)
+4.  [Transparenter Proxy](privoxy#TransparenterProxy)
+5.  [Werbefilter](privoxy#Werbefilter)
+6.  [Installation](privoxy#Installation)
+7.  [Diskussion](privoxy#Diskussion)
 
 </div>
 
@@ -58,7 +58,7 @@ Die Privoxy Zugriffskontrolle ist über das Freetz Webinterface
 steuerbar. Eine detailierte Beschreibung dazu findet man ebenfalls im
 <a href="http://www.privoxy.org/user-manual/" class="ext-link"><span class="icon">​</span>Privoxy Benutzerhandbuch</a>
 im Kapitel
-<a href="http://www.privoxy.org/user-manual/config.html#ACCESS-CONTROL" class="ext-link"><span class="icon">​</span>Zugriffskontrolle</a>
+<a href="http://www.privoxy.org/user-manual/config#ACCESS-CONTROL" class="ext-link"><span class="icon">​</span>Zugriffskontrolle</a>
 (englisch).
 
 Privoxy und Tor

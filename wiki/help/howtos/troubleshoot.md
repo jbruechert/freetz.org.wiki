@@ -9,16 +9,15 @@
 #### Inhaltsverzeichnis
 
 1.  [Kaputtes Telefonbuch
-    reparieren](troubleshoot/repair_phonebook.html#KaputtesTelefonbuchreparieren)
-    1.  [Symptom](troubleshoot/repair_phonebook.html#Symptom)
-    2.  [Ursache](troubleshoot/repair_phonebook.html#Ursache)
-    3.  [Lösung](troubleshoot/repair_phonebook.html#Lösung)
+    reparieren](troubleshoot/repair_phonebook#KaputtesTelefonbuchreparieren)
+    1.  [Symptom](troubleshoot/repair_phonebook#Symptom)
+    2.  [Ursache](troubleshoot/repair_phonebook#Ursache)
+    3.  [Lösung](troubleshoot/repair_phonebook#Lösung)
 2.  [Häufige selbständige
-    Reboots](troubleshoot/reboots.html#HäufigeselbständigeReboots)
-    1.  [Weiterführende
-        Links](troubleshoot/reboots.html#WeiterführendeLinks)
+    Reboots](troubleshoot/reboots#HäufigeselbständigeReboots)
+    1.  [Weiterführende Links](troubleshoot/reboots#WeiterführendeLinks)
 3.  [Original Firmware
-    wiederherstellen](troubleshoot/recover_firmware.html#OriginalFirmwarewiederherstellen)
+    wiederherstellen](troubleshoot/recover_firmware#OriginalFirmwarewiederherstellen)
 
 </div>
 

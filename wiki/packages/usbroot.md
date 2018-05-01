@@ -8,14 +8,14 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Vorteile](usbroot.html#Vorteile)
+1.  [Vorteile](usbroot#Vorteile)
 2.  [Konfiguration und
-    Kompilierung](usbroot.html#KonfigurationundKompilierung)
+    Kompilierung](usbroot#KonfigurationundKompilierung)
 3.  [Packen, kopieren auf die Fritz!Box und
-    entpacken](usbroot.html#PackenkopierenaufdieFritzBoxundentpacken)
-4.  [Einbinden von Partitionen](usbroot.html#EinbindenvonPartitionen)
-5.  [Mögliche Nebenwirkungen](usbroot.html#MöglicheNebenwirkungen)
-6.  [Verbesserungsmöglichkeiten](usbroot.html#Verbesserungsmöglichkeiten)
+    entpacken](usbroot#PackenkopierenaufdieFritzBoxundentpacken)
+4.  [Einbinden von Partitionen](usbroot#EinbindenvonPartitionen)
+5.  [Mögliche Nebenwirkungen](usbroot#MöglicheNebenwirkungen)
+6.  [Verbesserungsmöglichkeiten](usbroot#Verbesserungsmöglichkeiten)
 
 </div>
 

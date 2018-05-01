@@ -8,9 +8,9 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Konfiguration](xrelayd.html#Konfiguration)
+1.  [Konfiguration](xrelayd#Konfiguration)
 2.  [Zertifikate auf der Box
-    erzeugen](xrelayd.html#ZertifikateaufderBoxerzeugen)
+    erzeugen](xrelayd#ZertifikateaufderBoxerzeugen)
 
 </div>
 

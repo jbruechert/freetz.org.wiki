@@ -10,45 +10,45 @@ Sonstige Infos für Newbie's
 #### Inhaltsverzeichnis
 
 1.  [Wie könnte mein nächstes Image
-    aussehen:](other.html#WiekönntemeinnächstesImageaussehen:)
-    1.  [VirtualBox starten](other.html#VirtualBoxstarten)
-    2.  [Einstellen des menuconfig](other.html#Einstellendesmenuconfig)
-    3.  [Image auf den PC kopieren](other.html#ImageaufdenPCkopieren)
-    4.  [Freetz-Linux beenden](other.html#Freetz-Linuxbeenden)
-    5.  [Der Flashvorgang](other.html#DerFlashvorgang)
+    aussehen:](other#WiekönntemeinnächstesImageaussehen:)
+    1.  [VirtualBox starten](other#VirtualBoxstarten)
+    2.  [Einstellen des menuconfig](other#Einstellendesmenuconfig)
+    3.  [Image auf den PC kopieren](other#ImageaufdenPCkopieren)
+    4.  [Freetz-Linux beenden](other#Freetz-Linuxbeenden)
+    5.  [Der Flashvorgang](other#DerFlashvorgang)
         1.  [Konfiguration der neuen
-            Plugins](other.html#KonfigurationderneuenPlugins)
-    6.  [Freetz-WebIF einstellen](other.html#Freetz-WebIFeinstellen)
-    7.  [USB-Stick erstellen](other.html#USB-Stickerstellen)
-    8.  [SWAP-File einrichten](other.html#SWAP-Fileeinrichten)
-    9.  [Samba](other.html#Samba)
-        1.  [Einstellungen](other.html#Einstellungen)
-        2.  [Erweitert](other.html#Erweitert)
-        3.  [Freigaben](other.html#Freigaben)
-    10. [VSFTPD](other.html#VSFTPD)
-        1.  [Einstellungen](other.html#Einstellungen1)
+            Plugins](other#KonfigurationderneuenPlugins)
+    6.  [Freetz-WebIF einstellen](other#Freetz-WebIFeinstellen)
+    7.  [USB-Stick erstellen](other#USB-Stickerstellen)
+    8.  [SWAP-File einrichten](other#SWAP-Fileeinrichten)
+    9.  [Samba](other#Samba)
+        1.  [Einstellungen](other#Einstellungen)
+        2.  [Erweitert](other#Erweitert)
+        3.  [Freigaben](other#Freigaben)
+    10. [VSFTPD](other#VSFTPD)
+        1.  [Einstellungen](other#Einstellungen1)
         2.  [Rechtevergabe für FTP-User (wie ändere ich die
             Beispieldateien aus dem ZIP
-            richtig)](other.html#RechtevergabefürFTP-UserwieändereichdieBeispieldateienausdemZIPrichtig)
-    11. [FTP-User erzeugen](other.html#FTP-Usererzeugen)
+            richtig)](other#RechtevergabefürFTP-UserwieändereichdieBeispieldateienausdemZIPrichtig)
+    11. [FTP-User erzeugen](other#FTP-Usererzeugen)
         1.  [Wie ist der
-            adduser-Befehl:;](other.html#Wieistderadduser-Befehl:)
-    12. [AVM-Firewall](other.html#AVM-Firewall)
-        1.  [Einstellungsseite](other.html#Einstellungsseite)
-2.  [Sonstige Fragen](other.html#SonstigeFragen)
+            adduser-Befehl:;](other#Wieistderadduser-Befehl:)
+    12. [AVM-Firewall](other#AVM-Firewall)
+        1.  [Einstellungsseite](other#Einstellungsseite)
+2.  [Sonstige Fragen](other#SonstigeFragen)
     1.  [Wie muß ich meinen PC einstellen damit ich ein Image bauen
-        kann](other.html#WiemußichmeinenPCeinstellendamiticheinImagebauenkann)
-        1.  [Linux](other.html#Linux)
-        2.  [Windows](other.html#Windows)
-    2.  [Image auf den PC kopieren](other.html#ImageaufdenPCkopieren1)
+        kann](other#WiemußichmeinenPCeinstellendamiticheinImagebauenkann)
+        1.  [Linux](other#Linux)
+        2.  [Windows](other#Windows)
+    2.  [Image auf den PC kopieren](other#ImageaufdenPCkopieren1)
     3.  [Wie kann man eine gefreetzte Fritzbox
-        updaten](other.html#WiekannmaneinegefreetzteFritzboxupdaten)
+        updaten](other#WiekannmaneinegefreetzteFritzboxupdaten)
     4.  [Einige Programme haben ähnliche Funktionen, welche sind
-        performanter?](other.html#EinigeProgrammehabenähnlicheFunktionenwelchesindperformanter)
+        performanter?](other#EinigeProgrammehabenähnlicheFunktionenwelchesindperformanter)
 3.  [Linux-Befehle (Zielgruppe
-    Newbies)](other.html#Linux-BefehleZielgruppeNewbies)
-    1.  [allgemeine Linux-Befehle](other.html#allgemeineLinux-Befehle)
-    2.  [Der vi Editor](other.html#DerviEditor)
+    Newbies)](other#Linux-BefehleZielgruppeNewbies)
+    1.  [allgemeine Linux-Befehle](other#allgemeineLinux-Befehle)
+    2.  [Der vi Editor](other#DerviEditor)
 
 \
 Wie könnte mein nächstes Image aussehen:
@@ -58,9 +58,9 @@ Freetz-Image inkl. AVM-Firewall CGI, SAMBA und VSFTP
 
 ### VirtualBox starten
 
-[Wie starte ich VirtualBox](../newbie.html#StartenvonFreetz). Dieser
-Pkt. kann aber übersprungen werden, wenn VirtualBox und Putty noch
-gestartet sind.\
+[Wie starte ich VirtualBox](../newbie#StartenvonFreetz). Dieser Pkt.
+kann aber übersprungen werden, wenn VirtualBox und Putty noch gestartet
+sind.\
 
 ### Einstellen des menuconfig
 
@@ -133,7 +133,7 @@ Nun müssen wir das Image auf den PC kopieren.\
 ### Image auf den PC kopieren
 
 Info's findet ihr
-<a href="other.html#ImageaufdenPCkopieren1" class="wiki">HIER</a>\
+<a href="other#ImageaufdenPCkopieren1" class="wiki">HIER</a>\
 
 ### Freetz-Linux beenden
 
@@ -144,8 +144,7 @@ now** sauber herunter fahren. Diese Eingabe muß jedoch noch mit einem
 ### Der Flashvorgang
 
 Info's zum Flashforgang sind
-<a href="../newbie.html#DerFlashvorgang" class="wiki">HIER</a> zu
-finden.\
+<a href="../newbie#DerFlashvorgang" class="wiki">HIER</a> zu finden.\
 
 #### Konfiguration der neuen Plugins
 
@@ -298,7 +297,7 @@ verbinden.\
 \
 Hier eine kurze Beschreibung der Parameter anhand der ersten Freigabe:
 (Diese Einträge sind jedoch nur möglich, wenn die aktuelle
-<a href="../../../../FAQ.html#KonfigurationinderaktuellenSicherheitsstufenichtverf%C3%BCgbar" class="wiki">Sicherheitsstufe</a>
+<a href="../../../../FAQ#KonfigurationinderaktuellenSicherheitsstufenichtverf%C3%BCgbar" class="wiki">Sicherheitsstufe</a>
 auf 0 gesetzt ist bzw. wird.)\
 \
 **Beispiel:**
@@ -460,8 +459,8 @@ cmds_allowed=ABOR,ACCT,ALLO,APPE,AUTH,CDUP,CWD,EPRT,EPSV,FEAT,HELP,LIST,MDTM,MKD
 ### FTP-User erzeugen
 
 1.) **Telnet-Dienst** unter Freetz ⇒ Dienste starten.\
-2.) [Putty starten](../newbie.html#PuTTYstarten) und sich per telnet mit
-der Box verbinden (nicht per ssh)\
+2.) [Putty starten](../newbie#PuTTYstarten) und sich per telnet mit der
+Box verbinden (nicht per ssh)\
 
 > Putty wird wie folgt eingestellt:
 

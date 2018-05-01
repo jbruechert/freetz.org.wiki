@@ -9,25 +9,25 @@
 #### Table of contents
 
 1.  [Current state (largely
-    broken)](iptables.en.html#Currentstatelargelybroken)
+    broken)](iptables.en#Currentstatelargelybroken)
 2.  [What is iptables and who needs
-    it?](iptables.en.html#Whatisiptablesandwhoneedsit)
+    it?](iptables.en#Whatisiptablesandwhoneedsit)
 3.  [What is the difference between AVM Firewall and iptables, can they
-    …](iptables.en.html#WhatisthedifferencebetweenAVMFirewallandiptablescantheyco-existonthesamesystem)
+    …](iptables.en#WhatisthedifferencebetweenAVMFirewallandiptablescantheyco-existonthesamesystem)
 4.  [How to build iptables for
-    Freetz?](iptables.en.html#HowtobuildiptablesforFreetz)
+    Freetz?](iptables.en#HowtobuildiptablesforFreetz)
     1.  [Configuration: After successful firmware build and
-        upload](iptables.en.html#Configuration:Aftersuccessfulfirmwarebuildandupload)
+        upload](iptables.en#Configuration:Aftersuccessfulfirmwarebuildandupload)
     2.  [Hints regarding FritzBox
-        7270:](iptables.en.html#HintsregardingFritzBox7270:)
+        7270:](iptables.en#HintsregardingFritzBox7270:)
     3.  [What is the difference of INPUT, OUTPUT and FORWARD
-        chains](iptables.en.html#WhatisthedifferenceofINPUTOUTPUTandFORWARDchains)
+        chains](iptables.en#WhatisthedifferenceofINPUTOUTPUTandFORWARDchains)
     4.  [Hints regarding the example
-        code](iptables.en.html#Hintsregardingtheexamplecode)
+        code](iptables.en#Hintsregardingtheexamplecode)
     5.  [Isolate guest network from
-        LAN](iptables.en.html#IsolateguestnetworkfromLAN)
-5.  [More Links](iptables.en.html#MoreLinks)
-6.  [Questions](iptables.en.html#Questions)
+        LAN](iptables.en#IsolateguestnetworkfromLAN)
+5.  [More Links](iptables.en#MoreLinks)
+6.  [Questions](iptables.en#Questions)
 
 </div>
 

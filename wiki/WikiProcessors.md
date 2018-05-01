@@ -15,10 +15,10 @@ thought of as *macro functions to process user-edited text*.
 Wiki processors can be used in any Wiki text throughout Trac, for
 various different purposes, like:
 
--   <a href="WikiProcessors.html#CodeHighlightingSupport" class="wiki">syntax highlighting</a>
+-   <a href="WikiProcessors#CodeHighlightingSupport" class="wiki">syntax highlighting</a>
     or for rendering text verbatim,
 -   rendering
-    <a href="WikiProcessors.html#HTMLrelated" class="wiki">Wiki markup inside a context</a>,
+    <a href="WikiProcessors#HTMLrelated" class="wiki">Wiki markup inside a context</a>,
     like inside &lt;div&gt; blocks or &lt;span&gt; or within &lt;td&gt;
     or &lt;th&gt; table cells,
 -   using an alternative markup syntax, like
@@ -343,7 +343,7 @@ For more processor macros developed and/or contributed by users, visit:
 
 Developing processors is no different from Wiki macros. In fact they
 work the same way, only the usage syntax differs. See
-<a href="WikiMacros.html#DevelopingCustomMacros" class="wiki">WikiMacros#DevelopingCustomMacros</a>
+<a href="WikiMacros#DevelopingCustomMacros" class="uri" class="wiki">WikiMacros#DevelopingCustomMacros</a>
 for more information.
 
 ------------------------------------------------------------------------

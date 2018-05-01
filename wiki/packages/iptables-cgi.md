@@ -8,15 +8,14 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Installation](iptables-cgi.html#Installation)
-2.  [Häufige Fragen / Howto](iptables-cgi.html#HäufigeFragenHowto)
-    1.  [Activation](iptables-cgi.html#Activation)
-    2.  [iptables add/remove
-        rule](iptables-cgi.html#iptablesaddremoverule)
-    3.  [Services](iptables-cgi.html#Services)
-    4.  [Rules](iptables-cgi.html#Rules)
-    5.  [Löschen von Regeln](iptables-cgi.html#LöschenvonRegeln)
-3.  [Zu Beachten](iptables-cgi.html#ZuBeachten)
+1.  [Installation](iptables-cgi#Installation)
+2.  [Häufige Fragen / Howto](iptables-cgi#HäufigeFragenHowto)
+    1.  [Activation](iptables-cgi#Activation)
+    2.  [iptables add/remove rule](iptables-cgi#iptablesaddremoverule)
+    3.  [Services](iptables-cgi#Services)
+    4.  [Rules](iptables-cgi#Rules)
+    5.  [Löschen von Regeln](iptables-cgi#LöschenvonRegeln)
+3.  [Zu Beachten](iptables-cgi#ZuBeachten)
 
 </div>
 

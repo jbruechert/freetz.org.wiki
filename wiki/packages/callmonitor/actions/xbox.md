@@ -8,8 +8,8 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Anpassungen auf der XBox](xbox.html#AnpassungenaufderXBox)
-2.  [Weitere Möglichkeiten](xbox.html#WeitereMöglichkeiten)
+1.  [Anpassungen auf der XBox](xbox#AnpassungenaufderXBox)
+2.  [Weitere Möglichkeiten](xbox#WeitereMöglichkeiten)
 
 </div>
 

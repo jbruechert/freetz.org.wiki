@@ -8,42 +8,39 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Callmonitor](callmonitor.html#Callmonitor)
-    1.  [Installation](callmonitor.html#Installation)
+1.  [Callmonitor](callmonitor#Callmonitor)
+    1.  [Installation](callmonitor#Installation)
         1.  [Installation neuer
-            Versionen](callmonitor.html#InstallationneuerVersionen)
-    2.  [Konfiguration](callmonitor.html#Konfiguration)
-    3.  [Weiterführende Links](callmonitor.html#WeiterführendeLinks)
-2.  [Konfiguration](callmonitor/config.html#Konfiguration)
-    1.  [Basiskonfiguration](callmonitor/config.html#Basiskonfiguration)
-    2.  [Listeners
-        definieren](callmonitor/config.html#Listenersdefinieren)
-    3.  [Testanruf](callmonitor/config.html#Testanruf)
-    4.  [Fehlersuche](callmonitor/config.html#Fehlersuche)
-3.  [Regeln (Listeners)](callmonitor/listeners.html#RegelnListeners)
-    1.  [Format](callmonitor/listeners.html#Format)
+            Versionen](callmonitor#InstallationneuerVersionen)
+    2.  [Konfiguration](callmonitor#Konfiguration)
+    3.  [Weiterführende Links](callmonitor#WeiterführendeLinks)
+2.  [Konfiguration](callmonitor/config#Konfiguration)
+    1.  [Basiskonfiguration](callmonitor/config#Basiskonfiguration)
+    2.  [Listeners definieren](callmonitor/config#Listenersdefinieren)
+    3.  [Testanruf](callmonitor/config#Testanruf)
+    4.  [Fehlersuche](callmonitor/config#Fehlersuche)
+3.  [Regeln (Listeners)](callmonitor/listeners#RegelnListeners)
+    1.  [Format](callmonitor/listeners#Format)
     2.  [Ereignis-Informationen für
-        Aktionen](callmonitor/listeners.html#Ereignis-InformationenfürAktionen)
+        Aktionen](callmonitor/listeners#Ereignis-InformationenfürAktionen)
     3.  [Formatierung der
-        Ausgaben](callmonitor/listeners.html#FormatierungderAusgaben)
+        Ausgaben](callmonitor/listeners#FormatierungderAusgaben)
     4.  [Muster für
-        Ereignisse](callmonitor/listeners.html#MusterfürEreignisse)
-    5.  [Beispiele:](callmonitor/listeners.html#Beispiele:)
-4.  [Ereignisse](callmonitor/events.html#Ereignisse)
-5.  [Aktionen](callmonitor/actions.html#Aktionen)
-    1.  [Benachrichtigen](callmonitor/actions.html#Benachrichtigen)
+        Ereignisse](callmonitor/listeners#MusterfürEreignisse)
+    5.  [Beispiele:](callmonitor/listeners#Beispiele:)
+4.  [Ereignisse](callmonitor/events#Ereignisse)
+5.  [Aktionen](callmonitor/actions#Aktionen)
+    1.  [Benachrichtigen](callmonitor/actions#Benachrichtigen)
     2.  [Wählen, Wecken,
-        Konfigurieren](callmonitor/actions.html#WählenWeckenKonfigurieren)
-    3.  [Eigene Aktionen](callmonitor/actions.html#EigeneAktionen)
+        Konfigurieren](callmonitor/actions#WählenWeckenKonfigurieren)
+    3.  [Eigene Aktionen](callmonitor/actions#EigeneAktionen)
     4.  [Liste verfügbarer
-        Aktionen](callmonitor/actions.html#ListeverfügbarerAktionen)
-    5.  [Third-Party
-        Software](callmonitor/actions.html#Third-PartySoftware)
-6.  [Telefonbuch
-    (Callers)](callmonitor/phonebook.html#TelefonbuchCallers)
-7.  [Wartung](callmonitor/maintenance.html#Wartung)
-8.  [Rückwärtssuche](callmonitor/reverse_search.html#Rückwärtssuche)
-9.  [Testanruf](callmonitor/testcall.html#Testanruf)
+        Aktionen](callmonitor/actions#ListeverfügbarerAktionen)
+    5.  [Third-Party Software](callmonitor/actions#Third-PartySoftware)
+6.  [Telefonbuch (Callers)](callmonitor/phonebook#TelefonbuchCallers)
+7.  [Wartung](callmonitor/maintenance#Wartung)
+8.  [Rückwärtssuche](callmonitor/reverse_search#Rückwärtssuche)
+9.  [Testanruf](callmonitor/testcall#Testanruf)
 
 </div>
 

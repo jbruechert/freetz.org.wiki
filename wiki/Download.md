@@ -8,21 +8,21 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Stabile Versionen](Download.html#StabileVersionen)
-    1.  [Freetz 1.2 (01.07.2012)](Download.html#Freetz1.201.07.2012)
-2.  [Entwickler Versionen](Download.html#EntwicklerVersionen)
-3.  [Upload und Statistik](Download.html#UploadundStatistik)
-4.  [Veraltete Versionen](Download.html#VeralteteVersionen)
-    1.  [Freetz 1.1.5 (22.01.2012)](Download.html#Freetz1.1.522.01.2012)
-    2.  [Freetz 1.1.4 (11.02.2011)](Download.html#Freetz1.1.411.02.2011)
-    3.  [Freetz 1.1.3 (29.04.2010)](Download.html#Freetz1.1.329.04.2010)
-    4.  [Freetz 1.1.2 (30.12.2009)](Download.html#Freetz1.1.230.12.2009)
-    5.  [Freetz 1.1.1 (17.10.2009)](Download.html#Freetz1.1.117.10.2009)
-    6.  [Freetz 1.1 (12.06.2009)](Download.html#Freetz1.112.06.2009)
-    7.  [Freetz 1.0.3 (18.03.2009)](Download.html#Freetz1.0.318.03.2009)
-    8.  [Freetz 1.0.2 (15.02.2009)](Download.html#Freetz1.0.215.02.2009)
-    9.  [Freetz 1.0.1 (22.11.2008)](Download.html#Freetz1.0.122.11.2008)
-    10. [Freetz 1.0 (06.06.2008)](Download.html#Freetz1.006.06.2008)
+1.  [Stabile Versionen](Download#StabileVersionen)
+    1.  [Freetz 1.2 (01.07.2012)](Download#Freetz1.201.07.2012)
+2.  [Entwickler Versionen](Download#EntwicklerVersionen)
+3.  [Upload und Statistik](Download#UploadundStatistik)
+4.  [Veraltete Versionen](Download#VeralteteVersionen)
+    1.  [Freetz 1.1.5 (22.01.2012)](Download#Freetz1.1.522.01.2012)
+    2.  [Freetz 1.1.4 (11.02.2011)](Download#Freetz1.1.411.02.2011)
+    3.  [Freetz 1.1.3 (29.04.2010)](Download#Freetz1.1.329.04.2010)
+    4.  [Freetz 1.1.2 (30.12.2009)](Download#Freetz1.1.230.12.2009)
+    5.  [Freetz 1.1.1 (17.10.2009)](Download#Freetz1.1.117.10.2009)
+    6.  [Freetz 1.1 (12.06.2009)](Download#Freetz1.112.06.2009)
+    7.  [Freetz 1.0.3 (18.03.2009)](Download#Freetz1.0.318.03.2009)
+    8.  [Freetz 1.0.2 (15.02.2009)](Download#Freetz1.0.215.02.2009)
+    9.  [Freetz 1.0.1 (22.11.2008)](Download#Freetz1.0.122.11.2008)
+    10. [Freetz 1.0 (06.06.2008)](Download#Freetz1.006.06.2008)
 
 </div>
 

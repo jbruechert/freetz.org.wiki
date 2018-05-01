@@ -8,8 +8,8 @@
 
 #### Inhaltsverzeichnis
 
-1.  [mail](mail.html#mail)
-2.  [Ersatz für mail\_missed\_call](mail.html#Ersatzfürmail_missed_call)
+1.  [mail](mail#mail)
+2.  [Ersatz für mail\_missed\_call](mail#Ersatzfürmail_missed_call)
 
 </div>
 

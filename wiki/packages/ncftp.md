@@ -14,17 +14,16 @@ programs implementing the File Transfer Protocol (FTP)."*
 
 #### Inhaltsverzeichnis
 
-1.  [Was ist NcFTP?](ncftp.html#WasistNcFTP)
-2.  [Wozu kann NcFTP benutzt
-    werden?](ncftp.html#WozukannNcFTPbenutztwerden)
-3.  [Wie installiere ich NcFTP?](ncftp.html#WieinstalliereichNcFTP)
-4.  [Wie starte ich NcFTP?](ncftp.html#WiestarteichNcFTP)
+1.  [Was ist NcFTP?](ncftp#WasistNcFTP)
+2.  [Wozu kann NcFTP benutzt werden?](ncftp#WozukannNcFTPbenutztwerden)
+3.  [Wie installiere ich NcFTP?](ncftp#WieinstalliereichNcFTP)
+4.  [Wie starte ich NcFTP?](ncftp#WiestarteichNcFTP)
 5.  [Wie ist der Befehl im upload.sh-Skript
-    aufgebaut?](ncftp.html#WieistderBefehlimupload.sh-Skriptaufgebaut)
+    aufgebaut?](ncftp#WieistderBefehlimupload.sh-Skriptaufgebaut)
 6.  [Wie sieht der Befehl für ein download.sh Skript
-    aus?](ncftp.html#WiesiehtderBefehlfüreindownload.shSkriptaus)
+    aus?](ncftp#WiesiehtderBefehlfüreindownload.shSkriptaus)
 7.  [Wie kann ich einen abweichenden Port
-    nutzen?](ncftp.html#WiekannicheinenabweichendenPortnutzen)
+    nutzen?](ncftp#WiekannicheinenabweichendenPortnutzen)
 
 </div>
 

@@ -8,23 +8,23 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Version](openvpn.html#Version)
-2.  [Häufige Fragen / Howto](openvpn.html#HäufigeFragenHowto)
-3.  [Konfigurationsanleitung](openvpn.html#Konfigurationsanleitung)
-    1.  [Portweiterleitung](openvpn.html#Portweiterleitung)
-    2.  [Static Key](openvpn.html#StaticKey)
-    3.  [Zertifikate](openvpn.html#Zertifikate)
-4.  [Routing vs. Bridging](openvpn.html#Routingvs.Bridging)
-5.  [CRL](openvpn.html#CRL)
+1.  [Version](openvpn#Version)
+2.  [Häufige Fragen / Howto](openvpn#HäufigeFragenHowto)
+3.  [Konfigurationsanleitung](openvpn#Konfigurationsanleitung)
+    1.  [Portweiterleitung](openvpn#Portweiterleitung)
+    2.  [Static Key](openvpn#StaticKey)
+    3.  [Zertifikate](openvpn#Zertifikate)
+4.  [Routing vs. Bridging](openvpn#Routingvs.Bridging)
+5.  [CRL](openvpn#CRL)
 6.  [Fehlersuche: Ein paar Tips wenn es nicht gleich so
-    klappt](openvpn.html#Fehlersuche:EinpaarTipswennesnichtgleichsoklappt)
+    klappt](openvpn#Fehlersuche:EinpaarTipswennesnichtgleichsoklappt)
 7.  [Verschlüsselung: Welcher "Cipher"
-    ?](openvpn.html#Verschlüsselung:WelcherCipher)
+    ?](openvpn#Verschlüsselung:WelcherCipher)
 8.  [DNS & Redirect all clients'
-    traffic](openvpn.html#DNSRedirectallclientstraffic)
-9.  [Diskussion](openvpn.html#Diskussion)
-10. [Neue, simple GUI (GUI2)](openvpn.html#NeuesimpleGUIGUI2)
-    1.  [Weitere Konfigs anlegen](openvpn.html#WeitereKonfigsanlegen)
+    traffic](openvpn#DNSRedirectallclientstraffic)
+9.  [Diskussion](openvpn#Diskussion)
+10. [Neue, simple GUI (GUI2)](openvpn#NeuesimpleGUIGUI2)
+    1.  [Weitere Konfigs anlegen](openvpn#WeitereKonfigsanlegen)
 
 </div>
 
@@ -223,7 +223,7 @@ Wie man ganz einfach Zertifikate erstellen und auf die Box laden kann,
 erklären u.a. dieser
 <a href="http://wiki.ip-phone-forum.de/gateways:avm:howtos:mods:openvpn#2._zertifikate_erstellen" class="ext-link"><span class="icon">​</span>Wiki-Eintrag</a>
 sowie die offizielle OpenVPN Hilfe zum Thema
-<a href="http://openvpn.net/howto.html#pki" class="ext-link"><span class="icon">​</span>Public Key Infrastructure</a>.
+<a href="http://openvpn.net/howto#pki" class="ext-link"><span class="icon">​</span>Public Key Infrastructure</a>.
 Die Zertifikate werden auch mit Hilfe der GUI auf die Box geladen
 werden. Dafür öffnet man im Freetz das Menu Einstellungen und wählt den
 entsprechenden Eintrag aus (z.B. OpenVPN: Box Cert). Mit einem Editor
@@ -298,7 +298,7 @@ Für die meisten Anwendungsfälle ist Routing (TUN) die beste Wahl, doch
 in einigen Fällen kann es auch sinnvoll sein, das VPN Netzwerk mit einer
 Brücke (TAP) zu realisieren. Eine ausführliche Beschreibung der
 Unterschiede findet man auf der
-<a href="http://openvpn.net/faq.html#bridge2" class="ext-link"><span class="icon">​</span>OpenVPN Webseite</a>
+<a href="http://openvpn.net/faq#bridge2" class="ext-link"><span class="icon">​</span>OpenVPN Webseite</a>
 
 Hier ein paar Vorteile von Bridging:
 

@@ -8,10 +8,10 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Allgemeines](howtos.html#Allgemeines)
-2.  [Development](howtos.html#Development)
-3.  [Security](howtos.html#Security)
-4.  [Troubleshooting](howtos.html#Troubleshooting)
+1.  [Allgemeines](howtos#Allgemeines)
+2.  [Development](howtos#Development)
+3.  [Security](howtos#Security)
+4.  [Troubleshooting](howtos#Troubleshooting)
 
 </div>
 

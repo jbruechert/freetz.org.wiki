@@ -8,13 +8,13 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Aufbau eines Patches](patch.html#AufbaueinesPatches)
-2.  [Erzeugen eines Patches](patch.html#ErzeugeneinesPatches)
+1.  [Aufbau eines Patches](patch#AufbaueinesPatches)
+2.  [Erzeugen eines Patches](patch#ErzeugeneinesPatches)
 3.  [Patch anwenden oder rückgängig
-    machen](patch.html#Patchanwendenoderrückgängigmachen)
+    machen](patch#Patchanwendenoderrückgängigmachen)
 4.  [Wie finde ich die zu patchende
-    Stelle?](patch.html#WiefindeichdiezupatchendeStelle)
-5.  [Links](patch.html#Links)
+    Stelle?](patch#WiefindeichdiezupatchendeStelle)
+5.  [Links](patch#Links)
 
 </div>
 

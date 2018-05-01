@@ -25,7 +25,7 @@ The changes are introduced in [11390](/changeset/11390) to
 [11392](/changeset/11392), [11434](/changeset/11434), and
 [11464](/changeset/11464).\
 \
-Follow the directions from the [Wiki](../WikiStart.en.html#)\
+Follow the directions from the [Wiki](../WikiStart.en#)\
 After the following step you can configure the packages you want to have
 included in your image.
 
@@ -195,7 +195,7 @@ But I wasn't able to mount my FAT32 formatted drive, also tried -t vfat.
 #### Script at startup
 
 You can use the script in file rc.custom, which can be edited via the
-[web-interface](mod.html#rc_custom).
+[web-interface](mod#rc_custom).
 
 ``` {.wiki}
 #! /bin/sh

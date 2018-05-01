@@ -8,13 +8,12 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Funktionsweise](mediaserver.html#Funktionsweise)
-2.  [Dateien](mediaserver.html#Dateien)
-3.  [Kompatible Clients
-    (Auswahl)](mediaserver.html#KompatibleClientsAuswahl)
-    1.  [Software](mediaserver.html#Software)
-    2.  [Hardware](mediaserver.html#Hardware)
-4.  [Firmware-Kompatibilität](mediaserver.html#Firmware-Kompatibilität)
+1.  [Funktionsweise](mediaserver#Funktionsweise)
+2.  [Dateien](mediaserver#Dateien)
+3.  [Kompatible Clients (Auswahl)](mediaserver#KompatibleClientsAuswahl)
+    1.  [Software](mediaserver#Software)
+    2.  [Hardware](mediaserver#Hardware)
+4.  [Firmware-Kompatibilität](mediaserver#Firmware-Kompatibilität)
 
 </div>
 

@@ -225,7 +225,7 @@ Datenbanken von DigiTemp und RRDstats-Kabelsegment mit 2 Jahren bei 60
 Sekunden \*erstellt\*. Damit wachsen die einzelnen Dateien von \~85kB
 auf \~150kB. Existierende rrd-Datenbanken kann man so neue RRAs
 hinzufügen:
-<a href="digitemp.html#Datenbank" class="wiki">DigiTemp#Datenbank</a>
+<a href="digitemp#Datenbank" class="wiki">DigiTemp#Datenbank</a>
 
 Dateiübersicht (unvollständig)
 ------------------------------

@@ -8,16 +8,16 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Tor als Proxy benutzen](tor.html#ToralsProxybenutzen)
-2.  [Tor und Privoxy](tor.html#TorundPrivoxy)
-3.  [Installation](tor.html#Installation)
-4.  [Geschwindigkeit optimieren](tor.html#Geschwindigkeitoptimieren)
-5.  [Tor als Server einrichten](tor.html#ToralsServereinrichten)
-6.  [Remote Control](tor.html#RemoteControl)
-7.  [obfsproxy](tor.html#obfsproxy)
-8.  [Memory Usage](tor.html#MemoryUsage)
-9.  [Abhängigkeiten](tor.html#Abhängigkeiten)
-10. [Diskussion](tor.html#Diskussion)
+1.  [Tor als Proxy benutzen](tor#ToralsProxybenutzen)
+2.  [Tor und Privoxy](tor#TorundPrivoxy)
+3.  [Installation](tor#Installation)
+4.  [Geschwindigkeit optimieren](tor#Geschwindigkeitoptimieren)
+5.  [Tor als Server einrichten](tor#ToralsServereinrichten)
+6.  [Remote Control](tor#RemoteControl)
+7.  [obfsproxy](tor#obfsproxy)
+8.  [Memory Usage](tor#MemoryUsage)
+9.  [Abhängigkeiten](tor#Abhängigkeiten)
+10. [Diskussion](tor#Diskussion)
 
 </div>
 

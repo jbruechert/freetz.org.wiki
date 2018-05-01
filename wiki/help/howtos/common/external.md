@@ -27,7 +27,7 @@ werden. Alternativ können die Dateien auch per
 <a href="../../../packages/autofs.html" class="wiki">autofs</a>
 eingebunden werden.\
 Mit External kann man die Meldung
-<a href="../../../FAQ.html#Filesystemimagetoobig" class="wiki">Filesystem image too big</a>
+<a href="../../../FAQ#Filesystemimagetoobig" class="wiki">Filesystem image too big</a>
 vermeiden.\
 
 ![/!\\](../../../../chrome/wikiextras-icons-16/exclamation.png) Der Pfad

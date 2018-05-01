@@ -8,14 +8,14 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Features](dtmfbox.html#Features)
-2.  [Einrichtung](dtmfbox.html#Einrichtung)
-3.  [Konfiguration](dtmfbox.html#Konfiguration)
-    1.  [Accounts](dtmfbox.html#Accounts)
-    2.  [Internes Menü](dtmfbox.html#InternesMenü)
-    3.  [Menü/Skripte bearbeiten](dtmfbox.html#MenüSkriptebearbeiten)
-    4.  [eSpeak anpassen](dtmfbox.html#eSpeakanpassen)
-4.  [Weiterführende Links](dtmfbox.html#WeiterführendeLinks)
+1.  [Features](dtmfbox#Features)
+2.  [Einrichtung](dtmfbox#Einrichtung)
+3.  [Konfiguration](dtmfbox#Konfiguration)
+    1.  [Accounts](dtmfbox#Accounts)
+    2.  [Internes Menü](dtmfbox#InternesMenü)
+    3.  [Menü/Skripte bearbeiten](dtmfbox#MenüSkriptebearbeiten)
+    4.  [eSpeak anpassen](dtmfbox#eSpeakanpassen)
+4.  [Weiterführende Links](dtmfbox#WeiterführendeLinks)
 
 </div>
 
@@ -154,7 +154,7 @@ sprengen - daher entfallen sie hier.
 
 Ruft man nun bei sich selbst an, und gibt den Menücode ein (Beispiel:
 **600), können die bereits vorkonfigurierten Aktionen (siehe
-<a href="dtmfbox.html#Features" class="wiki">oben</a>) benutzt werden.**
+<a href="dtmfbox#Features" class="wiki">oben</a>) benutzt werden.**
 
 ### Internes Menü
 

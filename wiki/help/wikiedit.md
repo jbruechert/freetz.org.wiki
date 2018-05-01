@@ -9,51 +9,47 @@
 #### Inhaltsverzeichnis
 
 1.  [Wiki Bearbeitung - Tipps und
-    Tricks](wikiedit.html#WikiBearbeitung-TippsundTricks)
-    1.  [Erste Schritte](wikiedit.html#ErsteSchritte)
-    2.  [Weitere Lektüre](wikiedit.html#WeitereLektüre)
-2.  [Wiki Goodies](wikiedit/goodies.html#WikiGoodies)
-    1.  [Smileys](wikiedit/goodies.html#Smileys)
-    2.  [Symbols](wikiedit/goodies.html#Symbols)
-    3.  [Entities](wikiedit/goodies.html#Entities)
-3.  [Formatierungs-Guidelines](wikiedit/formatting_guide.html#Formatierungs-Guidelines)
-    1.  [Beispiel-Artikel](wikiedit/formatting_guide.html#Beispiel-Artikel)
-    2.  [Inhaltsverzeichnis](wikiedit/formatting_guide.html#Inhaltsverzeichnis)
-    3.  [Überschriften](wikiedit/formatting_guide.html#Überschriften)
-    4.  [Artikeltext](wikiedit/formatting_guide.html#Artikeltext)
-    5.  [Screenshots](wikiedit/formatting_guide.html#Screenshots)
+    Tricks](wikiedit#WikiBearbeitung-TippsundTricks)
+    1.  [Erste Schritte](wikiedit#ErsteSchritte)
+    2.  [Weitere Lektüre](wikiedit#WeitereLektüre)
+2.  [Wiki Goodies](wikiedit/goodies#WikiGoodies)
+    1.  [Smileys](wikiedit/goodies#Smileys)
+    2.  [Symbols](wikiedit/goodies#Symbols)
+    3.  [Entities](wikiedit/goodies#Entities)
+3.  [Formatierungs-Guidelines](wikiedit/formatting_guide#Formatierungs-Guidelines)
+    1.  [Beispiel-Artikel](wikiedit/formatting_guide#Beispiel-Artikel)
+    2.  [Inhaltsverzeichnis](wikiedit/formatting_guide#Inhaltsverzeichnis)
+    3.  [Überschriften](wikiedit/formatting_guide#Überschriften)
+    4.  [Artikeltext](wikiedit/formatting_guide#Artikeltext)
+    5.  [Screenshots](wikiedit/formatting_guide#Screenshots)
     6.  [Besondere
-        Formatierungen](wikiedit/formatting_guide.html#BesondereFormatierungen)
+        Formatierungen](wikiedit/formatting_guide#BesondereFormatierungen)
     7.  [Weiterführende
-        Links](wikiedit/formatting_guide.html#WeiterführendeLinks)
-    8.  [Tags](wikiedit/formatting_guide.html#Tags)
-4.  [Tabellen](wikiedit/tables.html#Tabellen)
+        Links](wikiedit/formatting_guide#WeiterführendeLinks)
+    8.  [Tags](wikiedit/formatting_guide#Tags)
+4.  [Tabellen](wikiedit/tables#Tabellen)
     1.  [Überblick der verschiedenen
-        Formate](wikiedit/tables.html#ÜberblickderverschiedenenFormate)
+        Formate](wikiedit/tables#ÜberblickderverschiedenenFormate)
     2.  [Anwendung: Wie erstelle ich eine
-        Tabelle?](wikiedit/tables.html#Anwendung:WieerstelleicheineTabelle)
+        Tabelle?](wikiedit/tables#Anwendung:WieerstelleicheineTabelle)
 5.  [Inhaltsverzeichnis erstellen
-    (lassen)](wikiedit/toc.html#Inhaltsverzeichniserstellenlassen)
-    1.  [Unterseiten
-        einbeziehen](wikiedit/toc.html#Unterseiteneinbeziehen)
-    2.  [Ebenentiefe
-        einschränken](wikiedit/toc.html#Ebenentiefeeinschränken)
-    3.  [Mehrere TOC Blöcke](wikiedit/toc.html#MehrereTOCBlöcke)
-    4.  [Weitere Möglichkeiten](wikiedit/toc.html#WeitereMöglichkeiten)
-6.  [Tagging](wikiedit/tagging.html#Tagging)
-    1.  [Was und wozu sind
-        Tags?](wikiedit/tagging.html#WasundwozusindTags)
-    2.  [Wie vergibt man Tags?](wikiedit/tagging.html#WievergibtmanTags)
+    (lassen)](wikiedit/toc#Inhaltsverzeichniserstellenlassen)
+    1.  [Unterseiten einbeziehen](wikiedit/toc#Unterseiteneinbeziehen)
+    2.  [Ebenentiefe einschränken](wikiedit/toc#Ebenentiefeeinschränken)
+    3.  [Mehrere TOC Blöcke](wikiedit/toc#MehrereTOCBlöcke)
+    4.  [Weitere Möglichkeiten](wikiedit/toc#WeitereMöglichkeiten)
+6.  [Tagging](wikiedit/tagging#Tagging)
+    1.  [Was und wozu sind Tags?](wikiedit/tagging#WasundwozusindTags)
+    2.  [Wie vergibt man Tags?](wikiedit/tagging#WievergibtmanTags)
     3.  [Welche Tags sollte man
-        vergeben?](wikiedit/tagging.html#WelcheTagssolltemanvergeben)
+        vergeben?](wikiedit/tagging#WelcheTagssolltemanvergeben)
     4.  [Was ist noch zu
-        beachten?](wikiedit/tagging.html#Wasistnochzubeachten)
-7.  [Screenshots](wikiedit/screenshots.html#Screenshots)
-    1.  [Screenhots
-        hochladen](wikiedit/screenshots.html#Screenhotshochladen)
-    2.  [Screenhots finden](wikiedit/screenshots.html#Screenhotsfinden)
+        beachten?](wikiedit/tagging#Wasistnochzubeachten)
+7.  [Screenshots](wikiedit/screenshots#Screenshots)
+    1.  [Screenhots hochladen](wikiedit/screenshots#Screenhotshochladen)
+    2.  [Screenhots finden](wikiedit/screenshots#Screenhotsfinden)
     3.  [Screenshots
-        referenzieren](wikiedit/screenshots.html#Screenshotsreferenzieren)
+        referenzieren](wikiedit/screenshots#Screenshotsreferenzieren)
 
 </div>
 

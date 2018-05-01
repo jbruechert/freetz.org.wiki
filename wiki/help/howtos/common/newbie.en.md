@@ -11,28 +11,28 @@ Freetz for beginners
 
 #### Table of contents
 
-1.  [Some questions](newbie.en.html#Somequestions)
-    1.  [What is Freetz?](newbie.en.html#WhatisFreetz)
+1.  [Some questions](newbie.en#Somequestions)
+    1.  [What is Freetz?](newbie.en#WhatisFreetz)
     2.  [What do I need to create a Freetz
-        image?](newbie.en.html#WhatdoIneedtocreateaFreetzimage)
+        image?](newbie.en#WhatdoIneedtocreateaFreetzimage)
     3.  [What should I take into
-        consideration?](newbie.en.html#WhatshouldItakeintoconsideration)
+        consideration?](newbie.en#WhatshouldItakeintoconsideration)
     4.  [What's my first Freetz-image supposed to
-        do?](newbie.en.html#WhatsmyfirstFreetz-imagesupposedtodo)
+        do?](newbie.en#WhatsmyfirstFreetz-imagesupposedtodo)
     5.  [Why should I start with a minimal
-        image?](newbie.en.html#WhyshouldIstartwithaminimalimage)
+        image?](newbie.en#WhyshouldIstartwithaminimalimage)
 2.  [Do I need to adjust my computer in any way to create an
-    image?](newbie.en.html#DoIneedtoadjustmycomputerinanywaytocreateanimage)
+    image?](newbie.en#DoIneedtoadjustmycomputerinanywaytocreateanimage)
 3.  [How do I create my first minimal
-    image](newbie.en.html#HowdoIcreatemyfirstminimalimage)
-    1.  [Starting Freetz](newbie.en.html#StartingFreetz)
-    2.  [Starting PuTTY](newbie.en.html#StartingPuTTY)
-    3.  [Settings in menuconfig](newbie.en.html#Settingsinmenuconfig)
+    image](newbie.en#HowdoIcreatemyfirstminimalimage)
+    1.  [Starting Freetz](newbie.en#StartingFreetz)
+    2.  [Starting PuTTY](newbie.en#StartingPuTTY)
+    3.  [Settings in menuconfig](newbie.en#Settingsinmenuconfig)
     4.  [Copying the image to your
-        computer](newbie.en.html#Copyingtheimagetoyourcomputer)
-    5.  [Shutdown Freetz-Linux](newbie.en.html#ShutdownFreetz-Linux)
-4.  [The flashing process](newbie.en.html#Theflashingprocess)
-5.  [Links](newbie.en.html#Links)
+        computer](newbie.en#Copyingtheimagetoyourcomputer)
+    5.  [Shutdown Freetz-Linux](newbie.en#ShutdownFreetz-Linux)
+4.  [The flashing process](newbie.en#Theflashingprocess)
+5.  [Links](newbie.en#Links)
 
 </div>
 
@@ -44,7 +44,7 @@ Some questions
 ### What is Freetz?
 
 A short description and a brief historical overview of Freetz can be
-found <a href="../../../FAQ.html#WasistFreetz" class="wiki">here</a>.\
+found <a href="../../../FAQ#WasistFreetz" class="wiki">here</a>.\
 \
 
 ### What do I need to create a Freetz image?
@@ -108,7 +108,7 @@ FritzBox will have.\
 First of all you should find out which packages are useful for you:
 <a href="../../../packages.html" class="wiki">List of available packages</a>
 and
-<a href="../../../packages.html#CGI-Erweiterungen" class="wiki">add-ons</a>\
+<a href="../../../packages#CGI-Erweiterungen" class="wiki">add-ons</a>\
 \
 
 ### Why should I start with a minimal image?
@@ -124,7 +124,7 @@ Do I need to adjust my computer in any way to create an image?
 --------------------------------------------------------------
 
 You can find instructions for you computer's settings
-<a href="newbie/other.html#Wiemu%C3%9FichmeinenPCeinstellendamiticheinImagebauenkann" class="wiki">HERE</a>
+<a href="newbie/other#Wiemu%C3%9FichmeinenPCeinstellendamiticheinImagebauenkann" class="wiki">HERE</a>
 
 How do I create my first minimal image
 --------------------------------------
@@ -135,7 +135,7 @@ But first we need to check a few things.
 
 -   Which model do I have (7141, 7270, etc.)?
 -   How much RAM does my model have (16, 32 oder 64 MB)?
--   <a href="../../fritz_faq.html#WievielFlashhatmeineFritzBox7270" class="wiki">How big is the flash memory inside my box? (4, 8 or 16 MB)</a>?
+-   <a href="../../fritz_faq#WievielFlashhatmeineFritzBox7270" class="wiki">How big is the flash memory inside my box? (4, 8 or 16 MB)</a>?
 -   Do I have a working LAN-cable? If the flashing process fails the
     only way to recover your box is via LAN-cable (not WLAN).
 -   Do I have a backup of my current settings? (Settings → System →
@@ -150,10 +150,10 @@ But first we need to check a few things.
     <a href="http://www.router-faq.de/fb/recover/firmware-recover.pdf" class="ext-link"><span class="icon">​</span>Offline PDF</a>
     from Router-FAQ.
 -   My Linux is configurated correctly and all
-    <a href="install.html#NotwendigePakete" class="wiki">needed packages for Freetz</a>
+    <a href="install#NotwendigePakete" class="wiki">needed packages for Freetz</a>
     are installed?
 -   Is my current firmware supported by Freetz?
-    <a href="../../../FAQ.html#WelcheBoxenundwelcheFirmwareswerdendurchFreetzunterst%C3%BCtzt:" class="wiki">'Supported devices and firmwares'</a>\
+    <a href="../../../FAQ#WelcheBoxenundwelcheFirmwareswerdendurchFreetzunterst%C3%BCtzt:" class="wiki">'Supported devices and firmwares'</a>\
 
 Now we will create the minimal image:\
 
@@ -266,7 +266,7 @@ Now we have to copy the image to your computer.
 ### Copying the image to your computer
 
 More informations can be found
-<a href="newbie/other.html#ImageaufdenPCkopieren1" class="wiki">HERE</a>
+<a href="newbie/other#ImageaufdenPCkopieren1" class="wiki">HERE</a>
 
 ### Shutdown Freetz-Linux
 
@@ -311,7 +311,7 @@ Links
 
 <a href="newbie/errors.html" class="wiki">An error occured, what now?</a>
 
-<a href="newbie/other.html#Wiek%C3%B6nntemeinn%C3%A4chstesImageaussehen:" class="wiki">What could my next image look like?</a>
+<a href="newbie/other#Wiek%C3%B6nntemeinn%C3%A4chstesImageaussehen:" class="wiki">What could my next image look like?</a>
 
 <a href="newbie/other.html" class="wiki">Other information</a>\
 

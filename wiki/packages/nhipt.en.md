@@ -8,21 +8,21 @@
 
 #### Table of contents
 
-1.  [MOTIVATION](nhipt.en.html#MOTIVATION)
-2.  [PREREQUISITES:](nhipt.en.html#PREREQUISITES:)
+1.  [MOTIVATION](nhipt.en#MOTIVATION)
+2.  [PREREQUISITES:](nhipt.en#PREREQUISITES:)
 3.  [YOU HAVE THE CHOICE OF 3 INSTALL
-    OPTIONS:](nhipt.en.html#YOUHAVETHECHOICEOF3INSTALLOPTIONS:)
-    1.  [nhipt.cgi.(version).tar.gz](nhipt.en.html#nhipt.cgi.version.tar.gz)
-    2.  [ipt.(version).tar.gz](nhipt.en.html#ipt.version.tar.gz)
-    3.  [use *make menuconfig*](nhipt.en.html#usemakemenuconfig)
-4.  [BEHIND THE SCENES:](nhipt.en.html#BEHINDTHESCENES:)
-    1.  [Further information:](nhipt.en.html#Furtherinformation:)
-    2.  [Boot process](nhipt.en.html#Bootprocess)
-    3.  [config file](nhipt.en.html#configfile)
+    OPTIONS:](nhipt.en#YOUHAVETHECHOICEOF3INSTALLOPTIONS:)
+    1.  [nhipt.cgi.(version).tar.gz](nhipt.en#nhipt.cgi.version.tar.gz)
+    2.  [ipt.(version).tar.gz](nhipt.en#ipt.version.tar.gz)
+    3.  [use *make menuconfig*](nhipt.en#usemakemenuconfig)
+4.  [BEHIND THE SCENES:](nhipt.en#BEHINDTHESCENES:)
+    1.  [Further information:](nhipt.en#Furtherinformation:)
+    2.  [Boot process](nhipt.en#Bootprocess)
+    3.  [config file](nhipt.en#configfile)
     4.  [files contained in the freetz
-        package](nhipt.en.html#filescontainedinthefreetzpackage)
-5.  [RECOMMENDATIONS:](nhipt.en.html#RECOMMENDATIONS:)
-6.  [DOWNLOAD](nhipt.en.html#DOWNLOAD)
+        package](nhipt.en#filescontainedinthefreetzpackage)
+5.  [RECOMMENDATIONS:](nhipt.en#RECOMMENDATIONS:)
+6.  [DOWNLOAD](nhipt.en#DOWNLOAD)
 
 </div>
 

@@ -9,38 +9,35 @@
 #### Inhaltsverzeichnis
 
 1.  [Konfiguration des eingebauten
-    Switches](switch_config.html#KonfigurationdeseingebautenSwitches)
-    1.  [Vorwort](switch_config.html#Vorwort)
+    Switches](switch_config#KonfigurationdeseingebautenSwitches)
+    1.  [Vorwort](switch_config#Vorwort)
     2.  [Vordefinierte
-        Switch-Konfigurationen](switch_config.html#VordefinierteSwitch-Konfigurationen)
+        Switch-Konfigurationen](switch_config#VordefinierteSwitch-Konfigurationen)
     3.  [Anpassungen in der
-        ar7.cfg](switch_config.html#Anpassungeninderar7.cfg)
-    4.  [Beispiel](switch_config.html#Beispiel)
-    5.  [Sicherheits-Warnung](switch_config.html#Sicherheits-Warnung)
-    6.  [Kompatibilität](switch_config.html#Kompatibilität)
-2.  [Benutzerverwaltung](user_management.html#Benutzerverwaltung)
-    1.  [Benutzer anlegen](user_management.html#Benutzeranlegen)
-    2.  [Benutzer löschen](user_management.html#Benutzerlöschen)
-    3.  [Manuelle Anpassungen](user_management.html#ManuelleAnpassungen)
-    4.  [Besonderheiten](user_management.html#Besonderheiten)
+        ar7.cfg](switch_config#Anpassungeninderar7.cfg)
+    4.  [Beispiel](switch_config#Beispiel)
+    5.  [Sicherheits-Warnung](switch_config#Sicherheits-Warnung)
+    6.  [Kompatibilität](switch_config#Kompatibilität)
+2.  [Benutzerverwaltung](user_management#Benutzerverwaltung)
+    1.  [Benutzer anlegen](user_management#Benutzeranlegen)
+    2.  [Benutzer löschen](user_management#Benutzerlöschen)
+    3.  [Manuelle Anpassungen](user_management#ManuelleAnpassungen)
+    4.  [Besonderheiten](user_management#Besonderheiten)
 3.  [WLAN von LAN trennen mit
-    iptables](split_wlan_lan.html#WLANvonLANtrennenmitiptables)
-    1.  [FRITZBox Einstellung](split_wlan_lan.html#FRITZBoxEinstellung)
-    2.  [iptables](split_wlan_lan.html#iptables)
+    iptables](split_wlan_lan#WLANvonLANtrennenmitiptables)
+    1.  [FRITZBox Einstellung](split_wlan_lan#FRITZBoxEinstellung)
+    2.  [iptables](split_wlan_lan#iptables)
 4.  [Freetz als interner Router mit
-    Firewall](router_and_firewall.html#FreetzalsinternerRoutermitFirewall)
-    1.  [Zielgruppe](router_and_firewall.html#Zielgruppe)
-    2.  [Beispielszenario](router_and_firewall.html#Beispielszenario)
-    3.  [Die Fritzbox
-        modden](router_and_firewall.html#DieFritzboxmodden)
+    Firewall](router_and_firewall#FreetzalsinternerRoutermitFirewall)
+    1.  [Zielgruppe](router_and_firewall#Zielgruppe)
+    2.  [Beispielszenario](router_and_firewall#Beispielszenario)
+    3.  [Die Fritzbox modden](router_and_firewall#DieFritzboxmodden)
     4.  [Die Fritzbox auf getrennte Netze
-        umstellen](router_and_firewall.html#DieFritzboxaufgetrennteNetzeumstellen)
-    5.  [Erstellen der
-        Routen](router_and_firewall.html#ErstellenderRouten)
-    6.  [Die Rückrouten](router_and_firewall.html#DieRückrouten)
-    7.  [Firewall](router_and_firewall.html#Firewall)
-    8.  [FIXME kopierter
-        Post](router_and_firewall.html#FIXMEkopierterPost)
+        umstellen](router_and_firewall#DieFritzboxaufgetrennteNetzeumstellen)
+    5.  [Erstellen der Routen](router_and_firewall#ErstellenderRouten)
+    6.  [Die Rückrouten](router_and_firewall#DieRückrouten)
+    7.  [Firewall](router_and_firewall#Firewall)
+    8.  [FIXME kopierter Post](router_and_firewall#FIXMEkopierterPost)
 
 </div>
 

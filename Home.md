@@ -8,14 +8,14 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Download](wiki/WikiStart.html#Download)
-2.  [Erste Schritte](wiki/WikiStart.html#ErsteSchritte)
-3.  [Installation](wiki/WikiStart.html#Installation)
-4.  [Hilfe und Support](wiki/WikiStart.html#HilfeundSupport)
-5.  [Presse und Berichte](wiki/WikiStart.html#PresseundBerichte)
-6.  [Mach mit!](wiki/WikiStart.html#Machmit)
-7.  [Quellcode](wiki/WikiStart.html#Quellcode)
-8.  [Trac-Links](wiki/WikiStart.html#Trac-Links)
+1.  [Download](wiki/WikiStart#Download)
+2.  [Erste Schritte](wiki/WikiStart#ErsteSchritte)
+3.  [Installation](wiki/WikiStart#Installation)
+4.  [Hilfe und Support](wiki/WikiStart#HilfeundSupport)
+5.  [Presse und Berichte](wiki/WikiStart#PresseundBerichte)
+6.  [Mach mit!](wiki/WikiStart#Machmit)
+7.  [Quellcode](wiki/WikiStart#Quellcode)
+8.  [Trac-Links](wiki/WikiStart#Trac-Links)
 
 </div>
 
@@ -30,7 +30,7 @@ um zusätzliche Funktionen
 <a href="wiki/freetz.html" class="wiki">erweitert</a> und mit einer
 individuellen Zusammenstellung von Programmen ergänzt. Mehr zum Namen
 "Freetz" und zur Historie siehe
-<a href="wiki/FAQ.html#WoherkommtderNameFreetz" class="wiki">FAQ</a>.\
+<a href="wiki/FAQ#WoherkommtderNameFreetz" class="wiki">FAQ</a>.\
 Freetz ist
 <a href="http://www.germany.fsfeurope.org/documents/freesoftware.de.html" class="ext-link"><span class="icon">​</span>freie Software</a>
 und wird von Oliver Metz, Alexander Kriegisch und Team entwickelt.
@@ -95,7 +95,7 @@ Hilfe und Support
 
 <!-- -->
 
--   <a href="http://www.ip-phone-forum.de/forumdisplay.php?f=525" class="ext-link"><span class="icon"> ​</span>IP-Phone-Forum</a>
+-   <a href="http://www.ip-phone-forum.de/forumdisplay.php?f=525" class="ext-link"><span class="icon">​</span>IP-Phone-Forum</a>
 
 Hier findest du mehr zu
 <a href="wiki/help.html" class="wiki">Hilfe und Support</a>.

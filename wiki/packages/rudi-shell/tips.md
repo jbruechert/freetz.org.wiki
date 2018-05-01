@@ -8,31 +8,30 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Rudi-Shell](../rudi-shell.html#Rudi-Shell)
-    1.  [Feature-Übersicht](../rudi-shell.html#Feature-Übersicht)
-    2.  [Systemvoraussetzungen](../rudi-shell.html#Systemvoraussetzungen)
-        1.  [Server](../rudi-shell.html#Server)
-        2.  [Client](../rudi-shell.html#Client)
+1.  [Rudi-Shell](../rudi-shell#Rudi-Shell)
+    1.  [Feature-Übersicht](../rudi-shell#Feature-Übersicht)
+    2.  [Systemvoraussetzungen](../rudi-shell#Systemvoraussetzungen)
+        1.  [Server](../rudi-shell#Server)
+        2.  [Client](../rudi-shell#Client)
         3.  [Was NICHT gebraucht
-            wird](../rudi-shell.html#WasNICHTgebrauchtwird)
+            wird](../rudi-shell#WasNICHTgebrauchtwird)
         4.  [Platzbedarf der
-            Rudi-Shell](../rudi-shell.html#PlatzbedarfderRudi-Shell)
-2.  [Installation](install.html#Installation)
-3.  [Funktionsweise](functions.html#Funktionsweise)
-4.  [Illustrierte
-    Anwendungsfälle](usage.html#IllustrierteAnwendungsfälle)
-    1.  [Shell-Skript ausführen](usage.html#Shell-Skriptausführen)
-    2.  [Historie verwenden](usage.html#Historieverwenden)
-    3.  [Download Tar-Archiv](usage.html#DownloadTar-Archiv)
+            Rudi-Shell](../rudi-shell#PlatzbedarfderRudi-Shell)
+2.  [Installation](install#Installation)
+3.  [Funktionsweise](functions#Funktionsweise)
+4.  [Illustrierte Anwendungsfälle](usage#IllustrierteAnwendungsfälle)
+    1.  [Shell-Skript ausführen](usage#Shell-Skriptausführen)
+    2.  [Historie verwenden](usage#Historieverwenden)
+    3.  [Download Tar-Archiv](usage#DownloadTar-Archiv)
     4.  [Download langer
-        Konsolenausgabe](usage.html#DownloadlangerKonsolenausgabe)
-    5.  [Datei-Upload](usage.html#Datei-Upload)
-5.  [Grenzen & Einschränkungen](limits.html#GrenzenEinschränkungen)
-6.  [Tips & Tricks](tips.html#TipsTricks)
-    1.  [Sicherer Zugriff via HTTPS](tips.html#SichererZugriffviaHTTPS)
+        Konsolenausgabe](usage#DownloadlangerKonsolenausgabe)
+    5.  [Datei-Upload](usage#Datei-Upload)
+5.  [Grenzen & Einschränkungen](limits#GrenzenEinschränkungen)
+6.  [Tips & Tricks](tips#TipsTricks)
+    1.  [Sicherer Zugriff via HTTPS](tips#SichererZugriffviaHTTPS)
     2.  [HTTPS-Zugriff reloaded &
-        improved](tips.html#HTTPS-Zugriffreloadedimproved)
-    3.  [Firmware remote flashen](tips.html#Firmwareremoteflashen)
+        improved](tips#HTTPS-Zugriffreloadedimproved)
+    3.  [Firmware remote flashen](tips#Firmwareremoteflashen)
 
 </div>
 

@@ -15,9 +15,9 @@ superkleinen *matrixssl* Bibliothek.
 
 Eine gute Beschreibung, wie man einen MT einrichtet, findet sich im
 Artikel zur
-<a href="rudi-shell.html#https-Zugriffreloadedimproved" class="wiki">Rudi-Shell</a>.
+<a href="rudi-shell#https-Zugriffreloadedimproved" class="wiki">Rudi-Shell</a>.
 Ein Stückchen weiter oben wird auch beschrieben, wie man
-<a href="rudi-shell.html#SichererZugriffviahttps" class="wiki">Zertifikate erzeugen</a>
+<a href="rudi-shell#SichererZugriffviahttps" class="wiki">Zertifikate erzeugen</a>
 kann, die sowohl für OpenSSL als auch für MatrixSSL passend sind.
 
 Übrigens: *matrixtunnel* kann man nicht nur für das Verschlüsseln von

@@ -12,7 +12,7 @@ Schlanker DNS-Server für statische Namensauflösung (BusyBox Applet)
 Links
 -----
 
--   <a href="http://www.busybox.net/downloads/BusyBox.html#dnsd" class="ext-link"><span class="icon">​</span>Man page</a>
+-   <a href="http://www.busybox.net/downloads/BusyBox#dnsd" class="ext-link"><span class="icon">​</span>Man page</a>
 
 Beispielkonfiguration
 ---------------------

@@ -11,16 +11,14 @@ Release Management
 
 #### Table of Contents
 
-1.  [Subversion
-    Repository](release_management.html#SubversionRepository)
-2.  [Checklists](release_management.html#Checklists)
+1.  [Subversion Repository](release_management#SubversionRepository)
+2.  [Checklists](release_management#Checklists)
     1.  [Creating a new stable
-        branch](release_management.html#Creatinganewstablebranch)
-    2.  [Tagging a new
-        release](release_management.html#Tagginganewrelease)
-3.  [GIT](release_management.html#GIT)
-4.  [Downloads](release_management.html#Downloads)
-5.  [References](release_management.html#References)
+        branch](release_management#Creatinganewstablebranch)
+    2.  [Tagging a new release](release_management#Tagginganewrelease)
+3.  [GIT](release_management#GIT)
+4.  [Downloads](release_management#Downloads)
+5.  [References](release_management#References)
 
 </div>
 

@@ -8,23 +8,22 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Installation](dnsmasq.html#Installation)
-2.  [Konfiguration](dnsmasq.html#Konfiguration)
-3.  [DNS Server](dnsmasq.html#DNSServer)
+1.  [Installation](dnsmasq#Installation)
+2.  [Konfiguration](dnsmasq#Konfiguration)
+3.  [DNS Server](dnsmasq#DNSServer)
     1.  [mit iptables den DNS-Port
-        umleiten](dnsmasq.html#mitiptablesdenDNS-Portumleiten)
-4.  [Kommandozeilen-Optionen](dnsmasq.html#Kommandozeilen-Optionen)
-    1.  [Beispiel 1](dnsmasq.html#Beispiel1)
-    2.  [Beispiel 2](dnsmasq.html#Beispiel2)
-5.  [DHCP Server](dnsmasq.html#DHCPServer)
-    1.  [Beispiel](dnsmasq.html#Beispiel)
-6.  [Einträge in der Hosts-Liste](dnsmasq.html#EinträgeinderHosts-Liste)
-7.  [DHCP Boot](dnsmasq.html#DHCPBoot)
-8.  [TFTP Server](dnsmasq.html#TFTPServer)
-    1.  [Beispiel](dnsmasq.html#Beispiel3)
-9.  [Komplett eigene
-    Konfiguration](dnsmasq.html#KompletteigeneKonfiguration)
-10. [Weiterführende Links](dnsmasq.html#WeiterführendeLinks)
+        umleiten](dnsmasq#mitiptablesdenDNS-Portumleiten)
+4.  [Kommandozeilen-Optionen](dnsmasq#Kommandozeilen-Optionen)
+    1.  [Beispiel 1](dnsmasq#Beispiel1)
+    2.  [Beispiel 2](dnsmasq#Beispiel2)
+5.  [DHCP Server](dnsmasq#DHCPServer)
+    1.  [Beispiel](dnsmasq#Beispiel)
+6.  [Einträge in der Hosts-Liste](dnsmasq#EinträgeinderHosts-Liste)
+7.  [DHCP Boot](dnsmasq#DHCPBoot)
+8.  [TFTP Server](dnsmasq#TFTPServer)
+    1.  [Beispiel](dnsmasq#Beispiel3)
+9.  [Komplett eigene Konfiguration](dnsmasq#KompletteigeneKonfiguration)
+10. [Weiterführende Links](dnsmasq#WeiterführendeLinks)
 
 </div>
 

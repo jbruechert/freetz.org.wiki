@@ -46,7 +46,7 @@ Weiteres
     <a href="http://smstools3.kekekasvi.com/" class="ext-link"><span class="icon">​</span>http://smstools3.kekekasvi.com/</a>
 -   Falls der Stick nicht richtig erkannt wird, sondern nur als
     Datenträger:
-    <a href="ppp.html#Weiteres" class="wiki">wiki:/packages/ppp#Weiteres</a>
+    <a href="ppp#Weiteres" class="wiki">wiki:/packages/ppp#Weiteres</a>
 
 </div>
 

@@ -9,21 +9,19 @@ Trac Macros
 
 <div class="wiki-toc">
 
-1.  [Trac Macros](TracWikiMacros.html#TracMacros)
-    1.  [Using Macros](TracWikiMacros.html#UsingMacros)
-        1.  [Example](TracWikiMacros.html#Example)
-    2.  [Available Macros](TracWikiMacros.html#AvailableMacros)
+1.  [Trac Macros](TracWikiMacros#TracMacros)
+    1.  [Using Macros](TracWikiMacros#UsingMacros)
+        1.  [Example](TracWikiMacros#Example)
+    2.  [Available Macros](TracWikiMacros#AvailableMacros)
     3.  [Macros from around the
-        world](TracWikiMacros.html#Macrosfromaroundtheworld)
+        world](TracWikiMacros#Macrosfromaroundtheworld)
     4.  [Developing Custom
-        Macros](TracWikiMacros.html#DevelopingCustomMacros)
-    5.  [Implementation](TracWikiMacros.html#Implementation)
+        Macros](TracWikiMacros#DevelopingCustomMacros)
+    5.  [Implementation](TracWikiMacros#Implementation)
         1.  [Macro without
-            arguments](TracWikiMacros.html#Macrowithoutarguments)
-        2.  [Macro with
-            arguments](TracWikiMacros.html#Macrowitharguments)
-        3.  [`expand_macro`
-            details](TracWikiMacros.html#expand_macrodetails)
+            arguments](TracWikiMacros#Macrowithoutarguments)
+        2.  [Macro with arguments](TracWikiMacros#Macrowitharguments)
+        3.  [`expand_macro` details](TracWikiMacros#expand_macrodetails)
 
 </div>
 

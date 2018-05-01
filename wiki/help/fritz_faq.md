@@ -13,21 +13,20 @@ FAQ
 
 1.  1.  [Wie kann ich einen eigenen/anderen DNS-Server für alle
         angeschlossenen PCs
-        …](fritz_faq.html#WiekannicheineneigenenanderenDNS-ServerfüralleangeschlossenenPCsundFritzboxverwenden)
+        …](fritz_faq#WiekannicheineneigenenanderenDNS-ServerfüralleangeschlossenenPCsundFritzboxverwenden)
     2.  [Wie kann man character devices
-        erstellen?](fritz_faq.html#Wiekannmancharacterdeviceserstellen)
+        erstellen?](fritz_faq#Wiekannmancharacterdeviceserstellen)
     3.  [Was für ein Netzwerkkabel benötige ich für das recovern
-        ?](fritz_faq.html#WasfüreinNetzwerkkabelbenötigeichfürdasrecovern)
+        ?](fritz_faq#WasfüreinNetzwerkkabelbenötigeichfürdasrecovern)
     4.  [Woran erkenne ich, dass ich eine FB 7270v3 habe
-        ?](fritz_faq.html#WoranerkenneichdassicheineFB7270v3habe)
-    5.  [Wie alt ist meine FritzBox
-        ?](fritz_faq.html#WiealtistmeineFritzBox)
+        ?](fritz_faq#WoranerkenneichdassicheineFB7270v3habe)
+    5.  [Wie alt ist meine FritzBox ?](fritz_faq#WiealtistmeineFritzBox)
     6.  [Wie viel **Flash** hat meine FritzBox 7270
-        ?](fritz_faq.html#WievielFlashhatmeineFritzBox7270)
+        ?](fritz_faq#WievielFlashhatmeineFritzBox7270)
     7.  [Steuercodes für die
-        Fritzbox](fritz_faq.html#SteuercodesfürdieFritzbox)
+        Fritzbox](fritz_faq#SteuercodesfürdieFritzbox)
     8.  [Hilfe, die Box ist total verkonfiguriert / Freetz
-        "Not-AUS"](fritz_faq.html#HilfedieBoxisttotalverkonfiguriertFreetzNot-AUS)
+        "Not-AUS"](fritz_faq#HilfedieBoxisttotalverkonfiguriertFreetzNot-AUS)
 
 </div>
 

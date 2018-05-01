@@ -18,90 +18,88 @@ Be aware that there is a more complete
 
 #### Content
 
-1.  [Project name and history](FAQ.en.html#Projectnameandhistory)
-    1.  [What is Freetz?](FAQ.en.html#WhatisFreetz)
+1.  [Project name and history](FAQ.en#Projectnameandhistory)
+    1.  [What is Freetz?](FAQ.en#WhatisFreetz)
     2.  [Where does the name Freetz come
-        from?](FAQ.en.html#WheredoesthenameFreetzcomefrom)
+        from?](FAQ.en#WheredoesthenameFreetzcomefrom)
     3.  [How should I pronounce
-        Freetz?](FAQ.en.html#HowshouldIpronounceFreetz)
-    4.  [How did Freetz start?](FAQ.en.html#HowdidFreetzstart)
+        Freetz?](FAQ.en#HowshouldIpronounceFreetz)
+    4.  [How did Freetz start?](FAQ.en#HowdidFreetzstart)
     5.  [Why change the name when DS-Mod has already become
-        well-known?](FAQ.en.html#WhychangethenamewhenDS-Modhasalreadybecomewell-known)
+        well-known?](FAQ.en#WhychangethenamewhenDS-Modhasalreadybecomewell-known)
     6.  [Why is so much of Freetz and the development in
-        German?](FAQ.en.html#WhyissomuchofFreetzandthedevelopmentinGerman)
-2.  [Motivation](FAQ.en.html#Motivation)
-    1.  [Why change the firmware?](FAQ.en.html#Whychangethefirmware)
-3.  [Distribution](FAQ.en.html#Distribution)
+        German?](FAQ.en#WhyissomuchofFreetzandthedevelopmentinGerman)
+2.  [Motivation](FAQ.en#Motivation)
+    1.  [Why change the firmware?](FAQ.en#Whychangethefirmware)
+3.  [Distribution](FAQ.en#Distribution)
     1.  [Can I get a finished binary of
-        Freetz?](FAQ.en.html#CanIgetafinishedbinaryofFreetz)
-    2.  [How can I get Freetz?](FAQ.en.html#HowcanIgetFreetz)
+        Freetz?](FAQ.en#CanIgetafinishedbinaryofFreetz)
+    2.  [How can I get Freetz?](FAQ.en#HowcanIgetFreetz)
     3.  [Which type of boxes and which firmware versions are currently
-        supported?:](FAQ.en.html#Whichtypeofboxesandwhichfirmwareversionsarecurrentlysupported:)
-4.  [Development](FAQ.en.html#Development)
+        supported?:](FAQ.en#Whichtypeofboxesandwhichfirmwareversionsarecurrentlysupported:)
+4.  [Development](FAQ.en#Development)
     1.  [When will version xy be
-        released?](FAQ.en.html#Whenwillversionxybereleased)
-    2.  [Trunk, Branches, Tags?](FAQ.en.html#TrunkBranchesTags)
+        released?](FAQ.en#Whenwillversionxybereleased)
+    2.  [Trunk, Branches, Tags?](FAQ.en#TrunkBranchesTags)
     3.  [When feature XY is
-        implemented?](FAQ.en.html#WhenfeatureXYisimplemented)
+        implemented?](FAQ.en#WhenfeatureXYisimplemented)
     4.  [I like Freetz and I want to support the
-        development.](FAQ.en.html#IlikeFreetzandIwanttosupportthedevelopment.)
-5.  [Pre-Configuration
-    (menuconfig)](FAQ.en.html#Pre-Configurationmenuconfig)
+        development.](FAQ.en#IlikeFreetzandIwanttosupportthedevelopment.)
+5.  [Pre-Configuration (menuconfig)](FAQ.en#Pre-Configurationmenuconfig)
     1.  [Do I have the 8MB (v1) or 16MB (v2) version of the FB 7270
-        ?](FAQ.en.html#DoIhavethe8MBv1or16MBv2versionoftheFB7270)
+        ?](FAQ.en#DoIhavethe8MBv1or16MBv2versionoftheFB7270)
     2.  [What are indicators for a FB 7270v3
-        ?](FAQ.en.html#WhatareindicatorsforaFB7270v3)
+        ?](FAQ.en#WhatareindicatorsforaFB7270v3)
     3.  [Which packages should be built into a Freetz image
-        ?](FAQ.en.html#WhichpackagesshouldbebuiltintoaFreetzimage)
-    4.  [What does "binary only" mean
-        ?](FAQ.en.html#Whatdoesbinaryonlymean)
-6.  [Image Build (make/build)](FAQ.en.html#ImageBuildmakebuild)
+        ?](FAQ.en#WhichpackagesshouldbebuiltintoaFreetzimage)
+    4.  [What does "binary only" mean ?](FAQ.en#Whatdoesbinaryonlymean)
+6.  [Image Build (make/build)](FAQ.en#ImageBuildmakebuild)
     1.  [Meaning of the specific
-        make-targets](FAQ.en.html#Meaningofthespecificmake-targets)
+        make-targets](FAQ.en#Meaningofthespecificmake-targets)
     2.  [Building another firmware
-        language](FAQ.en.html#Buildinganotherfirmwarelanguage)
-    3.  [Problems during building](FAQ.en.html#Problemsduringbuilding)
+        language](FAQ.en#Buildinganotherfirmwarelanguage)
+    3.  [Problems during building](FAQ.en#Problemsduringbuilding)
     4.  [The problem still occurs. What
-        now?](FAQ.en.html#Theproblemstilloccurs.Whatnow)
-7.  [Flashing of Compiled Image](FAQ.en.html#FlashingofCompiledImage)
+        now?](FAQ.en#Theproblemstilloccurs.Whatnow)
+7.  [Flashing of Compiled Image](FAQ.en#FlashingofCompiledImage)
 8.  [Problems after (successful)
-    Flashing](FAQ.en.html#ProblemsaftersuccessfulFlashing)
+    Flashing](FAQ.en#ProblemsaftersuccessfulFlashing)
     1.  [Settings are not available at current security
-        level](FAQ.en.html#Settingsarenotavailableatcurrentsecuritylevel)
+        level](FAQ.en#Settingsarenotavailableatcurrentsecuritylevel)
     2.  [What is the default password for
-        freetz?](FAQ.en.html#Whatisthedefaultpasswordforfreetz)
+        freetz?](FAQ.en#Whatisthedefaultpasswordforfreetz)
     3.  [The info led blinks twice
-        periodically](FAQ.en.html#Theinfoledblinkstwiceperiodically)
-9.  [Configuration](FAQ.en.html#Configuration)
+        periodically](FAQ.en#Theinfoledblinkstwiceperiodically)
+9.  [Configuration](FAQ.en#Configuration)
     1.  [Were is the whole configuration stored on the Fritzbox
-        ?](FAQ.en.html#WereisthewholeconfigurationstoredontheFritzbox)
+        ?](FAQ.en#WereisthewholeconfigurationstoredontheFritzbox)
     2.  [Configuration not available at the current security
-        level!](FAQ.en.html#Configurationnotavailableatthecurrentsecuritylevel)
+        level!](FAQ.en#Configurationnotavailableatthecurrentsecuritylevel)
     3.  [How can i disable the password for the
-        Freetz-Website?](FAQ.en.html#HowcanidisablethepasswordfortheFreetz-Website)
+        Freetz-Website?](FAQ.en#HowcanidisablethepasswordfortheFreetz-Website)
     4.  [How can i change the password for the
-        Freetz-Website?](FAQ.en.html#HowcanichangethepasswordfortheFreetz-Website)
+        Freetz-Website?](FAQ.en#HowcanichangethepasswordfortheFreetz-Website)
     5.  [How can i reset the password for the Freetz-Website in case
         I've lost it
-        …](FAQ.en.html#HowcaniresetthepasswordfortheFreetz-WebsiteincaseIvelostitbutstillhaveaccessviatelnetSSH)
+        …](FAQ.en#HowcaniresetthepasswordfortheFreetz-WebsiteincaseIvelostitbutstillhaveaccessviatelnetSSH)
     6.  [How can I change the
-        root-Password?](FAQ.en.html#HowcanIchangetheroot-Password)
-10. [Problems During Working](FAQ.en.html#ProblemsDuringWorking)
-    1.  [/var/flash/freetz too big](FAQ.en.html#varflashfreetztoobig)
-    2.  [No ftp access after Freetz](FAQ.en.html#NoftpaccessafterFreetz)
+        root-Password?](FAQ.en#HowcanIchangetheroot-Password)
+10. [Problems During Working](FAQ.en#ProblemsDuringWorking)
+    1.  [/var/flash/freetz too big](FAQ.en#varflashfreetztoobig)
+    2.  [No ftp access after Freetz](FAQ.en#NoftpaccessafterFreetz)
 11. [Removing FREETZ and Other
-    Modifications](FAQ.en.html#RemovingFREETZandOtherModifications)
-12. [Miscellaneous](FAQ.en.html#Miscellaneous)
+    Modifications](FAQ.en#RemovingFREETZandOtherModifications)
+12. [Miscellaneous](FAQ.en#Miscellaneous)
     1.  [How can I use an own/other DNS server for all connected PCs and
         Fritzbox
-        ?](FAQ.en.html#HowcanIuseanownotherDNSserverforallconnectedPCsandFritzbox)
+        ?](FAQ.en#HowcanIuseanownotherDNSserverforallconnectedPCsandFritzbox)
     2.  [How can I create character devices
-        ?](FAQ.en.html#HowcanIcreatecharacterdevices)
+        ?](FAQ.en#HowcanIcreatecharacterdevices)
     3.  [Which network cable is necessary for a recover
-        ?](FAQ.en.html#Whichnetworkcableisnecessaryforarecover)
-    4.  [How old is my FritzBox ?](FAQ.en.html#HowoldismyFritzBox)
+        ?](FAQ.en#Whichnetworkcableisnecessaryforarecover)
+    4.  [How old is my FritzBox ?](FAQ.en#HowoldismyFritzBox)
     5.  [How much RAM does my FritzBox
-        contain?](FAQ.en.html#HowmuchRAMdoesmyFritzBoxcontain)
+        contain?](FAQ.en#HowmuchRAMdoesmyFritzBoxcontain)
 
 </div>
 
@@ -343,7 +341,7 @@ More details are described
 
 -   the firmware version. Firmwares for the 7270v3 start with 74.xx.xx
 -   the
-    <a href="FAQ.en.html#HowmuchMBcontainsmyFritzBox" class="wiki">serial number</a>
+    <a href="FAQ.en#HowmuchMBcontainsmyFritzBox" class="wiki">serial number</a>
 
 ### Which packages should be built into a Freetz image ?
 

@@ -8,15 +8,14 @@
 
 #### Table of Contents
 
-1.  [Download](WikiStart.en.html#Download)
-2.  [First steps](WikiStart.en.html#Firststeps)
-3.  [Website for developers](WikiStart.en.html#Websitefordevelopers)
-4.  [Wiki and Forum](WikiStart.en.html#WikiandForum)
-5.  [Freetz in public press &
-    web](WikiStart.en.html#Freetzinpublicpressweb)
-6.  [Source code](WikiStart.en.html#Sourcecode)
-7.  [Building and using](WikiStart.en.html#Buildingandusing)
-8.  [Trac links](WikiStart.en.html#Traclinks)
+1.  [Download](WikiStart.en#Download)
+2.  [First steps](WikiStart.en#Firststeps)
+3.  [Website for developers](WikiStart.en#Websitefordevelopers)
+4.  [Wiki and Forum](WikiStart.en#WikiandForum)
+5.  [Freetz in public press & web](WikiStart.en#Freetzinpublicpressweb)
+6.  [Source code](WikiStart.en#Sourcecode)
+7.  [Building and using](WikiStart.en#Buildingandusing)
+8.  [Trac links](WikiStart.en#Traclinks)
 
 </div>
 

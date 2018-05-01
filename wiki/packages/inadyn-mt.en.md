@@ -53,7 +53,7 @@ and <a href="opendd.html" class="wiki">OpenDD</a>
 ### Creating a Feetz Image with Inadyn
 
 Follow the directions from the [/wiki/WikiStart.en\#
-Wiki](../WikiStart.en.html#%20Wiki)\
+Wiki](../WikiStart.en#%20Wiki)\
 After the following step you can configure the packages you want to have
 included in your image.
 

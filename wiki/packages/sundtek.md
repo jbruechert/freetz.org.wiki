@@ -55,10 +55,9 @@ Weiteres
 --------
 
 Nutzbar z.B. zur Aufzeichnung der Auslastung des Segmentes von
-Kabelinternet mit
-<a href="rrdstats.html#segment" class="wiki">RRDstats</a>. Es soll damit
-auch Streaming zu einem Windows PC mit einer aktuellen Betaversion des
-DVB-Viewer via SAT&gt;IP möglich sein.
+Kabelinternet mit <a href="rrdstats#segment" class="wiki">RRDstats</a>.
+Es soll damit auch Streaming zu einem Windows PC mit einer aktuellen
+Betaversion des DVB-Viewer via SAT&gt;IP möglich sein.
 
 </div>
 

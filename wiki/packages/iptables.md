@@ -9,21 +9,19 @@
 #### Inhaltsverzeichnis
 
 1.  [Was ist iptables und wer braucht es
-    überhaupt?](iptables.html#Wasistiptablesundwerbrauchtesüberhaupt)
+    überhaupt?](iptables#Wasistiptablesundwerbrauchtesüberhaupt)
 2.  [Was ist der Unterschied zur AVM Firewall, wie vertragen sich
-    beide?](iptables.html#WasistderUnterschiedzurAVMFirewallwievertragensichbeide)
-3.  [Wie baut man iptables?](iptables.html#Wiebautmaniptables)
+    beide?](iptables#WasistderUnterschiedzurAVMFirewallwievertragensichbeide)
+3.  [Wie baut man iptables?](iptables#Wiebautmaniptables)
     1.  [Konfiguration: Firmware erfolgreich erstellt und aufgespielt,
         so geht es
-        …](iptables.html#Konfiguration:Firmwareerfolgreicherstelltundaufgespieltsogehtesweiter)
-    2.  [Anmerkung zu Kernel Logs](iptables.html#AnmerkungzuKernelLogs)
+        …](iptables#Konfiguration:Firmwareerfolgreicherstelltundaufgespieltsogehtesweiter)
+    2.  [Anmerkung zu Kernel Logs](iptables#AnmerkungzuKernelLogs)
     3.  [Was ist der Unterschied von INPUT, OUTPUT und
-        FORWARD](iptables.html#WasistderUnterschiedvonINPUTOUTPUTundFORWARD)
-    4.  [Hinweise zum Code
-        Beispiel](iptables.html#HinweisezumCodeBeispiel)
-4.  [Weiterführende Links](iptables.html#WeiterführendeLinks)
-5.  [Known Bug (FritzBox
-    vor 7270)](iptables.html#KnownBugFritzBoxvor7270)
+        FORWARD](iptables#WasistderUnterschiedvonINPUTOUTPUTundFORWARD)
+    4.  [Hinweise zum Code Beispiel](iptables#HinweisezumCodeBeispiel)
+4.  [Weiterführende Links](iptables#WeiterführendeLinks)
+5.  [Known Bug (FritzBox vor 7270)](iptables#KnownBugFritzBoxvor7270)
 
 </div>
 

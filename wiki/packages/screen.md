@@ -8,12 +8,12 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Bedienung](screen.html#Bedienung)
-    1.  [aushängen/detach](screen.html#aushängendetach)
-    2.  [einhängen/attach](screen.html#einhängenattach)
+1.  [Bedienung](screen#Bedienung)
+    1.  [aushängen/detach](screen#aushängendetach)
+    2.  [einhängen/attach](screen#einhängenattach)
 2.  [PuTTY-Tip: Änderung der Fensterbreite beim Screen-Start
-    verhindern](screen.html#PuTTY-Tip:ÄnderungderFensterbreitebeimScreen-Startverhindern)
-3.  [Weiterführende Links](screen.html#WeiterführendeLinks)
+    verhindern](screen#PuTTY-Tip:ÄnderungderFensterbreitebeimScreen-Startverhindern)
+3.  [Weiterführende Links](screen#WeiterführendeLinks)
 
 </div>
 

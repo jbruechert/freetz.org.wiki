@@ -8,8 +8,8 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Bedienung](dtach.html#Bedienung)
-2.  [Weiterführende Links](dtach.html#WeiterführendeLinks)
+1.  [Bedienung](dtach#Bedienung)
+2.  [Weiterführende Links](dtach#WeiterführendeLinks)
 
 </div>
 

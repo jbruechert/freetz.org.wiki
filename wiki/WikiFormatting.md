@@ -78,7 +78,7 @@ Cheat sheet
 **Category**
 **Wiki Markup**
 **Display**
-<a href="WikiFormatting.html#FontStyles" class="wiki">Font Styles</a>
+<a href="WikiFormatting#FontStyles" class="wiki">Font Styles</a>
 
 `'''bold'''`, `''italic''`, `'''''Wikipedia style'''''`
 **bold**, *italic*, ***Wikipedia style***
@@ -86,7 +86,7 @@ Cheat sheet
 `monospaced (''other markup ignored'')`
 `**bold**`, `//italic//`, `**//!WikiCreole style//**`
 **bold**, *italic*, ***WikiCreole style***
-<a href="WikiFormatting.html#Headings" class="wiki">Headings</a>
+<a href="WikiFormatting#Headings" class="wiki">Headings</a>
 ``` {.wiki}
 == Level 2 ==
 === Level 3 ^([#hn note])^
@@ -95,9 +95,9 @@ Cheat sheet
 Level 2
 -------
 
-### Level 3 ^(<a href="WikiFormatting.html#hn" class="wiki">note</a>)^
+### Level 3 ^(<a href="WikiFormatting#hn" class="wiki">note</a>)^
 
-<a href="WikiFormatting.html#Paragraphs" class="wiki">Paragraphs</a>
+<a href="WikiFormatting#Paragraphs" class="wiki">Paragraphs</a>
 ``` {.wiki}
 First paragraph
 on multiple lines.
@@ -109,7 +109,7 @@ First paragraph on multiple lines.
 
 Second paragraph.
 
-<a href="WikiFormatting.html#Lists" class="wiki">Lists</a>
+<a href="WikiFormatting#Lists" class="wiki">Lists</a>
 ``` {.wiki}
 * bullets list
   on multiple lines
@@ -122,7 +122,7 @@ Second paragraph.
     1.  nested list
         1.  different numbering styles
 
-<a href="WikiFormatting.html#DefinitionLists" class="wiki">Definition Lists</a>
+<a href="WikiFormatting#DefinitionLists" class="wiki">Definition Lists</a>
 
 ``` {.wiki}
  term:: definition on
@@ -132,7 +132,7 @@ Second paragraph.
 term
 :   definition on multiple lines
 
-<a href="WikiFormatting.html#PreformattedText" class="wiki">Preformatted Text</a>
+<a href="WikiFormatting#PreformattedText" class="wiki">Preformatted Text</a>
 ``` {.wiki}
 {{{
 multiple lines, ''no wiki''
@@ -145,7 +145,7 @@ multiple lines, ''no wiki''
       white space respected
 ```
 
-<a href="WikiFormatting.html#Blockquotes" class="wiki">Blockquotes</a>
+<a href="WikiFormatting#Blockquotes" class="wiki">Blockquotes</a>
 ``` {.wiki}
   if there's some leading
   space the text is quoted
@@ -153,7 +153,7 @@ multiple lines, ''no wiki''
 
 > if there's some leading space the text is quoted
 
-<a href="WikiFormatting.html#DiscussionCitations" class="wiki">Discussion Citations</a>
+<a href="WikiFormatting#DiscussionCitations" class="wiki">Discussion Citations</a>
 ``` {.wiki}
 >> ... (I said)
 > (he replied)
@@ -163,7 +163,7 @@ multiple lines, ''no wiki''
 >
 > (he replied)
 
-<a href="WikiFormatting.html#Tables" class="wiki">Tables</a>
+<a href="WikiFormatting#Tables" class="wiki">Tables</a>
 ``` {.wiki}
 ||= Table Header =|| Cell ||
 ||||  (details below)  ||
@@ -172,14 +172,14 @@ multiple lines, ''no wiki''
 Table Header
 Cell
 (details below)
-<a href="WikiFormatting.html#Links" class="wiki">Links</a>
+<a href="WikiFormatting#Links" class="wiki">Links</a>
 
 `http://trac.edgewall.org`
 <a href="http://trac.edgewall.org" class="ext-link"><span class="icon">​</span>http://trac.edgewall.org</a>
 `WikiFormatting (CamelCase)`
 <a href="WikiFormatting.html" class="wiki">WikiFormatting</a>
 (<a href="/wiki/CamelCase" class="wiki">CamelCase</a>)
-<a href="WikiFormatting.html#TracLinks" class="wiki">TracLinks</a>
+<a href="WikiFormatting#TracLinks" class="wiki">TracLinks</a>
 
 `wiki:WikiFormatting`, `wiki:"WikiFormatting"`
 <a href="WikiFormatting.html" class="wiki">wiki:WikiFormatting</a>,
@@ -200,13 +200,13 @@ Ticket
 Ticket
 <a href="/ticket/1" class="closed ticket" title="defect: WOL-Interface (closed: fixed)">1</a>,
 <a href="/ticket/1" class="closed ticket" title="defect: WOL-Interface (closed: fixed)">ticket one</a>
-<a href="WikiFormatting.html#SettingAnchors" class="wiki">Setting Anchors</a>
+<a href="WikiFormatting#SettingAnchors" class="wiki">Setting Anchors</a>
 
 `[=#point1 (1)] First...`
 [(1)] First…
 `see [#point1 (1)]`
-see <a href="WikiFormatting.html#point1" class="wiki">(1)</a>
-<a href="WikiFormatting.html#Escaping" class="wiki">Escaping Markup</a>
+see <a href="WikiFormatting#point1" class="wiki">(1)</a>
+<a href="WikiFormatting#Escaping" class="wiki">Escaping Markup</a>
 
 `!'' doubled quotes`
 '' doubled quotes
@@ -214,16 +214,16 @@ see <a href="WikiFormatting.html#point1" class="wiki">(1)</a>
 wiki:WikiFormatting, WikiFormatting
 `` ` ```{{{-}}}``` ` ``` triple curly brackets`
 `{{{-}}}` triple curly brackets
-<a href="WikiFormatting.html#Images" class="wiki">Images</a>
+<a href="WikiFormatting#Images" class="wiki">Images</a>
 `[[Image(`*link*`)]]`
 [![trac\_logo\_mini.png](../chrome/common/trac_logo_mini.png "trac_logo_mini.png")](../chrome/common/trac_logo_mini.png)
-<a href="WikiFormatting.html#Macros" class="wiki">Macros</a>
+<a href="WikiFormatting#Macros" class="wiki">Macros</a>
 
 `[[MacroList(*)]]`
 *(short list of all available macros)*
 `[[Image?]]`
 *(help for the Image macro)*
-<a href="WikiFormatting.html#Processors" class="wiki">Processors</a>
+<a href="WikiFormatting#Processors" class="wiki">Processors</a>
 ``` {.wiki}
 {{{
 #!div style="font-size: 80%"
@@ -246,14 +246,14 @@ Code highlighting:
 
 </div>
 
-<a href="WikiFormatting.html#Comments" class="wiki">Comments</a>
+<a href="WikiFormatting#Comments" class="wiki">Comments</a>
 ``` {.wiki}
 {{{#!comment
 Note to Editors: ...
 }}}
 ```
 
-<a href="WikiFormatting.html#Miscellaneous" class="wiki">Miscellaneous</a>
+<a href="WikiFormatting#Miscellaneous" class="wiki">Miscellaneous</a>
 ``` {.wiki}
 Line [[br]] break 
 Line \\ break
@@ -601,7 +601,7 @@ line.
 If the possibilities offered by the simple "pipe"-based markup for
 tables described above are not enough for your needs, you can create
 more elaborated tables by using
-<a href="WikiFormatting.html#Processors-example-tables" class="wiki">WikiProcessor based tables</a>.
+<a href="WikiFormatting#Processors-example-tables" class="wiki">WikiProcessor based tables</a>.
 
 Links
 -----
@@ -672,8 +672,8 @@ brackets.
 style for links is quick to type and certainly looks familiar as it's
 the one used on Wikipedia and in many other wikis. Unfortunately it
 conflicts with the syntax for
-<a href="WikiFormatting.html#Macros" class="wiki">macros</a>. So in the
-rare case when you need to refer to a page which is named after a macro
+<a href="WikiFormatting#Macros" class="wiki">macros</a>. So in the rare
+case when you need to refer to a page which is named after a macro
 (typical examples being
 <a href="TitleIndex.html" class="wiki">TitleIndex</a>,
 <a href="/wiki/InterTrac" class="wiki">InterTrac</a> and
@@ -737,7 +737,7 @@ Setting Anchors
 ---------------
 
 An anchor, or more correctly speaking, an
-<a href="http://www.w3.org/TR/REC-html40/struct/links.html#h-12.2.1" class="ext-link"><span class="icon">​</span>anchor name</a>
+<a href="http://www.w3.org/TR/REC-html40/struct/links#h-12.2.1" class="ext-link"><span class="icon">​</span>anchor name</a>
 can be added explicitly at any place in the Wiki page, in order to
 uniquely identify a position in the document:
 
@@ -747,8 +747,8 @@ uniquely identify a position in the document:
 
 This syntax was chosen to match the format for explicitly naming the
 header id
-<a href="WikiFormatting.html#Headings" class="wiki">documented above</a>.
-For example:
+<a href="WikiFormatting#Headings" class="wiki">documented above</a>. For
+example:
 
 ``` {.wiki}
 == Long title == #title
@@ -770,9 +770,9 @@ Optionally, a label can be given to the anchor:
 +-----------------------------------+-----------------------------------+
 | Wiki Markup                       | Display                           |
 +===================================+===================================+
-| ``` {.wiki}                       | > <a href="WikiFormatting.html#po |
-| [#point2 jump to the second point | int2" class="wiki">jump to the se |
-| ]                                 | cond point</a>                    |
+| ``` {.wiki}                       | > <a href="WikiFormatting#point2" |
+| [#point2 jump to the second point |  class="wiki">jump to the second  |
+| ]                                 | point</a>                         |
 |                                   |                                   |
 | ...                               | > …                               |
 |                                   |                                   |

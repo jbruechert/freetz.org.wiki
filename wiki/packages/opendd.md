@@ -39,8 +39,8 @@ Hiermit wird konfiguriert wie die externe IP ermittelt wird. Ab
 Trunk-Version
 <a href="/changeset/7376" class="changeset" title="get_ip: default method could be set via webif
 opendd, vsftpd &amp; box_info: ...">r7376</a> wird get\_ip an
-<a href="mod.html#get_ip" class="wiki">zentraler Stelle</a>
-konfiguriert, wodurch diese Option bei opendd entfällt.
+<a href="mod#get_ip" class="wiki">zentraler Stelle</a> konfiguriert,
+wodurch diese Option bei opendd entfällt.
 
 Account
 -------

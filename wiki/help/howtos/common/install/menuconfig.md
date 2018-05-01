@@ -8,40 +8,39 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Installation](../install.html#Installation)
+1.  [Installation](../install#Installation)
     1.  [Virtuelles Linux: Freetz-Linux für
-        VMware-Player](../install.html#VirtuellesLinux:Freetz-LinuxfürVMware-Player)
-    2.  [Vorbereitung](../install.html#Vorbereitung)
+        VMware-Player](../install#VirtuellesLinux:Freetz-LinuxfürVMware-Player)
+    2.  [Vorbereitung](../install#Vorbereitung)
     3.  [Durchführung mit Windows
-        OS](../install.html#DurchführungmitWindowsOS)
-    4.  [Durchführung mit Linux
-        OS](../install.html#DurchführungmitLinuxOS)
-        1.  [Notwendige Pakete](../install.html#NotwendigePakete)
+        OS](../install#DurchführungmitWindowsOS)
+    4.  [Durchführung mit Linux OS](../install#DurchführungmitLinuxOS)
+        1.  [Notwendige Pakete](../install#NotwendigePakete)
             1.  [freetz-2.x (stabile
-                Version)](../install.html#freetz-2.xstabileVersion)
+                Version)](../install#freetz-2.xstabileVersion)
             2.  [aktuelle Entwicklerversion und spezielle
-                Pakete](../install.html#aktuelleEntwicklerversionundspeziellePakete)
+                Pakete](../install#aktuelleEntwicklerversionundspeziellePakete)
             3.  [alte
-                Entwicklerversionen](../install.html#alteEntwicklerversionen)
+                Entwicklerversionen](../install#alteEntwicklerversionen)
         2.  [Installation der benötigten Pakete
-            (Ubuntu)](../install.html#InstallationderbenötigtenPaketeUbuntu)
+            (Ubuntu)](../install#InstallationderbenötigtenPaketeUbuntu)
         3.  [Installation der benötigten Pakete
-            (Fedora)](../install.html#InstallationderbenötigtenPaketeFedora)
+            (Fedora)](../install#InstallationderbenötigtenPaketeFedora)
         4.  [Erstellung &
-            Installation](../install.html#ErstellungInstallation)
+            Installation](../install#ErstellungInstallation)
     5.  [coLinux / andLinux /
-        speedLinux](../install.html#coLinuxandLinuxspeedLinux)
-    6.  [Cygwin](../install.html#Cygwin)
-    7.  [Mac OS X](../install.html#MacOSX)
-2.  [Aktualisierung](../install.html#Aktualisierung)
-3.  [Fehlerbehebung](../install.html#Fehlerbehebung)
+        speedLinux](../install#coLinuxandLinuxspeedLinux)
+    6.  [Cygwin](../install#Cygwin)
+    7.  [Mac OS X](../install#MacOSX)
+2.  [Aktualisierung](../install#Aktualisierung)
+3.  [Fehlerbehebung](../install#Fehlerbehebung)
 4.  [Manuelles einspielen des
-    Images](../install.html#ManuelleseinspielendesImages)
-5.  [Weiterführende Links](../install.html#WeiterführendeLinks)
-6.  [Konfiguration](menuconfig.html#Konfiguration)
-    1.  [General](menuconfig.html#General)
-    2.  [Brandings](menuconfig.html#Brandings)
-    3.  [Mod](menuconfig.html#Mod)
+    Images](../install#ManuelleseinspielendesImages)
+5.  [Weiterführende Links](../install#WeiterführendeLinks)
+6.  [Konfiguration](menuconfig#Konfiguration)
+    1.  [General](menuconfig#General)
+    2.  [Brandings](menuconfig#Brandings)
+    3.  [Mod](menuconfig#Mod)
 
 </div>
 
@@ -93,16 +92,16 @@ General
 -   **Firmware language**: AVM stellt die Original-Firmware meist in
     mehreren Sprachen zur Verfügung - einfach die gewünschte auswählen.
     *Hat keinen Einfluss auf die von Freetz modifizierten Dinge (dazu
-    siehe <a href="menuconfig.html#Mod" class="wiki">unten</a>), sondern
-    nur auf die Original-Firmware.*
+    siehe <a href="menuconfig#Mod" class="wiki">unten</a>), sondern nur
+    auf die Original-Firmware.*
 -   **Replace kernel**: Den AVM-Kernel durch einen "selbstgebauten"
     ersetzen. Wiederum eine Sache für Profis
     ![:-)](../../../../../chrome/wikiextras-icons-16/smiley.png)
 -   **Show advanced options**: Ob die "erweiterten Optionen" (siehe
-    unter <a href="menuconfig.html#Mod" class="wiki">Mod</a>) angezeigt
+    unter <a href="menuconfig#Mod" class="wiki">Mod</a>) angezeigt
     werden sollen.
 -   **Branding**: Siehe
-    <a href="menuconfig.html#Brandings" class="wiki">unten</a>.
+    <a href="menuconfig#Brandings" class="wiki">unten</a>.
 -   **Annex**: Bei einigen internationalen Firmwares von AVM gibt es
     verschiedene Firmware Versionen für Annex A und Annex B.
 

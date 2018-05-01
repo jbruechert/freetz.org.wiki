@@ -8,9 +8,9 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Was wird entfernt?](remove_upnp.html#Waswirdentfernt)
-2.  [Was ist zu beachten?](remove_upnp.html#Wasistzubeachten)
-3.  [Weiterführende Links](remove_upnp.html#WeiterführendeLinks)
+1.  [Was wird entfernt?](remove_upnp#Waswirdentfernt)
+2.  [Was ist zu beachten?](remove_upnp#Wasistzubeachten)
+3.  [Weiterführende Links](remove_upnp#WeiterführendeLinks)
 
 </div>
 

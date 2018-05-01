@@ -8,35 +8,32 @@
 
 #### Inhaltsverzeichnis
 
-1.  [Rudi-Shell](rudi-shell.html#Rudi-Shell)
-    1.  [Feature-Übersicht](rudi-shell.html#Feature-Übersicht)
-    2.  [Systemvoraussetzungen](rudi-shell.html#Systemvoraussetzungen)
-        1.  [Server](rudi-shell.html#Server)
-        2.  [Client](rudi-shell.html#Client)
-        3.  [Was NICHT gebraucht
-            wird](rudi-shell.html#WasNICHTgebrauchtwird)
+1.  [Rudi-Shell](rudi-shell#Rudi-Shell)
+    1.  [Feature-Übersicht](rudi-shell#Feature-Übersicht)
+    2.  [Systemvoraussetzungen](rudi-shell#Systemvoraussetzungen)
+        1.  [Server](rudi-shell#Server)
+        2.  [Client](rudi-shell#Client)
+        3.  [Was NICHT gebraucht wird](rudi-shell#WasNICHTgebrauchtwird)
         4.  [Platzbedarf der
-            Rudi-Shell](rudi-shell.html#PlatzbedarfderRudi-Shell)
-2.  [Installation](rudi-shell/install.html#Installation)
-3.  [Funktionsweise](rudi-shell/functions.html#Funktionsweise)
+            Rudi-Shell](rudi-shell#PlatzbedarfderRudi-Shell)
+2.  [Installation](rudi-shell/install#Installation)
+3.  [Funktionsweise](rudi-shell/functions#Funktionsweise)
 4.  [Illustrierte
-    Anwendungsfälle](rudi-shell/usage.html#IllustrierteAnwendungsfälle)
-    1.  [Shell-Skript
-        ausführen](rudi-shell/usage.html#Shell-Skriptausführen)
-    2.  [Historie verwenden](rudi-shell/usage.html#Historieverwenden)
-    3.  [Download Tar-Archiv](rudi-shell/usage.html#DownloadTar-Archiv)
+    Anwendungsfälle](rudi-shell/usage#IllustrierteAnwendungsfälle)
+    1.  [Shell-Skript ausführen](rudi-shell/usage#Shell-Skriptausführen)
+    2.  [Historie verwenden](rudi-shell/usage#Historieverwenden)
+    3.  [Download Tar-Archiv](rudi-shell/usage#DownloadTar-Archiv)
     4.  [Download langer
-        Konsolenausgabe](rudi-shell/usage.html#DownloadlangerKonsolenausgabe)
-    5.  [Datei-Upload](rudi-shell/usage.html#Datei-Upload)
+        Konsolenausgabe](rudi-shell/usage#DownloadlangerKonsolenausgabe)
+    5.  [Datei-Upload](rudi-shell/usage#Datei-Upload)
 5.  [Grenzen &
-    Einschränkungen](rudi-shell/limits.html#GrenzenEinschränkungen)
-6.  [Tips & Tricks](rudi-shell/tips.html#TipsTricks)
+    Einschränkungen](rudi-shell/limits#GrenzenEinschränkungen)
+6.  [Tips & Tricks](rudi-shell/tips#TipsTricks)
     1.  [Sicherer Zugriff via
-        HTTPS](rudi-shell/tips.html#SichererZugriffviaHTTPS)
+        HTTPS](rudi-shell/tips#SichererZugriffviaHTTPS)
     2.  [HTTPS-Zugriff reloaded &
-        improved](rudi-shell/tips.html#HTTPS-Zugriffreloadedimproved)
-    3.  [Firmware remote
-        flashen](rudi-shell/tips.html#Firmwareremoteflashen)
+        improved](rudi-shell/tips#HTTPS-Zugriffreloadedimproved)
+    3.  [Firmware remote flashen](rudi-shell/tips#Firmwareremoteflashen)
 
 </div>
 

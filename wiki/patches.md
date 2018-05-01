@@ -252,8 +252,8 @@ Die SSL Libs von AVM werden ersetzt.
 ca. 400kB
 [Replace dtrace?]
 Statt dtrace wird ein eigenes
-<a href="packages/mod.html#dtrace" class="wiki">Script</a> (per
-Telefoncode) ausgeführt.
+<a href="packages/mod#dtrace" class="wiki">Script</a> (per Telefoncode)
+ausgeführt.
 85-225kB
 <a href="patches/replace_onlinechanged.html" class="wiki">Replace onlinechanged</a>
 Onlinechanged wird durch eigenen IP-Watchdog angestoßen (geht auch auf
